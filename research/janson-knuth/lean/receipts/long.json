@@ -1,0 +1,47 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "module": "TailReview",
+  "base_project": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "roots": [
+    "Shellsort.JK.Tail.low_width_bounds",
+    "Shellsort.JK.Tail.far_exp",
+    "Shellsort.JK.Tail.near_exp",
+    "Shellsort.JK.Tail.upper_tail_mass",
+    "Shellsort.JK.Tail.Profile.of_pass",
+    "Shellsort.JK.Tail.Tables.all_assigned_pass",
+    "Shellsort.JK.Tail.Tables.assignment_count",
+    "Shellsort.JK.Tail.knot_clock",
+    "Shellsort.JK.Tail.prefix_integral",
+    "Shellsort.JK.Tail.Profile.half_integral_pos",
+    "Shellsort.JK.Tail.actual_half",
+    "Shellsort.JK.Tail.actual_long_from_cell_heights"
+  ],
+  "checked_declarations": 45991,
+  "export_bytes": 284777486,
+  "export_sha256": "ffcb79d453ebca760cb0f8da21f52ac458b0fb58e5213ff7d318ad1d0db7ea00",
+  "sources_sha256": {
+    "TruncatedClock.lean": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b",
+    "FiniteVariation.lean": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8",
+    "BernsteinLaw.lean": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0",
+    "IntegerRule.lean": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c",
+    "PhysicalSubset.lean": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb",
+    "AbelBands.lean": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24",
+    "ActualBands.lean": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc",
+    "LongTail.lean": "1dd9102bd2a43994803bb142d3d356b27ee0b0076db2e0b5731b13921f2c63f7",
+    "TailProfile.lean": "86d75108a1575f7252c9e2b946743df918ca0a1550a5b1fb019f77f287017b00",
+    "TailTables.lean": "4944323a20ebb910cbbcf4e122d0d1b24a8044665319acaae65bb8807992af89",
+    "TailIntegral.lean": "fdc22546e0b8895576ad6dc7d5d0239fc6b8d834e78b84b583b078d436de8ea4",
+    "ActualLong.lean": "aee9fe45f9c2fd401fd2ddedb562aded4d28b4b7c16155c423b6a20b189c1bcc",
+    "TailReview.lean": "1a600c13c7670e59dec474eb3b7c458c650ae55681eba38cb637b32dd5c22c0d"
+  },
+  "checkers": [
+    "Nanoda",
+    "Lean kernel from empty environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

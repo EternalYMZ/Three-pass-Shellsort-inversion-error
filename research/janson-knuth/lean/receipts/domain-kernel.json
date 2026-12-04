@@ -1,0 +1,46 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "module": "SourceRegionReview",
+  "base_project": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "roots": [
+    "Shellsort.JK.single_pass_rms",
+    "Shellsort.JK.first_idle_last_rms",
+    "Shellsort.JK.first_active_last_rms",
+    "Shellsort.JK.psi_sixteenth",
+    "Shellsort.JK.first_idle_sign_of_square",
+    "Shellsort.JK.first_pass_sign_of_square",
+    "Shellsort.JK.integer_shift_binomial_lower",
+    "Shellsort.JK.psi_two_trial_floor",
+    "Shellsort.JK.two_trial_square_sign",
+    "Shellsort.JK.few_sources_sign",
+    "Shellsort.JK.first_three_short",
+    "Shellsort.JK.idle_first_wide"
+  ],
+  "checked_declarations": 46191,
+  "export_bytes": 287415579,
+  "export_sha256": "eb48c409c03d5cfbe8bdfda2b7b0d3bd9326f6f3c37f941c038db61220da080e",
+  "sources_sha256": {
+    "ResidueQuotientLower.lean": "6eb706f672e60e657b98a35d3076d4a9d8cb7f1711ff064b0fd15b10dbe3fdeb",
+    "ShortArrays.lean": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29",
+    "FiniteVariation.lean": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8",
+    "BernsteinLaw.lean": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0",
+    "IntegerRule.lean": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c",
+    "PhysicalSubset.lean": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb",
+    "PhysicalCriterion.lean": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083",
+    "IdleGaps.lean": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0",
+    "IdleFirstRms.lean": "62e3dae8083c69609edd0eec3509da5f975cb656ac2cc245f8f9930386dceef0",
+    "TwoTrialFloor.lean": "ad3c85cc6421a407ed134026727389c6601d798af0d97614582a7313a0db7f35",
+    "SourceRegions.lean": "2a3cd5ae66cb12b6c1f65c47140be14fc72ac7f67752a67de70717cb1e50d6fa",
+    "SourceRegionReview.lean": "bb73d1318fec9eca1868d188929b47c44a18352b5b51641cfd35676c12c61440"
+  },
+  "checkers": [
+    "Nanoda",
+    "Lean kernel from empty environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "module": "ParityOrderReview",
+  "base_project": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "roots": [
+    "Shellsort.JK.Families.Parity.short_parity_gain",
+    "Shellsort.JK.Families.Parity.parity_order",
+    "Shellsort.JK.Families.Parity.parity_order_all",
+    "Shellsort.JK.Families.Parity.parity_proposition"
+  ],
+  "checked_declarations": 51082,
+  "export_bytes": 331769050,
+  "export_sha256": "47da1aec946f208178f52031a31b1fbd516d929949c2bfa26ee838c70144b7bb",
+  "sources_sha256": {
+    "PairedOwners.lean": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df",
+    "RaggedOwners.lean": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4",
+    "PhysicalRows.lean": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5",
+    "RawBridge.lean": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22",
+    "SharpReward.lean": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13",
+    "ThreeTwoParity.lean": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698",
+    "OddPhysical.lean": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9",
+    "ParityPointwise.lean": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192",
+    "ParityTerminal.lean": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c",
+    "ThreeTwoOwners.lean": "25d8525f6cd3aeb89efb5c8daa890a3eecca4d822e0d4bbe9c62dd3d20be0455",
+    "ThreeTwoTerminal.lean": "113ed18e67e367840bb55c8495d63a221022d4fc927bd4e9f9d21fc405c37945",
+    "ParityStrict.lean": "c667e3541a4c8f7ec3e7e6e9561f983cb4d5300573615cd9cd94e4abeee95434",
+    "ParitySlope.lean": "82a8f7e362e3a176ec0f9582beaed17f89c12eee649d7a159e776d6f56e02fbf",
+    "ParityBudget.lean": "1bdb05d11a68001e79ee42ffc90336109f19cd64fb44244bec459e7dd7fad530",
+    "PhysicalDrift.lean": "8e6d3f10ebb33ca0a2a1d5566ea2c0c33f9352c93e4e973c2dc9cd4eb8776615",
+    "ArcDeviation.lean": "3b6aad611bbc2c048171308f1f581a699679b1cfacbc29aadb7e0f53ea5d5510",
+    "ShortArrays.lean": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29",
+    "ShallowMoments.lean": "f845ac2353d43f2c6e53cb3eb95b1b3799d8386ccf5e60f2f490057f83366fb0",
+    "ShallowPhysical.lean": "d668c31b17da9ca2c8e8cd69598173498b26237c7cada03c994f18304a517b1e",
+    "CountFourier.lean": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315",
+    "ModeDecay.lean": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891",
+    "HitFourier.lean": "b53c6cf43718a6a4b0b242bdbd5644096bb03ca9f3fd1cc3ea51c4256eedfa52",
+    "PhysicalHitModes.lean": "55a2d2c73748815d3ee617c34b0f558b1ce3a0ce9caa87c33ea887d3d0ca0dd7",
+    "MarkedFourier.lean": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0",
+    "PhaseTransport.lean": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e",
+    "PhysicalFactors.lean": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3",
+    "SourceMultiplier.lean": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339",
+    "PhysicalSpectrum.lean": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c",
+    "FrequencyGap.lean": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f",
+    "FoldModes.lean": "ee6959e993e2d48a6809e0fd12b2b9b4b25ef98f89cf9ce3dcc16e7ccedc2908",
+    "ArcModeIntegral.lean": "f28ab6a6be2f8e1a2eac74b928a02fcbd2c9b69718b24390f9f1909a84bee0b3",
+    "AllGapAssembly.lean": "d81c283d604470fbd52d3be31ab06a7a5d16510d5f8eea8309e3b100b8c373af",
+    "FirstConjecture.lean": "739b7837145ab9673d683302fb81e1072a5a4a2b6ee21dd7d88bc8be5733fc48",
+    "ParityOrder.lean": "9f69f2c9a6cd445716d58cf05d1e38b3c59eb0600e8c567d6f18da1c339aac69",
+    "ParityOrderReview.lean": "ead6cbac2082ff36ee5ed33131eb36c61f1efc5126af0e8176951586eb6b2ef1"
+  },
+  "checkers": [
+    "Nanoda",
+    "Lean kernel from empty environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

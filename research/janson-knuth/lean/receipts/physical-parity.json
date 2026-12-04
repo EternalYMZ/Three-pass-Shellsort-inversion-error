@@ -1,0 +1,50 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "module": "OddPhysicalReview",
+  "base_project": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "roots": [
+    "Shellsort.JK.Certified.Parity.black_bit_law",
+    "Shellsort.JK.Certified.Parity.black_mem",
+    "Shellsort.JK.Certified.Parity.physicalHit_odd_two",
+    "Shellsort.JK.Certified.Parity.complement_absolute",
+    "Shellsort.JK.Certified.Parity.physicalArcAtThreshold_odd_two",
+    "Shellsort.JK.Certified.Parity.sum_slots_by_owner",
+    "Shellsort.JK.Certified.Parity.physical_arc_sum",
+    "Shellsort.JK.Certified.Parity.fair_reference_odd_two",
+    "Shellsort.JK.Certified.Parity.adjacent_lengths",
+    "Shellsort.JK.Certified.Parity.adjacent_black",
+    "Shellsort.JK.Certified.Parity.sum_lengths",
+    "Shellsort.JK.Certified.Parity.physical_arc_continuous",
+    "Shellsort.JK.Certified.Parity.actual_last_le_of_physical_arc_sum",
+    "Shellsort.JK.Certified.Parity.odd_first_second_two",
+    "Shellsort.JK.Certified.Parity.lastCost_second_gap_two",
+    "Shellsort.JK.Families.Parity.odd_two_arc_bound",
+    "Shellsort.JK.Families.Parity.sign_odd_two"
+  ],
+  "checked_declarations": 46274,
+  "export_bytes": 285870860,
+  "export_sha256": "d76f7ac525e315d026662d58b07fbf5ae64754d9732ecbd7bfd425bdf036a259",
+  "sources_sha256": {
+    "SharpReward.lean": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13",
+    "ThreeTwoParity.lean": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698",
+    "OddPhysical.lean": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9",
+    "PairedOwners.lean": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df",
+    "RaggedOwners.lean": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4",
+    "PhysicalRows.lean": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5",
+    "RawBridge.lean": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22",
+    "ParityPointwise.lean": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192",
+    "ParityTerminal.lean": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c",
+    "OddTerminal.lean": "6e079178870e6d2d6d7b926c0588bb70bea4303baa54d58bc5b4c9532183ad52",
+    "OddPhysicalReview.lean": "f124c45bd23e9eeeb39f1dcf6f122fc40fbba49b75648a4058ab693083c25d8c"
+  },
+  "checkers": [
+    "Nanoda",
+    "Lean kernel from empty environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

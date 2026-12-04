@@ -1,0 +1,62 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "p01_commit": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "checkers": [
+    "Nanoda",
+    "Lean default kernel, empty initial environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "Shellsort.JK.Families.Parity.sign_odd_two",
+    "Shellsort.JK.Families.Parity.odd_two_arc_bound",
+    "Shellsort.JK.Families.Parity.weighted_paired_owners",
+    "Shellsort.JK.Families.Parity.raw_paired_bound",
+    "Shellsort.JK.Families.Parity.pack_ragged",
+    "Shellsort.JK.Families.Parity.raw_length_bound",
+    "Shellsort.JK.Families.Parity.all_deleted_means",
+    "Shellsort.JK.Families.Parity.fair_as_reference",
+    "Shellsort.JK.Certified.Parity.physicalArcAtThreshold_odd_two",
+    "Shellsort.JK.Certified.Parity.physical_arc_sum",
+    "Shellsort.JK.Certified.Parity.actual_last_le_of_physical_arc_sum",
+    "Shellsort.JK.Families.ThreeTwo.deficit_exact",
+    "Shellsort.JK.Families.ThreeTwo.equality_lengths",
+    "Shellsort.JK.Certified.Parity.lastCost_second_gap_two",
+    "Shellsort.JK.Families.Parity.arc_endpoint_half",
+    "Shellsort.JK.Families.Parity.three_quarters_le_reference",
+    "Shellsort.JK.Families.Parity.strict_odd_two",
+    "Shellsort.JK.Families.Parity.equality_odd_two",
+    "Shellsort.JK.Families.Parity.equality_all_two",
+    "Shellsort.JK.Families.Parity.strict_legal_two",
+    "Shellsort.JK.Families.Parity.shifted_product_difference",
+    "Shellsort.JK.Families.Parity.black_change",
+    "Shellsort.JK.Families.Parity.physical_arc_change",
+    "Shellsort.JK.Families.Parity.total_arc_change",
+    "Shellsort.JK.Families.Parity.uniform_deficit"
+  ],
+  "checked_declarations": 46480,
+  "export_bytes": 289529968,
+  "export_sha256": "6954465b1ea65c42fa8729180633ad790fcc85695551aabe719f9ebe698ea68f",
+  "sources_sha256": {
+    "SharpReward.lean": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13",
+    "ThreeTwoParity.lean": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698",
+    "OddPhysical.lean": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9",
+    "PairedOwners.lean": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df",
+    "RaggedOwners.lean": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4",
+    "PhysicalRows.lean": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5",
+    "RawBridge.lean": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22",
+    "ParityPointwise.lean": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192",
+    "ParityTerminal.lean": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c",
+    "OddTerminal.lean": "6e079178870e6d2d6d7b926c0588bb70bea4303baa54d58bc5b4c9532183ad52",
+    "ThreeTwoOwners.lean": "25d8525f6cd3aeb89efb5c8daa890a3eecca4d822e0d4bbe9c62dd3d20be0455",
+    "ThreeTwoTerminal.lean": "113ed18e67e367840bb55c8495d63a221022d4fc927bd4e9f9d21fc405c37945",
+    "ParityStrict.lean": "c667e3541a4c8f7ec3e7e6e9561f983cb4d5300573615cd9cd94e4abeee95434",
+    "ParitySlope.lean": "82a8f7e362e3a176ec0f9582beaed17f89c12eee649d7a159e776d6f56e02fbf",
+    "ParityBudget.lean": "1bdb05d11a68001e79ee42ffc90336109f19cd64fb44244bec459e7dd7fad530",
+    "ParityReview.lean": "1bd68e9482d7a670456a9841fb18fe0fd93a4e7f42bba354d0922a77bf4a34b6"
+  }
+}

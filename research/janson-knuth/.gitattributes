@@ -1,0 +1,3 @@
+lean/*.json -text
+lean/**/*.json -text
+lean/**/*.lean -text

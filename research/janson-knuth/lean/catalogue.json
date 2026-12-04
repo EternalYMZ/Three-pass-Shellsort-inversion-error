@@ -1,0 +1,4552 @@
+{
+  "universal": {
+    "module": "UniversalReview",
+    "receipt": "receipts/universal.json",
+    "sources": {
+      "ResidueQuotientLower.lean": {
+        "path": "sources/ResidueQuotientLower.lean",
+        "sha256": "6eb706f672e60e657b98a35d3076d4a9d8cb7f1711ff064b0fd15b10dbe3fdeb"
+      },
+      "PhysicalDrift.lean": {
+        "path": "sources/PhysicalDrift.lean",
+        "sha256": "8e6d3f10ebb33ca0a2a1d5566ea2c0c33f9352c93e4e973c2dc9cd4eb8776615"
+      },
+      "ArcDeviation.lean": {
+        "path": "sources/ArcDeviation.lean",
+        "sha256": "3b6aad611bbc2c048171308f1f581a699679b1cfacbc29aadb7e0f53ea5d5510"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "ShallowMoments.lean": {
+        "path": "sources/ShallowMoments.lean",
+        "sha256": "f845ac2353d43f2c6e53cb3eb95b1b3799d8386ccf5e60f2f490057f83366fb0"
+      },
+      "ShallowPhysical.lean": {
+        "path": "sources/ShallowPhysical.lean",
+        "sha256": "d668c31b17da9ca2c8e8cd69598173498b26237c7cada03c994f18304a517b1e"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "HitFourier.lean": {
+        "path": "sources/HitFourier.lean",
+        "sha256": "b53c6cf43718a6a4b0b242bdbd5644096bb03ca9f3fd1cc3ea51c4256eedfa52"
+      },
+      "PhysicalHitModes.lean": {
+        "path": "sources/PhysicalHitModes.lean",
+        "sha256": "55a2d2c73748815d3ee617c34b0f558b1ce3a0ce9caa87c33ea887d3d0ca0dd7"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "FoldModes.lean": {
+        "path": "sources/FoldModes.lean",
+        "sha256": "ee6959e993e2d48a6809e0fd12b2b9b4b25ef98f89cf9ce3dcc16e7ccedc2908"
+      },
+      "ArcModeIntegral.lean": {
+        "path": "sources/ArcModeIntegral.lean",
+        "sha256": "f28ab6a6be2f8e1a2eac74b928a02fcbd2c9b69718b24390f9f1909a84bee0b3"
+      },
+      "AllGapAssembly.lean": {
+        "path": "sources/AllGapAssembly.lean",
+        "sha256": "d81c283d604470fbd52d3be31ab06a7a5d16510d5f8eea8309e3b100b8c373af"
+      },
+      "FirstConjecture.lean": {
+        "path": "sources/FirstConjecture.lean",
+        "sha256": "739b7837145ab9673d683302fb81e1072a5a4a2b6ee21dd7d88bc8be5733fc48"
+      },
+      "SignedFourierTail.lean": {
+        "path": "sources/SignedFourierTail.lean",
+        "sha256": "d51dc17ff5fae02d2dead162699bf9769b3877443fc7386d50e51b4883d33855"
+      },
+      "WidthFreeSpectrum.lean": {
+        "path": "sources/WidthFreeSpectrum.lean",
+        "sha256": "f250decc603f78304a9c9d8ca8d183ba3d15e16e9c666a1e514a8ea6420e1cff"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "IdleGaps.lean": {
+        "path": "sources/IdleGaps.lean",
+        "sha256": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0"
+      },
+      "IdleFirstRms.lean": {
+        "path": "sources/IdleFirstRms.lean",
+        "sha256": "62e3dae8083c69609edd0eec3509da5f975cb656ac2cc245f8f9930386dceef0"
+      },
+      "ShallowSign.lean": {
+        "path": "sources/ShallowSign.lean",
+        "sha256": "779c161cb04f18b5be4483a6dd4d29b80dc24c140aa57b30b6b43590deaa6e1b"
+      },
+      "BlockVariance.lean": {
+        "path": "sources/BlockVariance.lean",
+        "sha256": "14433c9d9dc80dd7a063f4b3e5afaeaeb4f930cafdbf577e8411388ce0bb64ff"
+      },
+      "PhysicalPhaseDiscrepancy.lean": {
+        "path": "sources/PhysicalPhaseDiscrepancy.lean",
+        "sha256": "22180f6f69ecfac74545cb607a7e0bbe8ae6850e17aa1fd556ca9bb366eb05b8"
+      },
+      "UniversalPhysical.lean": {
+        "path": "sources/UniversalPhysical.lean",
+        "sha256": "3b3d28578c486370b9e33fcacbb12938760283a7ea0b411fd3cb5de3dff2b952"
+      },
+      "TruncatedExponential.lean": {
+        "path": "sources/TruncatedExponential.lean",
+        "sha256": "569e1a1bb3811095867038fdfbf99993ed3740fd0ff0f53ff9fe923f8a8a3ab2"
+      },
+      "UniversalSign.lean": {
+        "path": "sources/UniversalSign.lean",
+        "sha256": "83343e61d8f37dde79bcd73ab897aef4c4057c608d75366a4b3c4750207fa915"
+      },
+      "AllLengthSource.lean": {
+        "path": "sources/AllLengthSource.lean",
+        "sha256": "6cbf712ef538e50e2c4499441334c046229d650d74f40cf5611cf16fd9ad049c"
+      },
+      "PairedOwners.lean": {
+        "path": "sources/PairedOwners.lean",
+        "sha256": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df"
+      },
+      "RaggedOwners.lean": {
+        "path": "sources/RaggedOwners.lean",
+        "sha256": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4"
+      },
+      "PhysicalRows.lean": {
+        "path": "sources/PhysicalRows.lean",
+        "sha256": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5"
+      },
+      "RawBridge.lean": {
+        "path": "sources/RawBridge.lean",
+        "sha256": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22"
+      },
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "ThreeTwoParity.lean": {
+        "path": "sources/ThreeTwoParity.lean",
+        "sha256": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698"
+      },
+      "OddPhysical.lean": {
+        "path": "sources/OddPhysical.lean",
+        "sha256": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9"
+      },
+      "ParityPointwise.lean": {
+        "path": "sources/ParityPointwise.lean",
+        "sha256": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192"
+      },
+      "ParityTerminal.lean": {
+        "path": "sources/ParityTerminal.lean",
+        "sha256": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c"
+      },
+      "OddTerminal.lean": {
+        "path": "sources/OddTerminal.lean",
+        "sha256": "6e079178870e6d2d6d7b926c0588bb70bea4303baa54d58bc5b4c9532183ad52"
+      },
+      "TwoFirstGeometry.lean": {
+        "path": "sources/TwoFirstGeometry.lean",
+        "sha256": "879e3631c2f5d3c8b8bf4a61a73fcef7194a53eee77c4315aeccacad4a722294"
+      },
+      "HalfArc.lean": {
+        "path": "sources/HalfArc.lean",
+        "sha256": "6135a94a0977f21f1cdb9f2e49479adc45cefaeaefd13d3767aa485ab9ba3096"
+      },
+      "TwoFirstCounts.lean": {
+        "path": "sources/TwoFirstCounts.lean",
+        "sha256": "b22aa5f91407f17a03f3ea0e22882ca7522c81c916c44d07c82647058c5d727b"
+      },
+      "TwoSources.lean": {
+        "path": "sources/TwoSources.lean",
+        "sha256": "9e01634f36e70dee0e7b9585aeb9bf5a07f323d443f9e7d9f927b49e6d5c8f4f"
+      },
+      "TwoFirstTerminal.lean": {
+        "path": "sources/TwoFirstTerminal.lean",
+        "sha256": "eed74da7d1e2f2e7c98eb27f150989d6a321eff807128e1ca77f388e66782e23"
+      },
+      "TwoFirstEnergy.lean": {
+        "path": "sources/TwoFirstEnergy.lean",
+        "sha256": "cb04211758917fdfde0b039793cce9f7856e86afce2cde1a14136caeac56663c"
+      },
+      "CircleLaw.lean": {
+        "path": "sources/CircleLaw.lean",
+        "sha256": "d3e7f8bff3e59bf72cf6744295edf4360553b12f7bd6501e8366f2c0d38ec1ba"
+      },
+      "TwoFirstFinal.lean": {
+        "path": "sources/TwoFirstFinal.lean",
+        "sha256": "4c126c00c02c4b2bb4152e77e6f0ff98c5d2a3498c9715a69e43b67e7b717d60"
+      },
+      "ConjectureScope.lean": {
+        "path": "sources/ConjectureScope.lean",
+        "sha256": "288746662214bff43c3bd5a3818cc36c724b4f98751b45971c4df32cc790bb53"
+      },
+      "FourScalar.lean": {
+        "path": "sources/FourScalar.lean",
+        "sha256": "1adb7457ed9f07ae342044062420ad7270da2f36a1943022d0c02fe2c9e63729"
+      },
+      "FourPhase.lean": {
+        "path": "sources/FourPhase.lean",
+        "sha256": "235abdd0d3e818fa721d75454975113f0c7d1455135b8b720c837fff71e0e57b"
+      },
+      "FourPolynomial.lean": {
+        "path": "sources/FourPolynomial.lean",
+        "sha256": "6b24e9d5a4ca36096a9208eb9ef370446adf12bdf0f86a7255114c5355568c00"
+      },
+      "FourIdentities.lean": {
+        "path": "sources/FourIdentities.lean",
+        "sha256": "18420057c7d52171377d340be637bf0023b499b6b1632e62cf20c217e0ac64bd"
+      },
+      "FourProbability.lean": {
+        "path": "sources/FourProbability.lean",
+        "sha256": "6a39e1050e778c1e96840d4f5edb136912d6c0bd46e3f1b0cf50eb072356c8da"
+      },
+      "TernaryWidths.lean": {
+        "path": "sources/TernaryWidths.lean",
+        "sha256": "9ba951f523dcb9da9e00150c2eb3024942fa0d0644066a349ab5781f0adff56c"
+      },
+      "TernaryOwners.lean": {
+        "path": "sources/TernaryOwners.lean",
+        "sha256": "dde6d4ff07ae2778b43550986e9fcecef0affd381b9c5b152a281041d00fd5b8"
+      },
+      "SourcePartition.lean": {
+        "path": "sources/SourcePartition.lean",
+        "sha256": "756d12663c82f3e09629550d5edec43b02a520c831121f550440cdf8de87d361"
+      },
+      "GroupedOutcome.lean": {
+        "path": "sources/GroupedOutcome.lean",
+        "sha256": "b148d6732f3fdd51e6b92152c9f8f8cad570ccd7a86b95dd48dc95a00a79cba2"
+      },
+      "G3Blocks.lean": {
+        "path": "sources/G3Blocks.lean",
+        "sha256": "badb2d26b84ec6b43819f8b03316d3a97449b72d861acca90a8e88eb826e7ab1"
+      },
+      "G3Median.lean": {
+        "path": "sources/G3Median.lean",
+        "sha256": "d5a87df43d247c958cb8c4a7e485b82cf95832081cdfe94c2e58e43b61b10356"
+      },
+      "G3Regular.lean": {
+        "path": "sources/G3Regular.lean",
+        "sha256": "4c67f7fe8dd3e1d28cf2dfd671b87a477deeba4e5702127e5ba3f83bd24b9757"
+      },
+      "CanonicalBlocks.lean": {
+        "path": "sources/CanonicalBlocks.lean",
+        "sha256": "4146225cc4eb206fff22b587c8e522ee53565d59de523c2bd98f2f28fe23d378"
+      },
+      "G3Remainders.lean": {
+        "path": "sources/G3Remainders.lean",
+        "sha256": "e811218ad96f44532aa2bf9c88504c66a5f3b4333f134790eaa0abd2a5501592"
+      },
+      "G3ExternalFour.lean": {
+        "path": "sources/G3ExternalFour.lean",
+        "sha256": "25f5dbca88290488261813dc50e631f556d776d0f0b809e6b5224764536dfd31"
+      },
+      "G3Rotation.lean": {
+        "path": "sources/G3Rotation.lean",
+        "sha256": "9df6b7ad635495c1d7e51edad5c717eb0326e49e71d2699848ab8781b96d3bcb"
+      },
+      "AssembleOperators.lean": {
+        "path": "sources/AssembleOperators.lean",
+        "sha256": "608b1eaf887e6f3881a8dcc8cfdae5bbb62244e7b757ba12dd460482e62a6ff6"
+      },
+      "G3Test.lean": {
+        "path": "sources/G3Test.lean",
+        "sha256": "254094acd02c6837f0569f16036ba5b08e924158d78d45c69d2968ab018f6bfa"
+      },
+      "G3Fair.lean": {
+        "path": "sources/G3Fair.lean",
+        "sha256": "e87c1105c13488328bef9c31696f09a2ddc76c3428cb7b337f7af1522c99c0ac"
+      },
+      "FairCost.lean": {
+        "path": "sources/FairCost.lean",
+        "sha256": "14b22ff6ba28ff2e758bd2dd4aadf322ca922ad9c18f630950e41668060d4054"
+      },
+      "G3ResidualExternal.lean": {
+        "path": "sources/G3ResidualExternal.lean",
+        "sha256": "5a9b807f841df7f77a147778b4fed950099b016ab723c5eaa6e197a193a97dda"
+      },
+      "CompleteComparison.lean": {
+        "path": "sources/CompleteComparison.lean",
+        "sha256": "f8d0dc04307bd3e64a51e15b25f2069de2c613054a6189a87ee4c4ccb5b99366"
+      },
+      "FourActual.lean": {
+        "path": "sources/FourActual.lean",
+        "sha256": "ff93e88c7e9477df6a75db138fa85dea0f5b66c6cae6a946703b8e83d7051592"
+      },
+      "TernaryTerminal.lean": {
+        "path": "sources/TernaryTerminal.lean",
+        "sha256": "aef63c4caf70b45e6ab71902a3efd66aa074a198f18c5f91d2142e73c1b42764"
+      },
+      "FourExecution.lean": {
+        "path": "sources/FourExecution.lean",
+        "sha256": "edaa60a3924e6948a7415e0ee132560bf8b1f1c6ff5780a64428c517234a9a6b"
+      },
+      "FourTail.lean": {
+        "path": "sources/FourTail.lean",
+        "sha256": "1b8236868ba77e633fd3530d1cdc8595e0810cd24dfde5c093cf95d25505aa07"
+      },
+      "FourEmbedding.lean": {
+        "path": "sources/FourEmbedding.lean",
+        "sha256": "634075550f38947726db55c51ea78da57a03acd9d77af4f68cc7cf19053316af"
+      },
+      "FourTailBinomial.lean": {
+        "path": "sources/FourTailBinomial.lean",
+        "sha256": "fa7ba9e77042b898db18ff80b241f48f56dc2a8fa526d4727e3b3ecbe87589d1"
+      },
+      "FourGrouped.lean": {
+        "path": "sources/FourGrouped.lean",
+        "sha256": "40ac765800b4e1b97f3ef03cd5813a8505207005cdfc222e6af8681eb7d32db9"
+      },
+      "FourFairReference.lean": {
+        "path": "sources/FourFairReference.lean",
+        "sha256": "03836b23ac355b1a60794dcec9c8cc7fc2e75d485079811bb9909f0a3b51de73"
+      },
+      "G3ResidualMarked.lean": {
+        "path": "sources/G3ResidualMarked.lean",
+        "sha256": "fbb534f08b256ae3215e38228150eb4a725fb5e73c546f6e544ea9bca5910d50"
+      },
+      "GroupedBounds.lean": {
+        "path": "sources/GroupedBounds.lean",
+        "sha256": "d53cc2cd3d9f81d1615745ddb328d83336af0bceeb088260d3a3d0ac59f71b71"
+      },
+      "ThreeFinal.lean": {
+        "path": "sources/ThreeFinal.lean",
+        "sha256": "ef581ac13a51510e2d6699adb0fa0f8ff38fd12ffbde7c2567b005d5b5b57b22"
+      },
+      "AssemblyWeight.lean": {
+        "path": "sources/AssemblyWeight.lean",
+        "sha256": "ed4f9d7a6af6018c24687cbe2b7d71e9b1802256a32cb60d1ee381b8e60348d9"
+      },
+      "GroupMass.lean": {
+        "path": "sources/GroupMass.lean",
+        "sha256": "7d72c7a419ac0bf0900959e55fd02ec9db5f0242a94a353ceda75d44591d50cb"
+      },
+      "PhysicalOne.lean": {
+        "path": "sources/PhysicalOne.lean",
+        "sha256": "6ac6c0150c402364cd742214b698e02d72f58be04d3549f16e9c320f8f6c1d9c"
+      },
+      "ThreeStrict.lean": {
+        "path": "sources/ThreeStrict.lean",
+        "sha256": "e70154c776357e487a2a2d42592f5dc78827cd816762f1ee063f197fd2fe8cdf"
+      },
+      "GlobalReduction.lean": {
+        "path": "sources/GlobalReduction.lean",
+        "sha256": "132aec39bb0d8c887fb638862360538e7d6ce85c4370d0f6c09a3bef214ff058"
+      },
+      "TwoTrialFloor.lean": {
+        "path": "sources/TwoTrialFloor.lean",
+        "sha256": "ad3c85cc6421a407ed134026727389c6601d798af0d97614582a7313a0db7f35"
+      },
+      "FewTrialFloors.lean": {
+        "path": "sources/FewTrialFloors.lean",
+        "sha256": "2d027b7941225cc27e6fc0ba991b0e7947c40ff63da10b791d54111e6af48fc2"
+      },
+      "IdleSecondAll.lean": {
+        "path": "sources/IdleSecondAll.lean",
+        "sha256": "4c15f781ebbfd78306434d3a2b8d206f3f9998d571de67870856c94b896f5b3d"
+      },
+      "SourceRegions.lean": {
+        "path": "sources/SourceRegions.lean",
+        "sha256": "2a3cd5ae66cb12b6c1f65c47140be14fc72ac7f67752a67de70717cb1e50d6fa"
+      },
+      "SourceRemainder.lean": {
+        "path": "sources/SourceRemainder.lean",
+        "sha256": "7c57c6da8f7d7f6728ae2c4ab3db9ffe8b55ecd0d371e799f77ed7794ac3f324"
+      },
+      "IdleFirstF09.lean": {
+        "path": "sources/IdleFirstF09.lean",
+        "sha256": "8075f1f0871b8b6596118b7d5bc5ce416f7a091bc1c1a082a56e33d3b29fd497"
+      },
+      "AllLengthRemainder.lean": {
+        "path": "sources/AllLengthRemainder.lean",
+        "sha256": "f1ced9efee136ce1c2544a6b9d896e5c0047b3c9205a65e6626b209bfa6be641"
+      },
+      "LogarithmicSource.lean": {
+        "path": "sources/LogarithmicSource.lean",
+        "sha256": "0df9e626b63573056c18efacd2a5d305af981765845e3cc90775cb11946fb820"
+      },
+      "BlockPhysical.lean": {
+        "path": "sources/BlockPhysical.lean",
+        "sha256": "bf87a6dd714d15e4d9cd2c0e3cb2736e41c4496897ebc1e5ea3f6096e3ba9ea2"
+      },
+      "BlockSign.lean": {
+        "path": "sources/BlockSign.lean",
+        "sha256": "1ff64e16425ef0394ad7cc1e8fc3acee04aded318e3e93278d3fd9a4f24c12d8"
+      },
+      "DescendingBox.lean": {
+        "path": "sources/DescendingBox.lean",
+        "sha256": "b01cc3aec41695e5c9317111f3826aecbdda17c026df122fc4a1a95e2d6f9607"
+      },
+      "DescendingRemainder.lean": {
+        "path": "sources/DescendingRemainder.lean",
+        "sha256": "be697c875f1ead823a3e8c3a6b5b2044f804ccf90bbdf0c94f0f9f03daef67d6"
+      },
+      "UniversalRemainder.lean": {
+        "path": "sources/UniversalRemainder.lean",
+        "sha256": "596131020ea502d88b7a4a4e61bb7e4f32cafaa893ff13d43938ecf58a8353ad"
+      },
+      "UniversalReview.lean": {
+        "path": "sources/UniversalReview.lean",
+        "sha256": "12db3e85f91974a524685120f33fc43e13ac2e98e6db758f414697667b0492ca"
+      }
+    }
+  },
+  "ternary": {
+    "module": "FullTernaryReview",
+    "receipt": "receipts/ternary.json",
+    "sources": {
+      "FourScalar.lean": {
+        "path": "sources/FourScalar.lean",
+        "sha256": "1adb7457ed9f07ae342044062420ad7270da2f36a1943022d0c02fe2c9e63729"
+      },
+      "FourPhase.lean": {
+        "path": "sources/FourPhase.lean",
+        "sha256": "235abdd0d3e818fa721d75454975113f0c7d1455135b8b720c837fff71e0e57b"
+      },
+      "FourPolynomial.lean": {
+        "path": "sources/FourPolynomial.lean",
+        "sha256": "6b24e9d5a4ca36096a9208eb9ef370446adf12bdf0f86a7255114c5355568c00"
+      },
+      "FourIdentities.lean": {
+        "path": "sources/FourIdentities.lean",
+        "sha256": "18420057c7d52171377d340be637bf0023b499b6b1632e62cf20c217e0ac64bd"
+      },
+      "FourProbability.lean": {
+        "path": "sources/FourProbability.lean",
+        "sha256": "6a39e1050e778c1e96840d4f5edb136912d6c0bd46e3f1b0cf50eb072356c8da"
+      },
+      "TernaryWidths.lean": {
+        "path": "sources/TernaryWidths.lean",
+        "sha256": "9ba951f523dcb9da9e00150c2eb3024942fa0d0644066a349ab5781f0adff56c"
+      },
+      "TernaryOwners.lean": {
+        "path": "sources/TernaryOwners.lean",
+        "sha256": "dde6d4ff07ae2778b43550986e9fcecef0affd381b9c5b152a281041d00fd5b8"
+      },
+      "SourcePartition.lean": {
+        "path": "sources/SourcePartition.lean",
+        "sha256": "756d12663c82f3e09629550d5edec43b02a520c831121f550440cdf8de87d361"
+      },
+      "GroupedOutcome.lean": {
+        "path": "sources/GroupedOutcome.lean",
+        "sha256": "b148d6732f3fdd51e6b92152c9f8f8cad570ccd7a86b95dd48dc95a00a79cba2"
+      },
+      "G3Blocks.lean": {
+        "path": "sources/G3Blocks.lean",
+        "sha256": "badb2d26b84ec6b43819f8b03316d3a97449b72d861acca90a8e88eb826e7ab1"
+      },
+      "G3Median.lean": {
+        "path": "sources/G3Median.lean",
+        "sha256": "d5a87df43d247c958cb8c4a7e485b82cf95832081cdfe94c2e58e43b61b10356"
+      },
+      "G3Regular.lean": {
+        "path": "sources/G3Regular.lean",
+        "sha256": "4c67f7fe8dd3e1d28cf2dfd671b87a477deeba4e5702127e5ba3f83bd24b9757"
+      },
+      "CanonicalBlocks.lean": {
+        "path": "sources/CanonicalBlocks.lean",
+        "sha256": "4146225cc4eb206fff22b587c8e522ee53565d59de523c2bd98f2f28fe23d378"
+      },
+      "G3Remainders.lean": {
+        "path": "sources/G3Remainders.lean",
+        "sha256": "e811218ad96f44532aa2bf9c88504c66a5f3b4333f134790eaa0abd2a5501592"
+      },
+      "G3ExternalFour.lean": {
+        "path": "sources/G3ExternalFour.lean",
+        "sha256": "25f5dbca88290488261813dc50e631f556d776d0f0b809e6b5224764536dfd31"
+      },
+      "G3Rotation.lean": {
+        "path": "sources/G3Rotation.lean",
+        "sha256": "9df6b7ad635495c1d7e51edad5c717eb0326e49e71d2699848ab8781b96d3bcb"
+      },
+      "AssembleOperators.lean": {
+        "path": "sources/AssembleOperators.lean",
+        "sha256": "608b1eaf887e6f3881a8dcc8cfdae5bbb62244e7b757ba12dd460482e62a6ff6"
+      },
+      "G3Test.lean": {
+        "path": "sources/G3Test.lean",
+        "sha256": "254094acd02c6837f0569f16036ba5b08e924158d78d45c69d2968ab018f6bfa"
+      },
+      "G3Fair.lean": {
+        "path": "sources/G3Fair.lean",
+        "sha256": "e87c1105c13488328bef9c31696f09a2ddc76c3428cb7b337f7af1522c99c0ac"
+      },
+      "FairCost.lean": {
+        "path": "sources/FairCost.lean",
+        "sha256": "14b22ff6ba28ff2e758bd2dd4aadf322ca922ad9c18f630950e41668060d4054"
+      },
+      "G3ResidualExternal.lean": {
+        "path": "sources/G3ResidualExternal.lean",
+        "sha256": "5a9b807f841df7f77a147778b4fed950099b016ab723c5eaa6e197a193a97dda"
+      },
+      "CompleteComparison.lean": {
+        "path": "sources/CompleteComparison.lean",
+        "sha256": "f8d0dc04307bd3e64a51e15b25f2069de2c613054a6189a87ee4c4ccb5b99366"
+      },
+      "FourActual.lean": {
+        "path": "sources/FourActual.lean",
+        "sha256": "ff93e88c7e9477df6a75db138fa85dea0f5b66c6cae6a946703b8e83d7051592"
+      },
+      "TernaryTerminal.lean": {
+        "path": "sources/TernaryTerminal.lean",
+        "sha256": "aef63c4caf70b45e6ab71902a3efd66aa074a198f18c5f91d2142e73c1b42764"
+      },
+      "FourExecution.lean": {
+        "path": "sources/FourExecution.lean",
+        "sha256": "edaa60a3924e6948a7415e0ee132560bf8b1f1c6ff5780a64428c517234a9a6b"
+      },
+      "FourTail.lean": {
+        "path": "sources/FourTail.lean",
+        "sha256": "1b8236868ba77e633fd3530d1cdc8595e0810cd24dfde5c093cf95d25505aa07"
+      },
+      "FourEmbedding.lean": {
+        "path": "sources/FourEmbedding.lean",
+        "sha256": "634075550f38947726db55c51ea78da57a03acd9d77af4f68cc7cf19053316af"
+      },
+      "FourTailBinomial.lean": {
+        "path": "sources/FourTailBinomial.lean",
+        "sha256": "fa7ba9e77042b898db18ff80b241f48f56dc2a8fa526d4727e3b3ecbe87589d1"
+      },
+      "FourGrouped.lean": {
+        "path": "sources/FourGrouped.lean",
+        "sha256": "40ac765800b4e1b97f3ef03cd5813a8505207005cdfc222e6af8681eb7d32db9"
+      },
+      "FourFairReference.lean": {
+        "path": "sources/FourFairReference.lean",
+        "sha256": "03836b23ac355b1a60794dcec9c8cc7fc2e75d485079811bb9909f0a3b51de73"
+      },
+      "G3ResidualMarked.lean": {
+        "path": "sources/G3ResidualMarked.lean",
+        "sha256": "fbb534f08b256ae3215e38228150eb4a725fb5e73c546f6e544ea9bca5910d50"
+      },
+      "GroupedBounds.lean": {
+        "path": "sources/GroupedBounds.lean",
+        "sha256": "d53cc2cd3d9f81d1615745ddb328d83336af0bceeb088260d3a3d0ac59f71b71"
+      },
+      "ThreeFinal.lean": {
+        "path": "sources/ThreeFinal.lean",
+        "sha256": "ef581ac13a51510e2d6699adb0fa0f8ff38fd12ffbde7c2567b005d5b5b57b22"
+      },
+      "AssemblyWeight.lean": {
+        "path": "sources/AssemblyWeight.lean",
+        "sha256": "ed4f9d7a6af6018c24687cbe2b7d71e9b1802256a32cb60d1ee381b8e60348d9"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "IdleGaps.lean": {
+        "path": "sources/IdleGaps.lean",
+        "sha256": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0"
+      },
+      "GroupMass.lean": {
+        "path": "sources/GroupMass.lean",
+        "sha256": "7d72c7a419ac0bf0900959e55fd02ec9db5f0242a94a353ceda75d44591d50cb"
+      },
+      "PhysicalOne.lean": {
+        "path": "sources/PhysicalOne.lean",
+        "sha256": "6ac6c0150c402364cd742214b698e02d72f58be04d3549f16e9c320f8f6c1d9c"
+      },
+      "ThreeStrict.lean": {
+        "path": "sources/ThreeStrict.lean",
+        "sha256": "e70154c776357e487a2a2d42592f5dc78827cd816762f1ee063f197fd2fe8cdf"
+      },
+      "FullTernaryReview.lean": {
+        "path": "sources/FullTernaryReview.lean",
+        "sha256": "4c0e3a4498986b04524bca6404e75448328939096cb8a1aa9ca946351fbc3c48"
+      }
+    }
+  },
+  "second-two": {
+    "module": "ParityReview",
+    "receipt": "receipts/second-two.json",
+    "sources": {
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "ThreeTwoParity.lean": {
+        "path": "sources/ThreeTwoParity.lean",
+        "sha256": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698"
+      },
+      "OddPhysical.lean": {
+        "path": "sources/OddPhysical.lean",
+        "sha256": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9"
+      },
+      "PairedOwners.lean": {
+        "path": "sources/PairedOwners.lean",
+        "sha256": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df"
+      },
+      "RaggedOwners.lean": {
+        "path": "sources/RaggedOwners.lean",
+        "sha256": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4"
+      },
+      "PhysicalRows.lean": {
+        "path": "sources/PhysicalRows.lean",
+        "sha256": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5"
+      },
+      "RawBridge.lean": {
+        "path": "sources/RawBridge.lean",
+        "sha256": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22"
+      },
+      "ParityPointwise.lean": {
+        "path": "sources/ParityPointwise.lean",
+        "sha256": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192"
+      },
+      "ParityTerminal.lean": {
+        "path": "sources/ParityTerminal.lean",
+        "sha256": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c"
+      },
+      "OddTerminal.lean": {
+        "path": "sources/OddTerminal.lean",
+        "sha256": "6e079178870e6d2d6d7b926c0588bb70bea4303baa54d58bc5b4c9532183ad52"
+      },
+      "ThreeTwoOwners.lean": {
+        "path": "sources/ThreeTwoOwners.lean",
+        "sha256": "25d8525f6cd3aeb89efb5c8daa890a3eecca4d822e0d4bbe9c62dd3d20be0455"
+      },
+      "ThreeTwoTerminal.lean": {
+        "path": "sources/ThreeTwoTerminal.lean",
+        "sha256": "113ed18e67e367840bb55c8495d63a221022d4fc927bd4e9f9d21fc405c37945"
+      },
+      "ParityStrict.lean": {
+        "path": "sources/ParityStrict.lean",
+        "sha256": "c667e3541a4c8f7ec3e7e6e9561f983cb4d5300573615cd9cd94e4abeee95434"
+      },
+      "ParitySlope.lean": {
+        "path": "sources/ParitySlope.lean",
+        "sha256": "82a8f7e362e3a176ec0f9582beaed17f89c12eee649d7a159e776d6f56e02fbf"
+      },
+      "ParityBudget.lean": {
+        "path": "sources/ParityBudget.lean",
+        "sha256": "1bdb05d11a68001e79ee42ffc90336109f19cd64fb44244bec459e7dd7fad530"
+      },
+      "ParityReview.lean": {
+        "path": "sources/ParityReview.lean",
+        "sha256": "1bd68e9482d7a670456a9841fb18fe0fd93a4e7f42bba354d0922a77bf4a34b6"
+      }
+    }
+  },
+  "first-two": {
+    "module": "TwoFirstReview",
+    "receipt": "receipts/first-two.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "TwoFirstGeometry.lean": {
+        "path": "sources/TwoFirstGeometry.lean",
+        "sha256": "879e3631c2f5d3c8b8bf4a61a73fcef7194a53eee77c4315aeccacad4a722294"
+      },
+      "HalfArc.lean": {
+        "path": "sources/HalfArc.lean",
+        "sha256": "6135a94a0977f21f1cdb9f2e49479adc45cefaeaefd13d3767aa485ab9ba3096"
+      },
+      "TwoFirstCounts.lean": {
+        "path": "sources/TwoFirstCounts.lean",
+        "sha256": "b22aa5f91407f17a03f3ea0e22882ca7522c81c916c44d07c82647058c5d727b"
+      },
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "TwoSources.lean": {
+        "path": "sources/TwoSources.lean",
+        "sha256": "9e01634f36e70dee0e7b9585aeb9bf5a07f323d443f9e7d9f927b49e6d5c8f4f"
+      },
+      "TwoFirstTerminal.lean": {
+        "path": "sources/TwoFirstTerminal.lean",
+        "sha256": "eed74da7d1e2f2e7c98eb27f150989d6a321eff807128e1ca77f388e66782e23"
+      },
+      "TwoFirstEnergy.lean": {
+        "path": "sources/TwoFirstEnergy.lean",
+        "sha256": "cb04211758917fdfde0b039793cce9f7856e86afce2cde1a14136caeac56663c"
+      },
+      "CircleLaw.lean": {
+        "path": "sources/CircleLaw.lean",
+        "sha256": "d3e7f8bff3e59bf72cf6744295edf4360553b12f7bd6501e8366f2c0d38ec1ba"
+      },
+      "TwoFirstFinal.lean": {
+        "path": "sources/TwoFirstFinal.lean",
+        "sha256": "4c126c00c02c4b2bb4152e77e6f0ff98c5d2a3498c9715a69e43b67e7b717d60"
+      },
+      "TwoFirstReview.lean": {
+        "path": "sources/TwoFirstReview.lean",
+        "sha256": "4d5a0daba40d6ef14f8df8c6a2923d4856cb68e2fc9160b0a6426449acb477bd"
+      }
+    }
+  },
+  "compact": {
+    "module": "Review",
+    "receipt": "receipts/compact.json",
+    "sources": {
+      "TruncatedClock.lean": {
+        "path": "sources/TruncatedClock.lean",
+        "sha256": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "AbelBands.lean": {
+        "path": "sources/AbelBands.lean",
+        "sha256": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24"
+      },
+      "IntegerBands.lean": {
+        "path": "sources/IntegerBands.lean",
+        "sha256": "e8dec0a04c7e01ad3c963a962b7c6809b3a07977b1ef2a75cd9bbb2bf9ab13ff"
+      },
+      "ActualBands.lean": {
+        "path": "sources/ActualBands.lean",
+        "sha256": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "TwoFirstEnergy.lean": {
+        "path": "sources/TwoFirstEnergy.lean",
+        "sha256": "cb04211758917fdfde0b039793cce9f7856e86afce2cde1a14136caeac56663c"
+      },
+      "GridPart00.lean": {
+        "path": "sources/GridPart00.lean",
+        "sha256": "b092a60a8b2cd33ed0c61983fbadca4f4e8a630eeac8d83f138105eed1ef6f67"
+      },
+      "GridPart01.lean": {
+        "path": "sources/GridPart01.lean",
+        "sha256": "e0fb9b5e3788f19d274cfc31ccb6413949844945c7dd6ad40cdc7eb60524abd7"
+      },
+      "GridPart02.lean": {
+        "path": "sources/GridPart02.lean",
+        "sha256": "d03134143815f463ca6a8bc34bca3dfa95d46d9fa5125566108bcf88966c52d9"
+      },
+      "GridPart03.lean": {
+        "path": "sources/GridPart03.lean",
+        "sha256": "4d59103da8360bb28756f93d8aa2980e2b1149541d8e665fffe8342a835a136f"
+      },
+      "GridPart04.lean": {
+        "path": "sources/GridPart04.lean",
+        "sha256": "b70d1e7ac94ed7eb885a315e8fd5df95f6d4b3bad3ded53ae8c9bf3ab85fa625"
+      },
+      "GridPart05.lean": {
+        "path": "sources/GridPart05.lean",
+        "sha256": "6a7b4bbb92371b6012f8d58475d66cfb04d5ad677407a4818122cfd00186eb36"
+      },
+      "GridPart06.lean": {
+        "path": "sources/GridPart06.lean",
+        "sha256": "d81bdc6c169ffc396b309e0621526cdbd258cc62407604bb3c68a4ec8f9646e1"
+      },
+      "GridPart07.lean": {
+        "path": "sources/GridPart07.lean",
+        "sha256": "e745c992e62501341caa129eb2c3dbf3fc2909640e82654b4d9bf2a4483550e7"
+      },
+      "GridPart08.lean": {
+        "path": "sources/GridPart08.lean",
+        "sha256": "c4c65a47567d06c961eb2a418cdf3e062706e661b4807bdb794ccf7d68a29ea2"
+      },
+      "GridPart09.lean": {
+        "path": "sources/GridPart09.lean",
+        "sha256": "7db0c11aac5160ed1268bd72cb79775a3fcfa920d7b6d460fdcfb328ac1a2b25"
+      },
+      "GridPart10.lean": {
+        "path": "sources/GridPart10.lean",
+        "sha256": "f9c82992b28e49dd3d58fd4a8d4459c4f0d17bea0f22a5272068a26a69494f5d"
+      },
+      "GridPart11.lean": {
+        "path": "sources/GridPart11.lean",
+        "sha256": "9a32d8316276bfffcadf1be6c472efb97d694f0958c9eee8dd28dbd2907c67bd"
+      },
+      "GridPart12.lean": {
+        "path": "sources/GridPart12.lean",
+        "sha256": "8fc811f75dfe2508849ce8925cd1850ee0cb7920308e51babafa942e7724fce0"
+      },
+      "GridAudit.lean": {
+        "path": "sources/GridAudit.lean",
+        "sha256": "3f7e1c65a4d694e2eaf646663ca2921c52bfd83e4165a726c88fb6409f7be565"
+      },
+      "ActualGrid.lean": {
+        "path": "sources/ActualGrid.lean",
+        "sha256": "7e0c04fba00fd3a5a636c712f794cea40a7406fd395d4e422be992ab894fb269"
+      },
+      "Review.lean": {
+        "path": "sources/Review.lean",
+        "sha256": "1a65dca17afddf847d6a31323b8e1310ce590f06cd744ab701844f0f9037b122"
+      }
+    }
+  },
+  "long": {
+    "module": "TailReview",
+    "receipt": "receipts/long.json",
+    "sources": {
+      "TruncatedClock.lean": {
+        "path": "sources/TruncatedClock.lean",
+        "sha256": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "AbelBands.lean": {
+        "path": "sources/AbelBands.lean",
+        "sha256": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24"
+      },
+      "ActualBands.lean": {
+        "path": "sources/ActualBands.lean",
+        "sha256": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc"
+      },
+      "LongTail.lean": {
+        "path": "sources/LongTail.lean",
+        "sha256": "1dd9102bd2a43994803bb142d3d356b27ee0b0076db2e0b5731b13921f2c63f7"
+      },
+      "TailProfile.lean": {
+        "path": "sources/TailProfile.lean",
+        "sha256": "86d75108a1575f7252c9e2b946743df918ca0a1550a5b1fb019f77f287017b00"
+      },
+      "TailTables.lean": {
+        "path": "sources/TailTables.lean",
+        "sha256": "4944323a20ebb910cbbcf4e122d0d1b24a8044665319acaae65bb8807992af89"
+      },
+      "TailIntegral.lean": {
+        "path": "sources/TailIntegral.lean",
+        "sha256": "fdc22546e0b8895576ad6dc7d5d0239fc6b8d834e78b84b583b078d436de8ea4"
+      },
+      "ActualLong.lean": {
+        "path": "sources/ActualLong.lean",
+        "sha256": "aee9fe45f9c2fd401fd2ddedb562aded4d28b4b7c16155c423b6a20b189c1bcc"
+      },
+      "TailReview.lean": {
+        "path": "sources/TailReview.lean",
+        "sha256": "1a600c13c7670e59dec474eb3b7c458c650ae55681eba38cb637b32dd5c22c0d"
+      }
+    }
+  },
+  "physical-area": {
+    "module": "PhysicalAssignedReview",
+    "receipt": "receipts/physical-area.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "TruncatedClock.lean": {
+        "path": "sources/TruncatedClock.lean",
+        "sha256": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b"
+      },
+      "AbelBands.lean": {
+        "path": "sources/AbelBands.lean",
+        "sha256": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24"
+      },
+      "ActualBands.lean": {
+        "path": "sources/ActualBands.lean",
+        "sha256": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "SpectrumProfile.lean": {
+        "path": "sources/SpectrumProfile.lean",
+        "sha256": "945d66c7b9d2ea15e83de83dbea91042ca37352ef220a6136cb98f55e58e4ca5"
+      },
+      "SpectrumReference.lean": {
+        "path": "sources/SpectrumReference.lean",
+        "sha256": "c15eb3d153131311b6b69cd05bbdc16509cae64e153eb704f921ad70b7fe6e2f"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "PhysicalHighClock.lean": {
+        "path": "sources/PhysicalHighClock.lean",
+        "sha256": "a7f19a3367c5a05fee630b5b184160ea594f8e83aeb394018cafa7b94c03e567"
+      },
+      "UniformHighClock.lean": {
+        "path": "sources/UniformHighClock.lean",
+        "sha256": "fbc5013d36104c3a94e80c906164eb73e6c9ad17a22b8314642f17e4b52ab2ec"
+      },
+      "PhysicalClock.lean": {
+        "path": "sources/PhysicalClock.lean",
+        "sha256": "1e91406cb232a0c8f1cf3b93115d24778870b994b0576a9e8087a78272283a22"
+      },
+      "LongTail.lean": {
+        "path": "sources/LongTail.lean",
+        "sha256": "1dd9102bd2a43994803bb142d3d356b27ee0b0076db2e0b5731b13921f2c63f7"
+      },
+      "TailProfile.lean": {
+        "path": "sources/TailProfile.lean",
+        "sha256": "86d75108a1575f7252c9e2b946743df918ca0a1550a5b1fb019f77f287017b00"
+      },
+      "TailIntegral.lean": {
+        "path": "sources/TailIntegral.lean",
+        "sha256": "fdc22546e0b8895576ad6dc7d5d0239fc6b8d834e78b84b583b078d436de8ea4"
+      },
+      "PhysicalClockIntegral.lean": {
+        "path": "sources/PhysicalClockIntegral.lean",
+        "sha256": "9245a57523c123541b1a6d52643329a919b820b03cc048eda949ab74b715751e"
+      },
+      "PhysicalHeatRecurrence.lean": {
+        "path": "sources/PhysicalHeatRecurrence.lean",
+        "sha256": "cbea428c821d9fa569de6d4c11a1eb5208c137a4b5eb5eb60938cbe49b1af998"
+      },
+      "PhysicalHeatBudget.lean": {
+        "path": "sources/PhysicalHeatBudget.lean",
+        "sha256": "7062afbb3a9912d45beb1c097250d443f2a0cc608e5e1f8d8867ed1d04d1b567"
+      },
+      "PhysicalHeatMass.lean": {
+        "path": "sources/PhysicalHeatMass.lean",
+        "sha256": "7f8713648000de72ece2d5844c0429b6f68549020163ebc9d00a0a82371a9171"
+      },
+      "PhysicalRationalBudget.lean": {
+        "path": "sources/PhysicalRationalBudget.lean",
+        "sha256": "61c48acaa2ae682087a0ed78cf33956e84fd943a132293650add9e87f166a2fb"
+      },
+      "TailTables.lean": {
+        "path": "sources/TailTables.lean",
+        "sha256": "4944323a20ebb910cbbcf4e122d0d1b24a8044665319acaae65bb8807992af89"
+      },
+      "PhysicalRankArea.lean": {
+        "path": "sources/PhysicalRankArea.lean",
+        "sha256": "ab5ad5a490f7810197e2215c84cea6ada0ba302d335ab92e30494172d8a2dc68"
+      },
+      "PhysicalIntegerBudget.lean": {
+        "path": "sources/PhysicalIntegerBudget.lean",
+        "sha256": "9c3e145d02516cc6caca635bb9fb1ebde014c189b7493dd60766c40318f14bab"
+      },
+      "PhysicalIntegerRows.lean": {
+        "path": "sources/PhysicalIntegerRows.lean",
+        "sha256": "c9ebb9bd91c3516c7db9bb7919b55fb7a8deac0287df5266c81c282df1936e19"
+      },
+      "PhysicalHeatRows.lean": {
+        "path": "sources/PhysicalHeatRows.lean",
+        "sha256": "06ff07e81617ec9d249a2b60ba75fbab70fbbd2ea0acd15f3ddd1b1d67905095"
+      },
+      "PhysicalAssignedHeat.lean": {
+        "path": "sources/PhysicalAssignedHeat.lean",
+        "sha256": "ca5770be1039e52cbe99cc425fb91804de762d458f14b4ae77bed8d3630c8cbe"
+      },
+      "PhysicalAssignedReview.lean": {
+        "path": "sources/PhysicalAssignedReview.lean",
+        "sha256": "758eb7ca2d4aaf5904722899a0f253cd22c16c713ea6b291a44b4e39defdf587"
+      }
+    }
+  },
+  "first-error": {
+    "module": "FirstErrorReview",
+    "receipt": "receipts/first-error.json",
+    "sources": {
+      "PhysicalDrift.lean": {
+        "path": "sources/PhysicalDrift.lean",
+        "sha256": "8e6d3f10ebb33ca0a2a1d5566ea2c0c33f9352c93e4e973c2dc9cd4eb8776615"
+      },
+      "ArcDeviation.lean": {
+        "path": "sources/ArcDeviation.lean",
+        "sha256": "3b6aad611bbc2c048171308f1f581a699679b1cfacbc29aadb7e0f53ea5d5510"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "HitFourier.lean": {
+        "path": "sources/HitFourier.lean",
+        "sha256": "b53c6cf43718a6a4b0b242bdbd5644096bb03ca9f3fd1cc3ea51c4256eedfa52"
+      },
+      "PhysicalHitModes.lean": {
+        "path": "sources/PhysicalHitModes.lean",
+        "sha256": "55a2d2c73748815d3ee617c34b0f558b1ce3a0ce9caa87c33ea887d3d0ca0dd7"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "FoldModes.lean": {
+        "path": "sources/FoldModes.lean",
+        "sha256": "ee6959e993e2d48a6809e0fd12b2b9b4b25ef98f89cf9ce3dcc16e7ccedc2908"
+      },
+      "ArcModeIntegral.lean": {
+        "path": "sources/ArcModeIntegral.lean",
+        "sha256": "f28ab6a6be2f8e1a2eac74b928a02fcbd2c9b69718b24390f9f1909a84bee0b3"
+      },
+      "AllGapAssembly.lean": {
+        "path": "sources/AllGapAssembly.lean",
+        "sha256": "d81c283d604470fbd52d3be31ab06a7a5d16510d5f8eea8309e3b100b8c373af"
+      },
+      "FirstConjecture.lean": {
+        "path": "sources/FirstConjecture.lean",
+        "sha256": "739b7837145ab9673d683302fb81e1072a5a4a2b6ee21dd7d88bc8be5733fc48"
+      },
+      "FirstErrorReview.lean": {
+        "path": "sources/FirstErrorReview.lean",
+        "sha256": "52bf0cbb299f3d6b5ac8a99fb3ce9a3f3106f1d561489429eb54b2a0d9a92a59"
+      }
+    }
+  },
+  "quantitative-three-pass": {
+    "module": "CostReview",
+    "receipt": "receipts/quantitative-three-pass.json",
+    "sources": {
+      "ShapeClock.lean": {
+        "path": "sources/ShapeClock.lean",
+        "sha256": "fabb57c121a304a1c91063ef333117dc934293159eefc41983a9b93e510d4de8"
+      },
+      "WallisError.lean": {
+        "path": "sources/WallisError.lean",
+        "sha256": "be9f1b91049b6146a669d97af781cbf14c81164cdd03894a48c17e8cd0ce2870"
+      },
+      "PreliminaryPasses.lean": {
+        "path": "sources/PreliminaryPasses.lean",
+        "sha256": "84988c99e3a9d5a4bd3f0bc69688de02531ccac510fd3cec66ff3459b7198af5"
+      },
+      "PreliminaryWindow.lean": {
+        "path": "sources/PreliminaryWindow.lean",
+        "sha256": "14e8473138796c6d28deee304202e50bf6c3446e03b0a8b2764b9dd978e93d89"
+      },
+      "SpatialGridRate.lean": {
+        "path": "sources/SpatialGridRate.lean",
+        "sha256": "0b9aeb13fdf747fc03367d7e2eda2174969064afbfb264d09b4623a4eaa6ddec"
+      },
+      "PhaseRate.lean": {
+        "path": "sources/PhaseRate.lean",
+        "sha256": "22f097c3d72a9c0b53180ee2b2184d7189cb727f80cd75db5071ff4f0930b187"
+      },
+      "BlockRate.lean": {
+        "path": "sources/BlockRate.lean",
+        "sha256": "867ee968325cab32d706a7bc0179d179c08076a441c2bb1d502296a4f3d716e9"
+      },
+      "PhysicalVarianceRate.lean": {
+        "path": "sources/PhysicalVarianceRate.lean",
+        "sha256": "e88fcbc9947c1f9fca1c38c5329bba82235e129a5c27edb523122b9c21e307d9"
+      },
+      "CrossFloor.lean": {
+        "path": "sources/CrossFloor.lean",
+        "sha256": "7f60fa473f1061b52ad4eb90b0424273770c470a71f4aff7c8adc4b64051c335"
+      },
+      "ThresholdRate.lean": {
+        "path": "sources/ThresholdRate.lean",
+        "sha256": "8990bc63959108c2474bb91b7ce08438cd97c144dd8d5d06b1a72cbfdbe54cf8"
+      },
+      "LastAssembly.lean": {
+        "path": "sources/LastAssembly.lean",
+        "sha256": "95b28fdf5969d956ac8e91759626d320d17cf7eeee63228c808ba41ad4b2745d"
+      },
+      "OwnerRate.lean": {
+        "path": "sources/OwnerRate.lean",
+        "sha256": "68ecb8a8090f354674db0981c112ead549f039728c582a1138c9988f65fed9dd"
+      },
+      "FieldAssembly.lean": {
+        "path": "sources/FieldAssembly.lean",
+        "sha256": "cd1279582b12dd57e954a19e929d69acb1ae917b6e21b234553f3448638ee241"
+      },
+      "ArcNormalRate.lean": {
+        "path": "sources/ArcNormalRate.lean",
+        "sha256": "a641e521df783cce620cf33920f35dccac8748ebe59859062f9c7bb59fa04d3b"
+      },
+      "CoprimeRate.lean": {
+        "path": "sources/CoprimeRate.lean",
+        "sha256": "1f6268724751d8b40308f385814f2a254e788964153db6a037f6557eea55a3a8"
+      },
+      "AbsKernel.lean": {
+        "path": "sources/AbsKernel.lean",
+        "sha256": "563fd09b9464dcd99610bb1d5d9227c591b558302bfc5692cbc6f31e1a8b1958"
+      },
+      "IndependentAbs.lean": {
+        "path": "sources/IndependentAbs.lean",
+        "sha256": "d6d09f1b1737dcc98ff7fe502dd4d0344dac30de0309b7bffe184a1f5911c3fc"
+      },
+      "NormalAbs.lean": {
+        "path": "sources/NormalAbs.lean",
+        "sha256": "f3e46a525c8c9243c1fb892fb35f1d0a8dff221343b2de062c1f9adfe7ebb72c"
+      },
+      "AbsoluteMoment.lean": {
+        "path": "sources/AbsoluteMoment.lean",
+        "sha256": "39b4e5aae005bbcf80d8b15eca28a59116edf884e0f00f5c90b0bff97b9b9ae1"
+      },
+      "CoprimeActual.lean": {
+        "path": "sources/CoprimeActual.lean",
+        "sha256": "6297d7b3ec681b723dc401ff95be13cb3ff1afc0fd95600b9225db2563b3f9f4"
+      },
+      "CrossThresholdRate.lean": {
+        "path": "sources/CrossThresholdRate.lean",
+        "sha256": "a0d0a39a6869ee7d61a2444622090296df988c0426c08d53e66264d8a20fad63"
+      },
+      "CrossCentered.lean": {
+        "path": "sources/CrossCentered.lean",
+        "sha256": "ab2b4af00550a063a0e640d0ac40803cca0bbfad03f93c0e3bfe73b0cac6c20c"
+      },
+      "CrossNormalRate.lean": {
+        "path": "sources/CrossNormalRate.lean",
+        "sha256": "ba5ec6e44774ed7bf270ef567b3a6b86c8298c78cb408772df22798f21b3b9ba"
+      },
+      "FixedDivisorRate.lean": {
+        "path": "sources/FixedDivisorRate.lean",
+        "sha256": "d5de982ce36bbbc992abc600f689e9fdfb66f855afbf4c8a76d941f925be36e1"
+      },
+      "TotalWindow.lean": {
+        "path": "sources/TotalWindow.lean",
+        "sha256": "1f61961ce009ec791d24923adb0efb90b2e9f7924443fa8d95f79f50148bb4d7"
+      },
+      "ClockTransfer.lean": {
+        "path": "sources/ClockTransfer.lean",
+        "sha256": "1a22bee69c1cd34d1511429d37f9bc8787beff01219fbcd5f984383b0feef7b9"
+      },
+      "CriticalWindowRate.lean": {
+        "path": "sources/CriticalWindowRate.lean",
+        "sha256": "3288ac0ac1e2eb8b89932c1bfe31ca3e88eed166c2d4354be11410aff56d9952"
+      },
+      "FinalWindow.lean": {
+        "path": "sources/FinalWindow.lean",
+        "sha256": "26eaf265249b01fec9896eece53a4c69d1f4f21db137dcbddffa58cd51eeb1fa"
+      },
+      "CompactCost.lean": {
+        "path": "sources/CompactCost.lean",
+        "sha256": "899dc8b904c9081b53686a3b43ce9ef937a9e763aef222ec7eea7f121801f2a6"
+      },
+      "GapRecovery.lean": {
+        "path": "sources/GapRecovery.lean",
+        "sha256": "68e995c52c7aa0c4a488cc652b52423181f098451a06ec3895027f916605c29a"
+      },
+      "CostReview.lean": {
+        "path": "sources/CostReview.lean",
+        "sha256": "e6ac4111fd777a15adb0dc6a0fd5dec489577820ecdde06d1fc66679a82649c9"
+      }
+    }
+  },
+  "domain-active": {
+    "module": "NearFullReview",
+    "receipt": "receipts/domain-active.json",
+    "sources": {
+      "ResidueQuotientLower.lean": {
+        "path": "sources/ResidueQuotientLower.lean",
+        "sha256": "6eb706f672e60e657b98a35d3076d4a9d8cb7f1711ff064b0fd15b10dbe3fdeb"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "IdleGaps.lean": {
+        "path": "sources/IdleGaps.lean",
+        "sha256": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0"
+      },
+      "IdleFirstRms.lean": {
+        "path": "sources/IdleFirstRms.lean",
+        "sha256": "62e3dae8083c69609edd0eec3509da5f975cb656ac2cc245f8f9930386dceef0"
+      },
+      "IdleFirstF09.lean": {
+        "path": "sources/IdleFirstF09.lean",
+        "sha256": "8075f1f0871b8b6596118b7d5bc5ce416f7a091bc1c1a082a56e33d3b29fd497"
+      },
+      "PassPerturbation.lean": {
+        "path": "sources/PassPerturbation.lean",
+        "sha256": "c60a741f353cfce7c8cdf808fd14b32de3dab6d752b5f66751069363c6060b42"
+      },
+      "FixedSecondReference.lean": {
+        "path": "sources/FixedSecondReference.lean",
+        "sha256": "5fbf15294088d037da0d433ab66ecd7140fee96bbea1ed4962342d0107020776"
+      },
+      "TwoTrialFloor.lean": {
+        "path": "sources/TwoTrialFloor.lean",
+        "sha256": "ad3c85cc6421a407ed134026727389c6601d798af0d97614582a7313a0db7f35"
+      },
+      "SourceRegions.lean": {
+        "path": "sources/SourceRegions.lean",
+        "sha256": "2a3cd5ae66cb12b6c1f65c47140be14fc72ac7f67752a67de70717cb1e50d6fa"
+      },
+      "IdleFirstEventual.lean": {
+        "path": "sources/IdleFirstEventual.lean",
+        "sha256": "1af8c7efffe2c1b94de2d4c896d1c6179b819d217d5db41d090bb54ac5547a62"
+      },
+      "NearFullFirst.lean": {
+        "path": "sources/NearFullFirst.lean",
+        "sha256": "3c21eee7913075c9d494b69e9ae44b625f859543bfa70100820be2fc4a9fe6e3"
+      },
+      "NearFullReview.lean": {
+        "path": "sources/NearFullReview.lean",
+        "sha256": "704dea3f697f255fb5a4bb0938d528153fdfb47374fcfe0c476c861e64930e24"
+      }
+    }
+  },
+  "domain-complete": {
+    "module": "CompleteDomainReview",
+    "receipt": "receipts/domain-complete.json",
+    "sources": {
+      "ResidueQuotientLower.lean": {
+        "path": "sources/ResidueQuotientLower.lean",
+        "sha256": "6eb706f672e60e657b98a35d3076d4a9d8cb7f1711ff064b0fd15b10dbe3fdeb"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "IdleGaps.lean": {
+        "path": "sources/IdleGaps.lean",
+        "sha256": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0"
+      },
+      "PairedOwners.lean": {
+        "path": "sources/PairedOwners.lean",
+        "sha256": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df"
+      },
+      "RaggedOwners.lean": {
+        "path": "sources/RaggedOwners.lean",
+        "sha256": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4"
+      },
+      "PhysicalRows.lean": {
+        "path": "sources/PhysicalRows.lean",
+        "sha256": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5"
+      },
+      "RawBridge.lean": {
+        "path": "sources/RawBridge.lean",
+        "sha256": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22"
+      },
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "ThreeTwoParity.lean": {
+        "path": "sources/ThreeTwoParity.lean",
+        "sha256": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698"
+      },
+      "OddPhysical.lean": {
+        "path": "sources/OddPhysical.lean",
+        "sha256": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9"
+      },
+      "ParityPointwise.lean": {
+        "path": "sources/ParityPointwise.lean",
+        "sha256": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192"
+      },
+      "ParityTerminal.lean": {
+        "path": "sources/ParityTerminal.lean",
+        "sha256": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c"
+      },
+      "OddTerminal.lean": {
+        "path": "sources/OddTerminal.lean",
+        "sha256": "6e079178870e6d2d6d7b926c0588bb70bea4303baa54d58bc5b4c9532183ad52"
+      },
+      "TwoFirstGeometry.lean": {
+        "path": "sources/TwoFirstGeometry.lean",
+        "sha256": "879e3631c2f5d3c8b8bf4a61a73fcef7194a53eee77c4315aeccacad4a722294"
+      },
+      "HalfArc.lean": {
+        "path": "sources/HalfArc.lean",
+        "sha256": "6135a94a0977f21f1cdb9f2e49479adc45cefaeaefd13d3767aa485ab9ba3096"
+      },
+      "TwoFirstCounts.lean": {
+        "path": "sources/TwoFirstCounts.lean",
+        "sha256": "b22aa5f91407f17a03f3ea0e22882ca7522c81c916c44d07c82647058c5d727b"
+      },
+      "TwoSources.lean": {
+        "path": "sources/TwoSources.lean",
+        "sha256": "9e01634f36e70dee0e7b9585aeb9bf5a07f323d443f9e7d9f927b49e6d5c8f4f"
+      },
+      "TwoFirstTerminal.lean": {
+        "path": "sources/TwoFirstTerminal.lean",
+        "sha256": "eed74da7d1e2f2e7c98eb27f150989d6a321eff807128e1ca77f388e66782e23"
+      },
+      "TwoFirstEnergy.lean": {
+        "path": "sources/TwoFirstEnergy.lean",
+        "sha256": "cb04211758917fdfde0b039793cce9f7856e86afce2cde1a14136caeac56663c"
+      },
+      "CircleLaw.lean": {
+        "path": "sources/CircleLaw.lean",
+        "sha256": "d3e7f8bff3e59bf72cf6744295edf4360553b12f7bd6501e8366f2c0d38ec1ba"
+      },
+      "TwoFirstFinal.lean": {
+        "path": "sources/TwoFirstFinal.lean",
+        "sha256": "4c126c00c02c4b2bb4152e77e6f0ff98c5d2a3498c9715a69e43b67e7b717d60"
+      },
+      "ConjectureScope.lean": {
+        "path": "sources/ConjectureScope.lean",
+        "sha256": "288746662214bff43c3bd5a3818cc36c724b4f98751b45971c4df32cc790bb53"
+      },
+      "FourScalar.lean": {
+        "path": "sources/FourScalar.lean",
+        "sha256": "1adb7457ed9f07ae342044062420ad7270da2f36a1943022d0c02fe2c9e63729"
+      },
+      "FourPhase.lean": {
+        "path": "sources/FourPhase.lean",
+        "sha256": "235abdd0d3e818fa721d75454975113f0c7d1455135b8b720c837fff71e0e57b"
+      },
+      "FourPolynomial.lean": {
+        "path": "sources/FourPolynomial.lean",
+        "sha256": "6b24e9d5a4ca36096a9208eb9ef370446adf12bdf0f86a7255114c5355568c00"
+      },
+      "FourIdentities.lean": {
+        "path": "sources/FourIdentities.lean",
+        "sha256": "18420057c7d52171377d340be637bf0023b499b6b1632e62cf20c217e0ac64bd"
+      },
+      "FourProbability.lean": {
+        "path": "sources/FourProbability.lean",
+        "sha256": "6a39e1050e778c1e96840d4f5edb136912d6c0bd46e3f1b0cf50eb072356c8da"
+      },
+      "TernaryWidths.lean": {
+        "path": "sources/TernaryWidths.lean",
+        "sha256": "9ba951f523dcb9da9e00150c2eb3024942fa0d0644066a349ab5781f0adff56c"
+      },
+      "TernaryOwners.lean": {
+        "path": "sources/TernaryOwners.lean",
+        "sha256": "dde6d4ff07ae2778b43550986e9fcecef0affd381b9c5b152a281041d00fd5b8"
+      },
+      "SourcePartition.lean": {
+        "path": "sources/SourcePartition.lean",
+        "sha256": "756d12663c82f3e09629550d5edec43b02a520c831121f550440cdf8de87d361"
+      },
+      "GroupedOutcome.lean": {
+        "path": "sources/GroupedOutcome.lean",
+        "sha256": "b148d6732f3fdd51e6b92152c9f8f8cad570ccd7a86b95dd48dc95a00a79cba2"
+      },
+      "G3Blocks.lean": {
+        "path": "sources/G3Blocks.lean",
+        "sha256": "badb2d26b84ec6b43819f8b03316d3a97449b72d861acca90a8e88eb826e7ab1"
+      },
+      "G3Median.lean": {
+        "path": "sources/G3Median.lean",
+        "sha256": "d5a87df43d247c958cb8c4a7e485b82cf95832081cdfe94c2e58e43b61b10356"
+      },
+      "G3Regular.lean": {
+        "path": "sources/G3Regular.lean",
+        "sha256": "4c67f7fe8dd3e1d28cf2dfd671b87a477deeba4e5702127e5ba3f83bd24b9757"
+      },
+      "CanonicalBlocks.lean": {
+        "path": "sources/CanonicalBlocks.lean",
+        "sha256": "4146225cc4eb206fff22b587c8e522ee53565d59de523c2bd98f2f28fe23d378"
+      },
+      "G3Remainders.lean": {
+        "path": "sources/G3Remainders.lean",
+        "sha256": "e811218ad96f44532aa2bf9c88504c66a5f3b4333f134790eaa0abd2a5501592"
+      },
+      "G3ExternalFour.lean": {
+        "path": "sources/G3ExternalFour.lean",
+        "sha256": "25f5dbca88290488261813dc50e631f556d776d0f0b809e6b5224764536dfd31"
+      },
+      "G3Rotation.lean": {
+        "path": "sources/G3Rotation.lean",
+        "sha256": "9df6b7ad635495c1d7e51edad5c717eb0326e49e71d2699848ab8781b96d3bcb"
+      },
+      "AssembleOperators.lean": {
+        "path": "sources/AssembleOperators.lean",
+        "sha256": "608b1eaf887e6f3881a8dcc8cfdae5bbb62244e7b757ba12dd460482e62a6ff6"
+      },
+      "G3Test.lean": {
+        "path": "sources/G3Test.lean",
+        "sha256": "254094acd02c6837f0569f16036ba5b08e924158d78d45c69d2968ab018f6bfa"
+      },
+      "G3Fair.lean": {
+        "path": "sources/G3Fair.lean",
+        "sha256": "e87c1105c13488328bef9c31696f09a2ddc76c3428cb7b337f7af1522c99c0ac"
+      },
+      "FairCost.lean": {
+        "path": "sources/FairCost.lean",
+        "sha256": "14b22ff6ba28ff2e758bd2dd4aadf322ca922ad9c18f630950e41668060d4054"
+      },
+      "G3ResidualExternal.lean": {
+        "path": "sources/G3ResidualExternal.lean",
+        "sha256": "5a9b807f841df7f77a147778b4fed950099b016ab723c5eaa6e197a193a97dda"
+      },
+      "CompleteComparison.lean": {
+        "path": "sources/CompleteComparison.lean",
+        "sha256": "f8d0dc04307bd3e64a51e15b25f2069de2c613054a6189a87ee4c4ccb5b99366"
+      },
+      "FourActual.lean": {
+        "path": "sources/FourActual.lean",
+        "sha256": "ff93e88c7e9477df6a75db138fa85dea0f5b66c6cae6a946703b8e83d7051592"
+      },
+      "TernaryTerminal.lean": {
+        "path": "sources/TernaryTerminal.lean",
+        "sha256": "aef63c4caf70b45e6ab71902a3efd66aa074a198f18c5f91d2142e73c1b42764"
+      },
+      "FourExecution.lean": {
+        "path": "sources/FourExecution.lean",
+        "sha256": "edaa60a3924e6948a7415e0ee132560bf8b1f1c6ff5780a64428c517234a9a6b"
+      },
+      "FourTail.lean": {
+        "path": "sources/FourTail.lean",
+        "sha256": "1b8236868ba77e633fd3530d1cdc8595e0810cd24dfde5c093cf95d25505aa07"
+      },
+      "FourEmbedding.lean": {
+        "path": "sources/FourEmbedding.lean",
+        "sha256": "634075550f38947726db55c51ea78da57a03acd9d77af4f68cc7cf19053316af"
+      },
+      "FourTailBinomial.lean": {
+        "path": "sources/FourTailBinomial.lean",
+        "sha256": "fa7ba9e77042b898db18ff80b241f48f56dc2a8fa526d4727e3b3ecbe87589d1"
+      },
+      "FourGrouped.lean": {
+        "path": "sources/FourGrouped.lean",
+        "sha256": "40ac765800b4e1b97f3ef03cd5813a8505207005cdfc222e6af8681eb7d32db9"
+      },
+      "FourFairReference.lean": {
+        "path": "sources/FourFairReference.lean",
+        "sha256": "03836b23ac355b1a60794dcec9c8cc7fc2e75d485079811bb9909f0a3b51de73"
+      },
+      "G3ResidualMarked.lean": {
+        "path": "sources/G3ResidualMarked.lean",
+        "sha256": "fbb534f08b256ae3215e38228150eb4a725fb5e73c546f6e544ea9bca5910d50"
+      },
+      "GroupedBounds.lean": {
+        "path": "sources/GroupedBounds.lean",
+        "sha256": "d53cc2cd3d9f81d1615745ddb328d83336af0bceeb088260d3a3d0ac59f71b71"
+      },
+      "ThreeFinal.lean": {
+        "path": "sources/ThreeFinal.lean",
+        "sha256": "ef581ac13a51510e2d6699adb0fa0f8ff38fd12ffbde7c2567b005d5b5b57b22"
+      },
+      "AssemblyWeight.lean": {
+        "path": "sources/AssemblyWeight.lean",
+        "sha256": "ed4f9d7a6af6018c24687cbe2b7d71e9b1802256a32cb60d1ee381b8e60348d9"
+      },
+      "GroupMass.lean": {
+        "path": "sources/GroupMass.lean",
+        "sha256": "7d72c7a419ac0bf0900959e55fd02ec9db5f0242a94a353ceda75d44591d50cb"
+      },
+      "PhysicalOne.lean": {
+        "path": "sources/PhysicalOne.lean",
+        "sha256": "6ac6c0150c402364cd742214b698e02d72f58be04d3549f16e9c320f8f6c1d9c"
+      },
+      "ThreeStrict.lean": {
+        "path": "sources/ThreeStrict.lean",
+        "sha256": "e70154c776357e487a2a2d42592f5dc78827cd816762f1ee063f197fd2fe8cdf"
+      },
+      "GlobalReduction.lean": {
+        "path": "sources/GlobalReduction.lean",
+        "sha256": "132aec39bb0d8c887fb638862360538e7d6ce85c4370d0f6c09a3bef214ff058"
+      },
+      "IdleFirstRms.lean": {
+        "path": "sources/IdleFirstRms.lean",
+        "sha256": "62e3dae8083c69609edd0eec3509da5f975cb656ac2cc245f8f9930386dceef0"
+      },
+      "TwoTrialFloor.lean": {
+        "path": "sources/TwoTrialFloor.lean",
+        "sha256": "ad3c85cc6421a407ed134026727389c6601d798af0d97614582a7313a0db7f35"
+      },
+      "FewTrialFloors.lean": {
+        "path": "sources/FewTrialFloors.lean",
+        "sha256": "2d027b7941225cc27e6fc0ba991b0e7947c40ff63da10b791d54111e6af48fc2"
+      },
+      "IdleSecondAll.lean": {
+        "path": "sources/IdleSecondAll.lean",
+        "sha256": "4c15f781ebbfd78306434d3a2b8d206f3f9998d571de67870856c94b896f5b3d"
+      },
+      "SourceRegions.lean": {
+        "path": "sources/SourceRegions.lean",
+        "sha256": "2a3cd5ae66cb12b6c1f65c47140be14fc72ac7f67752a67de70717cb1e50d6fa"
+      },
+      "SourceRemainder.lean": {
+        "path": "sources/SourceRemainder.lean",
+        "sha256": "7c57c6da8f7d7f6728ae2c4ab3db9ffe8b55ecd0d371e799f77ed7794ac3f324"
+      },
+      "CompleteDomainReview.lean": {
+        "path": "sources/CompleteDomainReview.lean",
+        "sha256": "412cf37918fdd7419646f55ebaa3cd75204f13372174550724cec26d3b328f59"
+      }
+    }
+  },
+  "domain-descending": {
+    "module": "DescendingReview",
+    "receipt": "receipts/domain-descending.json",
+    "sources": {
+      "ResidueQuotientLower.lean": {
+        "path": "sources/ResidueQuotientLower.lean",
+        "sha256": "6eb706f672e60e657b98a35d3076d4a9d8cb7f1711ff064b0fd15b10dbe3fdeb"
+      },
+      "PhysicalDrift.lean": {
+        "path": "sources/PhysicalDrift.lean",
+        "sha256": "8e6d3f10ebb33ca0a2a1d5566ea2c0c33f9352c93e4e973c2dc9cd4eb8776615"
+      },
+      "ArcDeviation.lean": {
+        "path": "sources/ArcDeviation.lean",
+        "sha256": "3b6aad611bbc2c048171308f1f581a699679b1cfacbc29aadb7e0f53ea5d5510"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "ShallowMoments.lean": {
+        "path": "sources/ShallowMoments.lean",
+        "sha256": "f845ac2353d43f2c6e53cb3eb95b1b3799d8386ccf5e60f2f490057f83366fb0"
+      },
+      "ShallowPhysical.lean": {
+        "path": "sources/ShallowPhysical.lean",
+        "sha256": "d668c31b17da9ca2c8e8cd69598173498b26237c7cada03c994f18304a517b1e"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "HitFourier.lean": {
+        "path": "sources/HitFourier.lean",
+        "sha256": "b53c6cf43718a6a4b0b242bdbd5644096bb03ca9f3fd1cc3ea51c4256eedfa52"
+      },
+      "PhysicalHitModes.lean": {
+        "path": "sources/PhysicalHitModes.lean",
+        "sha256": "55a2d2c73748815d3ee617c34b0f558b1ce3a0ce9caa87c33ea887d3d0ca0dd7"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "FoldModes.lean": {
+        "path": "sources/FoldModes.lean",
+        "sha256": "ee6959e993e2d48a6809e0fd12b2b9b4b25ef98f89cf9ce3dcc16e7ccedc2908"
+      },
+      "ArcModeIntegral.lean": {
+        "path": "sources/ArcModeIntegral.lean",
+        "sha256": "f28ab6a6be2f8e1a2eac74b928a02fcbd2c9b69718b24390f9f1909a84bee0b3"
+      },
+      "AllGapAssembly.lean": {
+        "path": "sources/AllGapAssembly.lean",
+        "sha256": "d81c283d604470fbd52d3be31ab06a7a5d16510d5f8eea8309e3b100b8c373af"
+      },
+      "FirstConjecture.lean": {
+        "path": "sources/FirstConjecture.lean",
+        "sha256": "739b7837145ab9673d683302fb81e1072a5a4a2b6ee21dd7d88bc8be5733fc48"
+      },
+      "SignedFourierTail.lean": {
+        "path": "sources/SignedFourierTail.lean",
+        "sha256": "d51dc17ff5fae02d2dead162699bf9769b3877443fc7386d50e51b4883d33855"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "IdleGaps.lean": {
+        "path": "sources/IdleGaps.lean",
+        "sha256": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0"
+      },
+      "IdleFirstRms.lean": {
+        "path": "sources/IdleFirstRms.lean",
+        "sha256": "62e3dae8083c69609edd0eec3509da5f975cb656ac2cc245f8f9930386dceef0"
+      },
+      "ShallowSign.lean": {
+        "path": "sources/ShallowSign.lean",
+        "sha256": "779c161cb04f18b5be4483a6dd4d29b80dc24c140aa57b30b6b43590deaa6e1b"
+      },
+      "AllLengthSource.lean": {
+        "path": "sources/AllLengthSource.lean",
+        "sha256": "6cbf712ef538e50e2c4499441334c046229d650d74f40cf5611cf16fd9ad049c"
+      },
+      "PairedOwners.lean": {
+        "path": "sources/PairedOwners.lean",
+        "sha256": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df"
+      },
+      "RaggedOwners.lean": {
+        "path": "sources/RaggedOwners.lean",
+        "sha256": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4"
+      },
+      "PhysicalRows.lean": {
+        "path": "sources/PhysicalRows.lean",
+        "sha256": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5"
+      },
+      "RawBridge.lean": {
+        "path": "sources/RawBridge.lean",
+        "sha256": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22"
+      },
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "ThreeTwoParity.lean": {
+        "path": "sources/ThreeTwoParity.lean",
+        "sha256": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698"
+      },
+      "OddPhysical.lean": {
+        "path": "sources/OddPhysical.lean",
+        "sha256": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9"
+      },
+      "ParityPointwise.lean": {
+        "path": "sources/ParityPointwise.lean",
+        "sha256": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192"
+      },
+      "ParityTerminal.lean": {
+        "path": "sources/ParityTerminal.lean",
+        "sha256": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c"
+      },
+      "OddTerminal.lean": {
+        "path": "sources/OddTerminal.lean",
+        "sha256": "6e079178870e6d2d6d7b926c0588bb70bea4303baa54d58bc5b4c9532183ad52"
+      },
+      "TwoFirstGeometry.lean": {
+        "path": "sources/TwoFirstGeometry.lean",
+        "sha256": "879e3631c2f5d3c8b8bf4a61a73fcef7194a53eee77c4315aeccacad4a722294"
+      },
+      "HalfArc.lean": {
+        "path": "sources/HalfArc.lean",
+        "sha256": "6135a94a0977f21f1cdb9f2e49479adc45cefaeaefd13d3767aa485ab9ba3096"
+      },
+      "TwoFirstCounts.lean": {
+        "path": "sources/TwoFirstCounts.lean",
+        "sha256": "b22aa5f91407f17a03f3ea0e22882ca7522c81c916c44d07c82647058c5d727b"
+      },
+      "TwoSources.lean": {
+        "path": "sources/TwoSources.lean",
+        "sha256": "9e01634f36e70dee0e7b9585aeb9bf5a07f323d443f9e7d9f927b49e6d5c8f4f"
+      },
+      "TwoFirstTerminal.lean": {
+        "path": "sources/TwoFirstTerminal.lean",
+        "sha256": "eed74da7d1e2f2e7c98eb27f150989d6a321eff807128e1ca77f388e66782e23"
+      },
+      "TwoFirstEnergy.lean": {
+        "path": "sources/TwoFirstEnergy.lean",
+        "sha256": "cb04211758917fdfde0b039793cce9f7856e86afce2cde1a14136caeac56663c"
+      },
+      "CircleLaw.lean": {
+        "path": "sources/CircleLaw.lean",
+        "sha256": "d3e7f8bff3e59bf72cf6744295edf4360553b12f7bd6501e8366f2c0d38ec1ba"
+      },
+      "TwoFirstFinal.lean": {
+        "path": "sources/TwoFirstFinal.lean",
+        "sha256": "4c126c00c02c4b2bb4152e77e6f0ff98c5d2a3498c9715a69e43b67e7b717d60"
+      },
+      "ConjectureScope.lean": {
+        "path": "sources/ConjectureScope.lean",
+        "sha256": "288746662214bff43c3bd5a3818cc36c724b4f98751b45971c4df32cc790bb53"
+      },
+      "FourScalar.lean": {
+        "path": "sources/FourScalar.lean",
+        "sha256": "1adb7457ed9f07ae342044062420ad7270da2f36a1943022d0c02fe2c9e63729"
+      },
+      "FourPhase.lean": {
+        "path": "sources/FourPhase.lean",
+        "sha256": "235abdd0d3e818fa721d75454975113f0c7d1455135b8b720c837fff71e0e57b"
+      },
+      "FourPolynomial.lean": {
+        "path": "sources/FourPolynomial.lean",
+        "sha256": "6b24e9d5a4ca36096a9208eb9ef370446adf12bdf0f86a7255114c5355568c00"
+      },
+      "FourIdentities.lean": {
+        "path": "sources/FourIdentities.lean",
+        "sha256": "18420057c7d52171377d340be637bf0023b499b6b1632e62cf20c217e0ac64bd"
+      },
+      "FourProbability.lean": {
+        "path": "sources/FourProbability.lean",
+        "sha256": "6a39e1050e778c1e96840d4f5edb136912d6c0bd46e3f1b0cf50eb072356c8da"
+      },
+      "TernaryWidths.lean": {
+        "path": "sources/TernaryWidths.lean",
+        "sha256": "9ba951f523dcb9da9e00150c2eb3024942fa0d0644066a349ab5781f0adff56c"
+      },
+      "TernaryOwners.lean": {
+        "path": "sources/TernaryOwners.lean",
+        "sha256": "dde6d4ff07ae2778b43550986e9fcecef0affd381b9c5b152a281041d00fd5b8"
+      },
+      "SourcePartition.lean": {
+        "path": "sources/SourcePartition.lean",
+        "sha256": "756d12663c82f3e09629550d5edec43b02a520c831121f550440cdf8de87d361"
+      },
+      "GroupedOutcome.lean": {
+        "path": "sources/GroupedOutcome.lean",
+        "sha256": "b148d6732f3fdd51e6b92152c9f8f8cad570ccd7a86b95dd48dc95a00a79cba2"
+      },
+      "G3Blocks.lean": {
+        "path": "sources/G3Blocks.lean",
+        "sha256": "badb2d26b84ec6b43819f8b03316d3a97449b72d861acca90a8e88eb826e7ab1"
+      },
+      "G3Median.lean": {
+        "path": "sources/G3Median.lean",
+        "sha256": "d5a87df43d247c958cb8c4a7e485b82cf95832081cdfe94c2e58e43b61b10356"
+      },
+      "G3Regular.lean": {
+        "path": "sources/G3Regular.lean",
+        "sha256": "4c67f7fe8dd3e1d28cf2dfd671b87a477deeba4e5702127e5ba3f83bd24b9757"
+      },
+      "CanonicalBlocks.lean": {
+        "path": "sources/CanonicalBlocks.lean",
+        "sha256": "4146225cc4eb206fff22b587c8e522ee53565d59de523c2bd98f2f28fe23d378"
+      },
+      "G3Remainders.lean": {
+        "path": "sources/G3Remainders.lean",
+        "sha256": "e811218ad96f44532aa2bf9c88504c66a5f3b4333f134790eaa0abd2a5501592"
+      },
+      "G3ExternalFour.lean": {
+        "path": "sources/G3ExternalFour.lean",
+        "sha256": "25f5dbca88290488261813dc50e631f556d776d0f0b809e6b5224764536dfd31"
+      },
+      "G3Rotation.lean": {
+        "path": "sources/G3Rotation.lean",
+        "sha256": "9df6b7ad635495c1d7e51edad5c717eb0326e49e71d2699848ab8781b96d3bcb"
+      },
+      "AssembleOperators.lean": {
+        "path": "sources/AssembleOperators.lean",
+        "sha256": "608b1eaf887e6f3881a8dcc8cfdae5bbb62244e7b757ba12dd460482e62a6ff6"
+      },
+      "G3Test.lean": {
+        "path": "sources/G3Test.lean",
+        "sha256": "254094acd02c6837f0569f16036ba5b08e924158d78d45c69d2968ab018f6bfa"
+      },
+      "G3Fair.lean": {
+        "path": "sources/G3Fair.lean",
+        "sha256": "e87c1105c13488328bef9c31696f09a2ddc76c3428cb7b337f7af1522c99c0ac"
+      },
+      "FairCost.lean": {
+        "path": "sources/FairCost.lean",
+        "sha256": "14b22ff6ba28ff2e758bd2dd4aadf322ca922ad9c18f630950e41668060d4054"
+      },
+      "G3ResidualExternal.lean": {
+        "path": "sources/G3ResidualExternal.lean",
+        "sha256": "5a9b807f841df7f77a147778b4fed950099b016ab723c5eaa6e197a193a97dda"
+      },
+      "CompleteComparison.lean": {
+        "path": "sources/CompleteComparison.lean",
+        "sha256": "f8d0dc04307bd3e64a51e15b25f2069de2c613054a6189a87ee4c4ccb5b99366"
+      },
+      "FourActual.lean": {
+        "path": "sources/FourActual.lean",
+        "sha256": "ff93e88c7e9477df6a75db138fa85dea0f5b66c6cae6a946703b8e83d7051592"
+      },
+      "TernaryTerminal.lean": {
+        "path": "sources/TernaryTerminal.lean",
+        "sha256": "aef63c4caf70b45e6ab71902a3efd66aa074a198f18c5f91d2142e73c1b42764"
+      },
+      "FourExecution.lean": {
+        "path": "sources/FourExecution.lean",
+        "sha256": "edaa60a3924e6948a7415e0ee132560bf8b1f1c6ff5780a64428c517234a9a6b"
+      },
+      "FourTail.lean": {
+        "path": "sources/FourTail.lean",
+        "sha256": "1b8236868ba77e633fd3530d1cdc8595e0810cd24dfde5c093cf95d25505aa07"
+      },
+      "FourEmbedding.lean": {
+        "path": "sources/FourEmbedding.lean",
+        "sha256": "634075550f38947726db55c51ea78da57a03acd9d77af4f68cc7cf19053316af"
+      },
+      "FourTailBinomial.lean": {
+        "path": "sources/FourTailBinomial.lean",
+        "sha256": "fa7ba9e77042b898db18ff80b241f48f56dc2a8fa526d4727e3b3ecbe87589d1"
+      },
+      "FourGrouped.lean": {
+        "path": "sources/FourGrouped.lean",
+        "sha256": "40ac765800b4e1b97f3ef03cd5813a8505207005cdfc222e6af8681eb7d32db9"
+      },
+      "FourFairReference.lean": {
+        "path": "sources/FourFairReference.lean",
+        "sha256": "03836b23ac355b1a60794dcec9c8cc7fc2e75d485079811bb9909f0a3b51de73"
+      },
+      "G3ResidualMarked.lean": {
+        "path": "sources/G3ResidualMarked.lean",
+        "sha256": "fbb534f08b256ae3215e38228150eb4a725fb5e73c546f6e544ea9bca5910d50"
+      },
+      "GroupedBounds.lean": {
+        "path": "sources/GroupedBounds.lean",
+        "sha256": "d53cc2cd3d9f81d1615745ddb328d83336af0bceeb088260d3a3d0ac59f71b71"
+      },
+      "ThreeFinal.lean": {
+        "path": "sources/ThreeFinal.lean",
+        "sha256": "ef581ac13a51510e2d6699adb0fa0f8ff38fd12ffbde7c2567b005d5b5b57b22"
+      },
+      "AssemblyWeight.lean": {
+        "path": "sources/AssemblyWeight.lean",
+        "sha256": "ed4f9d7a6af6018c24687cbe2b7d71e9b1802256a32cb60d1ee381b8e60348d9"
+      },
+      "GroupMass.lean": {
+        "path": "sources/GroupMass.lean",
+        "sha256": "7d72c7a419ac0bf0900959e55fd02ec9db5f0242a94a353ceda75d44591d50cb"
+      },
+      "PhysicalOne.lean": {
+        "path": "sources/PhysicalOne.lean",
+        "sha256": "6ac6c0150c402364cd742214b698e02d72f58be04d3549f16e9c320f8f6c1d9c"
+      },
+      "ThreeStrict.lean": {
+        "path": "sources/ThreeStrict.lean",
+        "sha256": "e70154c776357e487a2a2d42592f5dc78827cd816762f1ee063f197fd2fe8cdf"
+      },
+      "GlobalReduction.lean": {
+        "path": "sources/GlobalReduction.lean",
+        "sha256": "132aec39bb0d8c887fb638862360538e7d6ce85c4370d0f6c09a3bef214ff058"
+      },
+      "TwoTrialFloor.lean": {
+        "path": "sources/TwoTrialFloor.lean",
+        "sha256": "ad3c85cc6421a407ed134026727389c6601d798af0d97614582a7313a0db7f35"
+      },
+      "FewTrialFloors.lean": {
+        "path": "sources/FewTrialFloors.lean",
+        "sha256": "2d027b7941225cc27e6fc0ba991b0e7947c40ff63da10b791d54111e6af48fc2"
+      },
+      "IdleSecondAll.lean": {
+        "path": "sources/IdleSecondAll.lean",
+        "sha256": "4c15f781ebbfd78306434d3a2b8d206f3f9998d571de67870856c94b896f5b3d"
+      },
+      "SourceRegions.lean": {
+        "path": "sources/SourceRegions.lean",
+        "sha256": "2a3cd5ae66cb12b6c1f65c47140be14fc72ac7f67752a67de70717cb1e50d6fa"
+      },
+      "SourceRemainder.lean": {
+        "path": "sources/SourceRemainder.lean",
+        "sha256": "7c57c6da8f7d7f6728ae2c4ab3db9ffe8b55ecd0d371e799f77ed7794ac3f324"
+      },
+      "IdleFirstF09.lean": {
+        "path": "sources/IdleFirstF09.lean",
+        "sha256": "8075f1f0871b8b6596118b7d5bc5ce416f7a091bc1c1a082a56e33d3b29fd497"
+      },
+      "AllLengthRemainder.lean": {
+        "path": "sources/AllLengthRemainder.lean",
+        "sha256": "f1ced9efee136ce1c2544a6b9d896e5c0047b3c9205a65e6626b209bfa6be641"
+      },
+      "TruncatedExponential.lean": {
+        "path": "sources/TruncatedExponential.lean",
+        "sha256": "569e1a1bb3811095867038fdfbf99993ed3740fd0ff0f53ff9fe923f8a8a3ab2"
+      },
+      "LogarithmicSource.lean": {
+        "path": "sources/LogarithmicSource.lean",
+        "sha256": "0df9e626b63573056c18efacd2a5d305af981765845e3cc90775cb11946fb820"
+      },
+      "BlockVariance.lean": {
+        "path": "sources/BlockVariance.lean",
+        "sha256": "14433c9d9dc80dd7a063f4b3e5afaeaeb4f930cafdbf577e8411388ce0bb64ff"
+      },
+      "BlockPhysical.lean": {
+        "path": "sources/BlockPhysical.lean",
+        "sha256": "bf87a6dd714d15e4d9cd2c0e3cb2736e41c4496897ebc1e5ea3f6096e3ba9ea2"
+      },
+      "BlockSign.lean": {
+        "path": "sources/BlockSign.lean",
+        "sha256": "1ff64e16425ef0394ad7cc1e8fc3acee04aded318e3e93278d3fd9a4f24c12d8"
+      },
+      "DescendingBox.lean": {
+        "path": "sources/DescendingBox.lean",
+        "sha256": "b01cc3aec41695e5c9317111f3826aecbdda17c026df122fc4a1a95e2d6f9607"
+      },
+      "DescendingRemainder.lean": {
+        "path": "sources/DescendingRemainder.lean",
+        "sha256": "be697c875f1ead823a3e8c3a6b5b2044f804ccf90bbdf0c94f0f9f03daef67d6"
+      },
+      "DescendingReview.lean": {
+        "path": "sources/DescendingReview.lean",
+        "sha256": "18f3a29daab68d66c9a2dc5e65b5829602b1335b32ba938f65aef0696fd3f260"
+      }
+    }
+  },
+  "domain-idle": {
+    "module": "IdleFirstReview",
+    "receipt": "receipts/domain-idle.json",
+    "sources": {
+      "ResidueQuotientLower.lean": {
+        "path": "sources/ResidueQuotientLower.lean",
+        "sha256": "6eb706f672e60e657b98a35d3076d4a9d8cb7f1711ff064b0fd15b10dbe3fdeb"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "IdleGaps.lean": {
+        "path": "sources/IdleGaps.lean",
+        "sha256": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0"
+      },
+      "IdleFirstRms.lean": {
+        "path": "sources/IdleFirstRms.lean",
+        "sha256": "62e3dae8083c69609edd0eec3509da5f975cb656ac2cc245f8f9930386dceef0"
+      },
+      "IdleFirstF09.lean": {
+        "path": "sources/IdleFirstF09.lean",
+        "sha256": "8075f1f0871b8b6596118b7d5bc5ce416f7a091bc1c1a082a56e33d3b29fd497"
+      },
+      "FixedSecondReference.lean": {
+        "path": "sources/FixedSecondReference.lean",
+        "sha256": "5fbf15294088d037da0d433ab66ecd7140fee96bbea1ed4962342d0107020776"
+      },
+      "TwoTrialFloor.lean": {
+        "path": "sources/TwoTrialFloor.lean",
+        "sha256": "ad3c85cc6421a407ed134026727389c6601d798af0d97614582a7313a0db7f35"
+      },
+      "SourceRegions.lean": {
+        "path": "sources/SourceRegions.lean",
+        "sha256": "2a3cd5ae66cb12b6c1f65c47140be14fc72ac7f67752a67de70717cb1e50d6fa"
+      },
+      "IdleFirstEventual.lean": {
+        "path": "sources/IdleFirstEventual.lean",
+        "sha256": "1af8c7efffe2c1b94de2d4c896d1c6179b819d217d5db41d090bb54ac5547a62"
+      },
+      "IdleFirstReview.lean": {
+        "path": "sources/IdleFirstReview.lean",
+        "sha256": "7231da54fc8c38ffadeac5720c0246f9b9b6169dd5ce10fa6ef710aa53f58848"
+      }
+    }
+  },
+  "domain-kernel": {
+    "module": "SourceRegionReview",
+    "receipt": "receipts/domain-kernel.json",
+    "sources": {
+      "ResidueQuotientLower.lean": {
+        "path": "sources/ResidueQuotientLower.lean",
+        "sha256": "6eb706f672e60e657b98a35d3076d4a9d8cb7f1711ff064b0fd15b10dbe3fdeb"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "IdleGaps.lean": {
+        "path": "sources/IdleGaps.lean",
+        "sha256": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0"
+      },
+      "IdleFirstRms.lean": {
+        "path": "sources/IdleFirstRms.lean",
+        "sha256": "62e3dae8083c69609edd0eec3509da5f975cb656ac2cc245f8f9930386dceef0"
+      },
+      "TwoTrialFloor.lean": {
+        "path": "sources/TwoTrialFloor.lean",
+        "sha256": "ad3c85cc6421a407ed134026727389c6601d798af0d97614582a7313a0db7f35"
+      },
+      "SourceRegions.lean": {
+        "path": "sources/SourceRegions.lean",
+        "sha256": "2a3cd5ae66cb12b6c1f65c47140be14fc72ac7f67752a67de70717cb1e50d6fa"
+      },
+      "SourceRegionReview.lean": {
+        "path": "sources/SourceRegionReview.lean",
+        "sha256": "bb73d1318fec9eca1868d188929b47c44a18352b5b51641cfd35676c12c61440"
+      }
+    }
+  },
+  "domain-large": {
+    "module": "LargeSourceReview",
+    "receipt": "receipts/domain-large.json",
+    "sources": {
+      "ResidueQuotientLower.lean": {
+        "path": "sources/ResidueQuotientLower.lean",
+        "sha256": "6eb706f672e60e657b98a35d3076d4a9d8cb7f1711ff064b0fd15b10dbe3fdeb"
+      },
+      "PhysicalDrift.lean": {
+        "path": "sources/PhysicalDrift.lean",
+        "sha256": "8e6d3f10ebb33ca0a2a1d5566ea2c0c33f9352c93e4e973c2dc9cd4eb8776615"
+      },
+      "ArcDeviation.lean": {
+        "path": "sources/ArcDeviation.lean",
+        "sha256": "3b6aad611bbc2c048171308f1f581a699679b1cfacbc29aadb7e0f53ea5d5510"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "ShallowMoments.lean": {
+        "path": "sources/ShallowMoments.lean",
+        "sha256": "f845ac2353d43f2c6e53cb3eb95b1b3799d8386ccf5e60f2f490057f83366fb0"
+      },
+      "ShallowPhysical.lean": {
+        "path": "sources/ShallowPhysical.lean",
+        "sha256": "d668c31b17da9ca2c8e8cd69598173498b26237c7cada03c994f18304a517b1e"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "HitFourier.lean": {
+        "path": "sources/HitFourier.lean",
+        "sha256": "b53c6cf43718a6a4b0b242bdbd5644096bb03ca9f3fd1cc3ea51c4256eedfa52"
+      },
+      "PhysicalHitModes.lean": {
+        "path": "sources/PhysicalHitModes.lean",
+        "sha256": "55a2d2c73748815d3ee617c34b0f558b1ce3a0ce9caa87c33ea887d3d0ca0dd7"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "FoldModes.lean": {
+        "path": "sources/FoldModes.lean",
+        "sha256": "ee6959e993e2d48a6809e0fd12b2b9b4b25ef98f89cf9ce3dcc16e7ccedc2908"
+      },
+      "ArcModeIntegral.lean": {
+        "path": "sources/ArcModeIntegral.lean",
+        "sha256": "f28ab6a6be2f8e1a2eac74b928a02fcbd2c9b69718b24390f9f1909a84bee0b3"
+      },
+      "AllGapAssembly.lean": {
+        "path": "sources/AllGapAssembly.lean",
+        "sha256": "d81c283d604470fbd52d3be31ab06a7a5d16510d5f8eea8309e3b100b8c373af"
+      },
+      "FirstConjecture.lean": {
+        "path": "sources/FirstConjecture.lean",
+        "sha256": "739b7837145ab9673d683302fb81e1072a5a4a2b6ee21dd7d88bc8be5733fc48"
+      },
+      "SignedFourierTail.lean": {
+        "path": "sources/SignedFourierTail.lean",
+        "sha256": "d51dc17ff5fae02d2dead162699bf9769b3877443fc7386d50e51b4883d33855"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "IdleGaps.lean": {
+        "path": "sources/IdleGaps.lean",
+        "sha256": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0"
+      },
+      "IdleFirstRms.lean": {
+        "path": "sources/IdleFirstRms.lean",
+        "sha256": "62e3dae8083c69609edd0eec3509da5f975cb656ac2cc245f8f9930386dceef0"
+      },
+      "ShallowSign.lean": {
+        "path": "sources/ShallowSign.lean",
+        "sha256": "779c161cb04f18b5be4483a6dd4d29b80dc24c140aa57b30b6b43590deaa6e1b"
+      },
+      "AllLengthSource.lean": {
+        "path": "sources/AllLengthSource.lean",
+        "sha256": "6cbf712ef538e50e2c4499441334c046229d650d74f40cf5611cf16fd9ad049c"
+      },
+      "PairedOwners.lean": {
+        "path": "sources/PairedOwners.lean",
+        "sha256": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df"
+      },
+      "RaggedOwners.lean": {
+        "path": "sources/RaggedOwners.lean",
+        "sha256": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4"
+      },
+      "PhysicalRows.lean": {
+        "path": "sources/PhysicalRows.lean",
+        "sha256": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5"
+      },
+      "RawBridge.lean": {
+        "path": "sources/RawBridge.lean",
+        "sha256": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22"
+      },
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "ThreeTwoParity.lean": {
+        "path": "sources/ThreeTwoParity.lean",
+        "sha256": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698"
+      },
+      "OddPhysical.lean": {
+        "path": "sources/OddPhysical.lean",
+        "sha256": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9"
+      },
+      "ParityPointwise.lean": {
+        "path": "sources/ParityPointwise.lean",
+        "sha256": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192"
+      },
+      "ParityTerminal.lean": {
+        "path": "sources/ParityTerminal.lean",
+        "sha256": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c"
+      },
+      "OddTerminal.lean": {
+        "path": "sources/OddTerminal.lean",
+        "sha256": "6e079178870e6d2d6d7b926c0588bb70bea4303baa54d58bc5b4c9532183ad52"
+      },
+      "TwoFirstGeometry.lean": {
+        "path": "sources/TwoFirstGeometry.lean",
+        "sha256": "879e3631c2f5d3c8b8bf4a61a73fcef7194a53eee77c4315aeccacad4a722294"
+      },
+      "HalfArc.lean": {
+        "path": "sources/HalfArc.lean",
+        "sha256": "6135a94a0977f21f1cdb9f2e49479adc45cefaeaefd13d3767aa485ab9ba3096"
+      },
+      "TwoFirstCounts.lean": {
+        "path": "sources/TwoFirstCounts.lean",
+        "sha256": "b22aa5f91407f17a03f3ea0e22882ca7522c81c916c44d07c82647058c5d727b"
+      },
+      "TwoSources.lean": {
+        "path": "sources/TwoSources.lean",
+        "sha256": "9e01634f36e70dee0e7b9585aeb9bf5a07f323d443f9e7d9f927b49e6d5c8f4f"
+      },
+      "TwoFirstTerminal.lean": {
+        "path": "sources/TwoFirstTerminal.lean",
+        "sha256": "eed74da7d1e2f2e7c98eb27f150989d6a321eff807128e1ca77f388e66782e23"
+      },
+      "TwoFirstEnergy.lean": {
+        "path": "sources/TwoFirstEnergy.lean",
+        "sha256": "cb04211758917fdfde0b039793cce9f7856e86afce2cde1a14136caeac56663c"
+      },
+      "CircleLaw.lean": {
+        "path": "sources/CircleLaw.lean",
+        "sha256": "d3e7f8bff3e59bf72cf6744295edf4360553b12f7bd6501e8366f2c0d38ec1ba"
+      },
+      "TwoFirstFinal.lean": {
+        "path": "sources/TwoFirstFinal.lean",
+        "sha256": "4c126c00c02c4b2bb4152e77e6f0ff98c5d2a3498c9715a69e43b67e7b717d60"
+      },
+      "ConjectureScope.lean": {
+        "path": "sources/ConjectureScope.lean",
+        "sha256": "288746662214bff43c3bd5a3818cc36c724b4f98751b45971c4df32cc790bb53"
+      },
+      "FourScalar.lean": {
+        "path": "sources/FourScalar.lean",
+        "sha256": "1adb7457ed9f07ae342044062420ad7270da2f36a1943022d0c02fe2c9e63729"
+      },
+      "FourPhase.lean": {
+        "path": "sources/FourPhase.lean",
+        "sha256": "235abdd0d3e818fa721d75454975113f0c7d1455135b8b720c837fff71e0e57b"
+      },
+      "FourPolynomial.lean": {
+        "path": "sources/FourPolynomial.lean",
+        "sha256": "6b24e9d5a4ca36096a9208eb9ef370446adf12bdf0f86a7255114c5355568c00"
+      },
+      "FourIdentities.lean": {
+        "path": "sources/FourIdentities.lean",
+        "sha256": "18420057c7d52171377d340be637bf0023b499b6b1632e62cf20c217e0ac64bd"
+      },
+      "FourProbability.lean": {
+        "path": "sources/FourProbability.lean",
+        "sha256": "6a39e1050e778c1e96840d4f5edb136912d6c0bd46e3f1b0cf50eb072356c8da"
+      },
+      "TernaryWidths.lean": {
+        "path": "sources/TernaryWidths.lean",
+        "sha256": "9ba951f523dcb9da9e00150c2eb3024942fa0d0644066a349ab5781f0adff56c"
+      },
+      "TernaryOwners.lean": {
+        "path": "sources/TernaryOwners.lean",
+        "sha256": "dde6d4ff07ae2778b43550986e9fcecef0affd381b9c5b152a281041d00fd5b8"
+      },
+      "SourcePartition.lean": {
+        "path": "sources/SourcePartition.lean",
+        "sha256": "756d12663c82f3e09629550d5edec43b02a520c831121f550440cdf8de87d361"
+      },
+      "GroupedOutcome.lean": {
+        "path": "sources/GroupedOutcome.lean",
+        "sha256": "b148d6732f3fdd51e6b92152c9f8f8cad570ccd7a86b95dd48dc95a00a79cba2"
+      },
+      "G3Blocks.lean": {
+        "path": "sources/G3Blocks.lean",
+        "sha256": "badb2d26b84ec6b43819f8b03316d3a97449b72d861acca90a8e88eb826e7ab1"
+      },
+      "G3Median.lean": {
+        "path": "sources/G3Median.lean",
+        "sha256": "d5a87df43d247c958cb8c4a7e485b82cf95832081cdfe94c2e58e43b61b10356"
+      },
+      "G3Regular.lean": {
+        "path": "sources/G3Regular.lean",
+        "sha256": "4c67f7fe8dd3e1d28cf2dfd671b87a477deeba4e5702127e5ba3f83bd24b9757"
+      },
+      "CanonicalBlocks.lean": {
+        "path": "sources/CanonicalBlocks.lean",
+        "sha256": "4146225cc4eb206fff22b587c8e522ee53565d59de523c2bd98f2f28fe23d378"
+      },
+      "G3Remainders.lean": {
+        "path": "sources/G3Remainders.lean",
+        "sha256": "e811218ad96f44532aa2bf9c88504c66a5f3b4333f134790eaa0abd2a5501592"
+      },
+      "G3ExternalFour.lean": {
+        "path": "sources/G3ExternalFour.lean",
+        "sha256": "25f5dbca88290488261813dc50e631f556d776d0f0b809e6b5224764536dfd31"
+      },
+      "G3Rotation.lean": {
+        "path": "sources/G3Rotation.lean",
+        "sha256": "9df6b7ad635495c1d7e51edad5c717eb0326e49e71d2699848ab8781b96d3bcb"
+      },
+      "AssembleOperators.lean": {
+        "path": "sources/AssembleOperators.lean",
+        "sha256": "608b1eaf887e6f3881a8dcc8cfdae5bbb62244e7b757ba12dd460482e62a6ff6"
+      },
+      "G3Test.lean": {
+        "path": "sources/G3Test.lean",
+        "sha256": "254094acd02c6837f0569f16036ba5b08e924158d78d45c69d2968ab018f6bfa"
+      },
+      "G3Fair.lean": {
+        "path": "sources/G3Fair.lean",
+        "sha256": "e87c1105c13488328bef9c31696f09a2ddc76c3428cb7b337f7af1522c99c0ac"
+      },
+      "FairCost.lean": {
+        "path": "sources/FairCost.lean",
+        "sha256": "14b22ff6ba28ff2e758bd2dd4aadf322ca922ad9c18f630950e41668060d4054"
+      },
+      "G3ResidualExternal.lean": {
+        "path": "sources/G3ResidualExternal.lean",
+        "sha256": "5a9b807f841df7f77a147778b4fed950099b016ab723c5eaa6e197a193a97dda"
+      },
+      "CompleteComparison.lean": {
+        "path": "sources/CompleteComparison.lean",
+        "sha256": "f8d0dc04307bd3e64a51e15b25f2069de2c613054a6189a87ee4c4ccb5b99366"
+      },
+      "FourActual.lean": {
+        "path": "sources/FourActual.lean",
+        "sha256": "ff93e88c7e9477df6a75db138fa85dea0f5b66c6cae6a946703b8e83d7051592"
+      },
+      "TernaryTerminal.lean": {
+        "path": "sources/TernaryTerminal.lean",
+        "sha256": "aef63c4caf70b45e6ab71902a3efd66aa074a198f18c5f91d2142e73c1b42764"
+      },
+      "FourExecution.lean": {
+        "path": "sources/FourExecution.lean",
+        "sha256": "edaa60a3924e6948a7415e0ee132560bf8b1f1c6ff5780a64428c517234a9a6b"
+      },
+      "FourTail.lean": {
+        "path": "sources/FourTail.lean",
+        "sha256": "1b8236868ba77e633fd3530d1cdc8595e0810cd24dfde5c093cf95d25505aa07"
+      },
+      "FourEmbedding.lean": {
+        "path": "sources/FourEmbedding.lean",
+        "sha256": "634075550f38947726db55c51ea78da57a03acd9d77af4f68cc7cf19053316af"
+      },
+      "FourTailBinomial.lean": {
+        "path": "sources/FourTailBinomial.lean",
+        "sha256": "fa7ba9e77042b898db18ff80b241f48f56dc2a8fa526d4727e3b3ecbe87589d1"
+      },
+      "FourGrouped.lean": {
+        "path": "sources/FourGrouped.lean",
+        "sha256": "40ac765800b4e1b97f3ef03cd5813a8505207005cdfc222e6af8681eb7d32db9"
+      },
+      "FourFairReference.lean": {
+        "path": "sources/FourFairReference.lean",
+        "sha256": "03836b23ac355b1a60794dcec9c8cc7fc2e75d485079811bb9909f0a3b51de73"
+      },
+      "G3ResidualMarked.lean": {
+        "path": "sources/G3ResidualMarked.lean",
+        "sha256": "fbb534f08b256ae3215e38228150eb4a725fb5e73c546f6e544ea9bca5910d50"
+      },
+      "GroupedBounds.lean": {
+        "path": "sources/GroupedBounds.lean",
+        "sha256": "d53cc2cd3d9f81d1615745ddb328d83336af0bceeb088260d3a3d0ac59f71b71"
+      },
+      "ThreeFinal.lean": {
+        "path": "sources/ThreeFinal.lean",
+        "sha256": "ef581ac13a51510e2d6699adb0fa0f8ff38fd12ffbde7c2567b005d5b5b57b22"
+      },
+      "AssemblyWeight.lean": {
+        "path": "sources/AssemblyWeight.lean",
+        "sha256": "ed4f9d7a6af6018c24687cbe2b7d71e9b1802256a32cb60d1ee381b8e60348d9"
+      },
+      "GroupMass.lean": {
+        "path": "sources/GroupMass.lean",
+        "sha256": "7d72c7a419ac0bf0900959e55fd02ec9db5f0242a94a353ceda75d44591d50cb"
+      },
+      "PhysicalOne.lean": {
+        "path": "sources/PhysicalOne.lean",
+        "sha256": "6ac6c0150c402364cd742214b698e02d72f58be04d3549f16e9c320f8f6c1d9c"
+      },
+      "ThreeStrict.lean": {
+        "path": "sources/ThreeStrict.lean",
+        "sha256": "e70154c776357e487a2a2d42592f5dc78827cd816762f1ee063f197fd2fe8cdf"
+      },
+      "GlobalReduction.lean": {
+        "path": "sources/GlobalReduction.lean",
+        "sha256": "132aec39bb0d8c887fb638862360538e7d6ce85c4370d0f6c09a3bef214ff058"
+      },
+      "TwoTrialFloor.lean": {
+        "path": "sources/TwoTrialFloor.lean",
+        "sha256": "ad3c85cc6421a407ed134026727389c6601d798af0d97614582a7313a0db7f35"
+      },
+      "FewTrialFloors.lean": {
+        "path": "sources/FewTrialFloors.lean",
+        "sha256": "2d027b7941225cc27e6fc0ba991b0e7947c40ff63da10b791d54111e6af48fc2"
+      },
+      "IdleSecondAll.lean": {
+        "path": "sources/IdleSecondAll.lean",
+        "sha256": "4c15f781ebbfd78306434d3a2b8d206f3f9998d571de67870856c94b896f5b3d"
+      },
+      "SourceRegions.lean": {
+        "path": "sources/SourceRegions.lean",
+        "sha256": "2a3cd5ae66cb12b6c1f65c47140be14fc72ac7f67752a67de70717cb1e50d6fa"
+      },
+      "SourceRemainder.lean": {
+        "path": "sources/SourceRemainder.lean",
+        "sha256": "7c57c6da8f7d7f6728ae2c4ab3db9ffe8b55ecd0d371e799f77ed7794ac3f324"
+      },
+      "IdleFirstF09.lean": {
+        "path": "sources/IdleFirstF09.lean",
+        "sha256": "8075f1f0871b8b6596118b7d5bc5ce416f7a091bc1c1a082a56e33d3b29fd497"
+      },
+      "AllLengthRemainder.lean": {
+        "path": "sources/AllLengthRemainder.lean",
+        "sha256": "f1ced9efee136ce1c2544a6b9d896e5c0047b3c9205a65e6626b209bfa6be641"
+      },
+      "LargeSourceReview.lean": {
+        "path": "sources/LargeSourceReview.lean",
+        "sha256": "b56b21a99c02f05755aecae519aee9a3d649e02583b3981d7397424cf4c65015"
+      }
+    }
+  },
+  "domain-large-second": {
+    "module": "LargeSecondReview",
+    "receipt": "receipts/domain-large-second.json",
+    "sources": {
+      "CyclicDifferenceMass.lean": {
+        "path": "sources/CyclicDifferenceMass.lean",
+        "sha256": "f0783e20da3a811bb0c40bf5ba985f24e09f7cb8d8656eb57be1433ed4063a8d"
+      },
+      "GridCollision.lean": {
+        "path": "sources/GridCollision.lean",
+        "sha256": "2949d35bc98d4020e855a84625ed3c682b253a814df98bc3f48279d7a6311d85"
+      },
+      "CircularLift.lean": {
+        "path": "sources/CircularLift.lean",
+        "sha256": "cfa42ec18fd917d4d2611337ba5e1a3c15fbe8881b1306364164581aabb82bbb"
+      },
+      "Unanchoring.lean": {
+        "path": "sources/Unanchoring.lean",
+        "sha256": "a08ba7606317f9a7307dd4f1ae48e2d012f2eea26550ad95cc4f4a02d509c8de"
+      },
+      "SpacingArea.lean": {
+        "path": "sources/SpacingArea.lean",
+        "sha256": "25c47449af1a294c4764df1501fed2da998b3ddcc1611914d7843b4a2905629d"
+      },
+      "PivotWidthArea.lean": {
+        "path": "sources/PivotWidthArea.lean",
+        "sha256": "9eb82b29982c80c1b4d06464c91f3cf9fe45cbe4637c1a9cb6eaaa3cc2a9d140"
+      },
+      "AllPivots.lean": {
+        "path": "sources/AllPivots.lean",
+        "sha256": "4c70c7e158e8aabc8fc50979ea5c9c3cbc09d3d799e07150a8073ed7c72fa9d6"
+      },
+      "CircleConfiguration.lean": {
+        "path": "sources/CircleConfiguration.lean",
+        "sha256": "de07e2adffdf4300d98a11cc3f0194afb6c6c47a4e43820c00402c4247c397ee"
+      },
+      "CircleGridBalance.lean": {
+        "path": "sources/CircleGridBalance.lean",
+        "sha256": "181c3dfb8176720045ac7bc145e300d2b36a18584461288812b85d1be9a31e92"
+      },
+      "CircleArcLabels.lean": {
+        "path": "sources/CircleArcLabels.lean",
+        "sha256": "185c5906250a57c8598d045e7a4a7429e3b030c80eb2db633eaff28b295225a3"
+      },
+      "RegularArcTrials.lean": {
+        "path": "sources/RegularArcTrials.lean",
+        "sha256": "fc9e1a0865d65950cbef0ac1777d2fbf02e42a95c9a4ec29d928ccc83f85a67d"
+      },
+      "IdealGridConvex.lean": {
+        "path": "sources/IdealGridConvex.lean",
+        "sha256": "d104e4c7d3f4adb65989a4578fbcf6277dd945ceb1c971130498cd7a81c153c4"
+      },
+      "IdealAllPivots.lean": {
+        "path": "sources/IdealAllPivots.lean",
+        "sha256": "887fc92efc577b59c7adde974667b06966e32c4b69f14bd94455e68bad00a8fd"
+      },
+      "IntegerWidth.lean": {
+        "path": "sources/IntegerWidth.lean",
+        "sha256": "c8e1911b6c15ba2a30bb123de9937000247dcf1d9d44bf0afc1d450769258e0b"
+      },
+      "PhysicalSlots.lean": {
+        "path": "sources/PhysicalSlots.lean",
+        "sha256": "5c81f0f68cb41365447afbaedcd344902ded62996afe2dd0395040da779e1b7b"
+      },
+      "WidthTransport.lean": {
+        "path": "sources/WidthTransport.lean",
+        "sha256": "c06b98255ca91082cd76a59d1d44a97b3d11943e456d062e677e2ed483310c25"
+      },
+      "LargeSecondReview.lean": {
+        "path": "sources/LargeSecondReview.lean",
+        "sha256": "e30979f4ba406e11211d5509b1d3666acb61dcf600c0a9a92382763b43f835c7"
+      }
+    }
+  },
+  "domain-transfer": {
+    "module": "TransferReview",
+    "receipt": "receipts/domain-transfer.json",
+    "sources": {
+      "ResidueQuotientLower.lean": {
+        "path": "sources/ResidueQuotientLower.lean",
+        "sha256": "6eb706f672e60e657b98a35d3076d4a9d8cb7f1711ff064b0fd15b10dbe3fdeb"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "TruncatedClock.lean": {
+        "path": "sources/TruncatedClock.lean",
+        "sha256": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b"
+      },
+      "AbelBands.lean": {
+        "path": "sources/AbelBands.lean",
+        "sha256": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24"
+      },
+      "ActualBands.lean": {
+        "path": "sources/ActualBands.lean",
+        "sha256": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc"
+      },
+      "SpectrumProfile.lean": {
+        "path": "sources/SpectrumProfile.lean",
+        "sha256": "945d66c7b9d2ea15e83de83dbea91042ca37352ef220a6136cb98f55e58e4ca5"
+      },
+      "SpectrumReference.lean": {
+        "path": "sources/SpectrumReference.lean",
+        "sha256": "c15eb3d153131311b6b69cd05bbdc16509cae64e153eb704f921ad70b7fe6e2f"
+      },
+      "PhysicalHighClock.lean": {
+        "path": "sources/PhysicalHighClock.lean",
+        "sha256": "a7f19a3367c5a05fee630b5b184160ea594f8e83aeb394018cafa7b94c03e567"
+      },
+      "UniformHighClock.lean": {
+        "path": "sources/UniformHighClock.lean",
+        "sha256": "fbc5013d36104c3a94e80c906164eb73e6c9ad17a22b8314642f17e4b52ab2ec"
+      },
+      "PhysicalClock.lean": {
+        "path": "sources/PhysicalClock.lean",
+        "sha256": "1e91406cb232a0c8f1cf3b93115d24778870b994b0576a9e8087a78272283a22"
+      },
+      "PhysicalHeatRecurrence.lean": {
+        "path": "sources/PhysicalHeatRecurrence.lean",
+        "sha256": "cbea428c821d9fa569de6d4c11a1eb5208c137a4b5eb5eb60938cbe49b1af998"
+      },
+      "PhysicalHeatBudget.lean": {
+        "path": "sources/PhysicalHeatBudget.lean",
+        "sha256": "7062afbb3a9912d45beb1c097250d443f2a0cc608e5e1f8d8867ed1d04d1b567"
+      },
+      "PhysicalHeatMass.lean": {
+        "path": "sources/PhysicalHeatMass.lean",
+        "sha256": "7f8713648000de72ece2d5844c0429b6f68549020163ebc9d00a0a82371a9171"
+      },
+      "LongTail.lean": {
+        "path": "sources/LongTail.lean",
+        "sha256": "1dd9102bd2a43994803bb142d3d356b27ee0b0076db2e0b5731b13921f2c63f7"
+      },
+      "TailProfile.lean": {
+        "path": "sources/TailProfile.lean",
+        "sha256": "86d75108a1575f7252c9e2b946743df918ca0a1550a5b1fb019f77f287017b00"
+      },
+      "TailIntegral.lean": {
+        "path": "sources/TailIntegral.lean",
+        "sha256": "fdc22546e0b8895576ad6dc7d5d0239fc6b8d834e78b84b583b078d436de8ea4"
+      },
+      "PhysicalClockIntegral.lean": {
+        "path": "sources/PhysicalClockIntegral.lean",
+        "sha256": "9245a57523c123541b1a6d52643329a919b820b03cc048eda949ab74b715751e"
+      },
+      "PhysicalRationalBudget.lean": {
+        "path": "sources/PhysicalRationalBudget.lean",
+        "sha256": "61c48acaa2ae682087a0ed78cf33956e84fd943a132293650add9e87f166a2fb"
+      },
+      "PhysicalLowInterpolation.lean": {
+        "path": "sources/PhysicalLowInterpolation.lean",
+        "sha256": "225796a9cf6d8af4b2bdd110552f58d24c58e7761bee39fdfb50aad94be8748f"
+      },
+      "PhysicalLowProduct.lean": {
+        "path": "sources/PhysicalLowProduct.lean",
+        "sha256": "b1367d24d30d2f3f0d6f8afbeb1625ed1fc605d1f435547018d0283ba52f4475"
+      },
+      "PhysicalLowSource.lean": {
+        "path": "sources/PhysicalLowSource.lean",
+        "sha256": "1e43f9e57ab7e38c3b3dbd98bbc4211d3f6407fe184cbe5328539a86b8a5e6a0"
+      },
+      "SpacingArea.lean": {
+        "path": "sources/SpacingArea.lean",
+        "sha256": "25c47449af1a294c4764df1501fed2da998b3ddcc1611914d7843b4a2905629d"
+      },
+      "IntegerWidth.lean": {
+        "path": "sources/IntegerWidth.lean",
+        "sha256": "c8e1911b6c15ba2a30bb123de9937000247dcf1d9d44bf0afc1d450769258e0b"
+      },
+      "PhysicalSlots.lean": {
+        "path": "sources/PhysicalSlots.lean",
+        "sha256": "5c81f0f68cb41365447afbaedcd344902ded62996afe2dd0395040da779e1b7b"
+      },
+      "PhysicalGridChart.lean": {
+        "path": "sources/PhysicalGridChart.lean",
+        "sha256": "e5efb396c8259df0921b269aacddce684ac888202561ab56b25ee965eae2d5b9"
+      },
+      "CircularLift.lean": {
+        "path": "sources/CircularLift.lean",
+        "sha256": "cfa42ec18fd917d4d2611337ba5e1a3c15fbe8881b1306364164581aabb82bbb"
+      },
+      "Unanchoring.lean": {
+        "path": "sources/Unanchoring.lean",
+        "sha256": "a08ba7606317f9a7307dd4f1ae48e2d012f2eea26550ad95cc4f4a02d509c8de"
+      },
+      "PivotWidthArea.lean": {
+        "path": "sources/PivotWidthArea.lean",
+        "sha256": "9eb82b29982c80c1b4d06464c91f3cf9fe45cbe4637c1a9cb6eaaa3cc2a9d140"
+      },
+      "AllPivots.lean": {
+        "path": "sources/AllPivots.lean",
+        "sha256": "4c70c7e158e8aabc8fc50979ea5c9c3cbc09d3d799e07150a8073ed7c72fa9d6"
+      },
+      "CircleConfiguration.lean": {
+        "path": "sources/CircleConfiguration.lean",
+        "sha256": "de07e2adffdf4300d98a11cc3f0194afb6c6c47a4e43820c00402c4247c397ee"
+      },
+      "CircleGridBalance.lean": {
+        "path": "sources/CircleGridBalance.lean",
+        "sha256": "181c3dfb8176720045ac7bc145e300d2b36a18584461288812b85d1be9a31e92"
+      },
+      "CircleArcLabels.lean": {
+        "path": "sources/CircleArcLabels.lean",
+        "sha256": "185c5906250a57c8598d045e7a4a7429e3b030c80eb2db633eaff28b295225a3"
+      },
+      "RegularArcTrials.lean": {
+        "path": "sources/RegularArcTrials.lean",
+        "sha256": "fc9e1a0865d65950cbef0ac1777d2fbf02e42a95c9a4ec29d928ccc83f85a67d"
+      },
+      "IdealGridConvex.lean": {
+        "path": "sources/IdealGridConvex.lean",
+        "sha256": "d104e4c7d3f4adb65989a4578fbcf6277dd945ceb1c971130498cd7a81c153c4"
+      },
+      "IdealAllPivots.lean": {
+        "path": "sources/IdealAllPivots.lean",
+        "sha256": "887fc92efc577b59c7adde974667b06966e32c4b69f14bd94455e68bad00a8fd"
+      },
+      "WidthTransport.lean": {
+        "path": "sources/WidthTransport.lean",
+        "sha256": "c06b98255ca91082cd76a59d1d44a97b3d11943e456d062e677e2ed483310c25"
+      },
+      "ForwardDistances.lean": {
+        "path": "sources/ForwardDistances.lean",
+        "sha256": "1ebd58df30dff20b7f5848a2684215b417efc63c3d1580138f0c2e8da3508148"
+      },
+      "CyclicDifferenceMass.lean": {
+        "path": "sources/CyclicDifferenceMass.lean",
+        "sha256": "f0783e20da3a811bb0c40bf5ba985f24e09f7cb8d8656eb57be1433ed4063a8d"
+      },
+      "GridCollision.lean": {
+        "path": "sources/GridCollision.lean",
+        "sha256": "2949d35bc98d4020e855a84625ed3c682b253a814df98bc3f48279d7a6311d85"
+      },
+      "RegularSeam.lean": {
+        "path": "sources/RegularSeam.lean",
+        "sha256": "664998fa5607b609bbf89aba81b40ec619dd9b7e7b060cb348599097380392c0"
+      },
+      "GridPairTransfer.lean": {
+        "path": "sources/GridPairTransfer.lean",
+        "sha256": "b1acbfd5b92642497b12f7006b7a3e976f648ac73449091685dbbf1cef702d2d"
+      },
+      "GridCoordinateTransfer.lean": {
+        "path": "sources/GridCoordinateTransfer.lean",
+        "sha256": "7c8dc5e21262363acd42ac87e8dca2d4b7280376cc9438ec920a0e5034e219f4"
+      },
+      "RaggedRegularTransfer.lean": {
+        "path": "sources/RaggedRegularTransfer.lean",
+        "sha256": "bbf8e5c97a9398829602c7aa0bc979f104ae0659843d58320f0730ff7bd676b9"
+      },
+      "BinomialBaseSplit.lean": {
+        "path": "sources/BinomialBaseSplit.lean",
+        "sha256": "29ab1c539991681701a7dd206eb8d783ccea0f307079cc9dbcb08adb9266f6d7"
+      },
+      "ActualRaggedPivot.lean": {
+        "path": "sources/ActualRaggedPivot.lean",
+        "sha256": "61ef83bc2718f8e98c011991221fa03c0a99827f6ab738a8cbc25ad275ea97f0"
+      },
+      "TransferReview.lean": {
+        "path": "sources/TransferReview.lean",
+        "sha256": "d5fa09ad19c88573190e88e74a68a9ad6622db13001348d5f16d94a3f556facd"
+      }
+    }
+  },
+  "spectrum-parity-example": {
+    "module": "ParityExampleReview",
+    "receipt": "receipts/spectrum-parity-example.json",
+    "sources": {
+      "PairedOwners.lean": {
+        "path": "sources/PairedOwners.lean",
+        "sha256": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df"
+      },
+      "RaggedOwners.lean": {
+        "path": "sources/RaggedOwners.lean",
+        "sha256": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4"
+      },
+      "PhysicalRows.lean": {
+        "path": "sources/PhysicalRows.lean",
+        "sha256": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5"
+      },
+      "RawBridge.lean": {
+        "path": "sources/RawBridge.lean",
+        "sha256": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22"
+      },
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "ThreeTwoParity.lean": {
+        "path": "sources/ThreeTwoParity.lean",
+        "sha256": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698"
+      },
+      "OddPhysical.lean": {
+        "path": "sources/OddPhysical.lean",
+        "sha256": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9"
+      },
+      "ParityPointwise.lean": {
+        "path": "sources/ParityPointwise.lean",
+        "sha256": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192"
+      },
+      "ParityTerminal.lean": {
+        "path": "sources/ParityTerminal.lean",
+        "sha256": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c"
+      },
+      "ThreeTwoOwners.lean": {
+        "path": "sources/ThreeTwoOwners.lean",
+        "sha256": "25d8525f6cd3aeb89efb5c8daa890a3eecca4d822e0d4bbe9c62dd3d20be0455"
+      },
+      "ThreeTwoTerminal.lean": {
+        "path": "sources/ThreeTwoTerminal.lean",
+        "sha256": "113ed18e67e367840bb55c8495d63a221022d4fc927bd4e9f9d21fc405c37945"
+      },
+      "ParityStrict.lean": {
+        "path": "sources/ParityStrict.lean",
+        "sha256": "c667e3541a4c8f7ec3e7e6e9561f983cb4d5300573615cd9cd94e4abeee95434"
+      },
+      "ParitySlope.lean": {
+        "path": "sources/ParitySlope.lean",
+        "sha256": "82a8f7e362e3a176ec0f9582beaed17f89c12eee649d7a159e776d6f56e02fbf"
+      },
+      "ParityBudget.lean": {
+        "path": "sources/ParityBudget.lean",
+        "sha256": "1bdb05d11a68001e79ee42ffc90336109f19cd64fb44244bec459e7dd7fad530"
+      },
+      "PhysicalDrift.lean": {
+        "path": "sources/PhysicalDrift.lean",
+        "sha256": "8e6d3f10ebb33ca0a2a1d5566ea2c0c33f9352c93e4e973c2dc9cd4eb8776615"
+      },
+      "ArcDeviation.lean": {
+        "path": "sources/ArcDeviation.lean",
+        "sha256": "3b6aad611bbc2c048171308f1f581a699679b1cfacbc29aadb7e0f53ea5d5510"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "ShallowMoments.lean": {
+        "path": "sources/ShallowMoments.lean",
+        "sha256": "f845ac2353d43f2c6e53cb3eb95b1b3799d8386ccf5e60f2f490057f83366fb0"
+      },
+      "ShallowPhysical.lean": {
+        "path": "sources/ShallowPhysical.lean",
+        "sha256": "d668c31b17da9ca2c8e8cd69598173498b26237c7cada03c994f18304a517b1e"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "HitFourier.lean": {
+        "path": "sources/HitFourier.lean",
+        "sha256": "b53c6cf43718a6a4b0b242bdbd5644096bb03ca9f3fd1cc3ea51c4256eedfa52"
+      },
+      "PhysicalHitModes.lean": {
+        "path": "sources/PhysicalHitModes.lean",
+        "sha256": "55a2d2c73748815d3ee617c34b0f558b1ce3a0ce9caa87c33ea887d3d0ca0dd7"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "FoldModes.lean": {
+        "path": "sources/FoldModes.lean",
+        "sha256": "ee6959e993e2d48a6809e0fd12b2b9b4b25ef98f89cf9ce3dcc16e7ccedc2908"
+      },
+      "ArcModeIntegral.lean": {
+        "path": "sources/ArcModeIntegral.lean",
+        "sha256": "f28ab6a6be2f8e1a2eac74b928a02fcbd2c9b69718b24390f9f1909a84bee0b3"
+      },
+      "AllGapAssembly.lean": {
+        "path": "sources/AllGapAssembly.lean",
+        "sha256": "d81c283d604470fbd52d3be31ab06a7a5d16510d5f8eea8309e3b100b8c373af"
+      },
+      "FirstConjecture.lean": {
+        "path": "sources/FirstConjecture.lean",
+        "sha256": "739b7837145ab9673d683302fb81e1072a5a4a2b6ee21dd7d88bc8be5733fc48"
+      },
+      "ParityOrder.lean": {
+        "path": "sources/ParityOrder.lean",
+        "sha256": "9f69f2c9a6cd445716d58cf05d1e38b3c59eb0600e8c567d6f18da1c339aac69"
+      },
+      "ParityExample.lean": {
+        "path": "sources/ParityExample.lean",
+        "sha256": "37d0cf72f65de122c102be40ab257b699f3bf531668d3a8abce1587bd0942933"
+      },
+      "ParityExampleReview.lean": {
+        "path": "sources/ParityExampleReview.lean",
+        "sha256": "8f36a63a346eb57d1343c07c9d188b23f9d942d20532c3d1309d9da94aa4d617"
+      }
+    }
+  },
+  "spectrum-parity-order": {
+    "module": "ParityOrderReview",
+    "receipt": "receipts/spectrum-parity-order.json",
+    "sources": {
+      "PairedOwners.lean": {
+        "path": "sources/PairedOwners.lean",
+        "sha256": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df"
+      },
+      "RaggedOwners.lean": {
+        "path": "sources/RaggedOwners.lean",
+        "sha256": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4"
+      },
+      "PhysicalRows.lean": {
+        "path": "sources/PhysicalRows.lean",
+        "sha256": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5"
+      },
+      "RawBridge.lean": {
+        "path": "sources/RawBridge.lean",
+        "sha256": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22"
+      },
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "ThreeTwoParity.lean": {
+        "path": "sources/ThreeTwoParity.lean",
+        "sha256": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698"
+      },
+      "OddPhysical.lean": {
+        "path": "sources/OddPhysical.lean",
+        "sha256": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9"
+      },
+      "ParityPointwise.lean": {
+        "path": "sources/ParityPointwise.lean",
+        "sha256": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192"
+      },
+      "ParityTerminal.lean": {
+        "path": "sources/ParityTerminal.lean",
+        "sha256": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c"
+      },
+      "ThreeTwoOwners.lean": {
+        "path": "sources/ThreeTwoOwners.lean",
+        "sha256": "25d8525f6cd3aeb89efb5c8daa890a3eecca4d822e0d4bbe9c62dd3d20be0455"
+      },
+      "ThreeTwoTerminal.lean": {
+        "path": "sources/ThreeTwoTerminal.lean",
+        "sha256": "113ed18e67e367840bb55c8495d63a221022d4fc927bd4e9f9d21fc405c37945"
+      },
+      "ParityStrict.lean": {
+        "path": "sources/ParityStrict.lean",
+        "sha256": "c667e3541a4c8f7ec3e7e6e9561f983cb4d5300573615cd9cd94e4abeee95434"
+      },
+      "ParitySlope.lean": {
+        "path": "sources/ParitySlope.lean",
+        "sha256": "82a8f7e362e3a176ec0f9582beaed17f89c12eee649d7a159e776d6f56e02fbf"
+      },
+      "ParityBudget.lean": {
+        "path": "sources/ParityBudget.lean",
+        "sha256": "1bdb05d11a68001e79ee42ffc90336109f19cd64fb44244bec459e7dd7fad530"
+      },
+      "PhysicalDrift.lean": {
+        "path": "sources/PhysicalDrift.lean",
+        "sha256": "8e6d3f10ebb33ca0a2a1d5566ea2c0c33f9352c93e4e973c2dc9cd4eb8776615"
+      },
+      "ArcDeviation.lean": {
+        "path": "sources/ArcDeviation.lean",
+        "sha256": "3b6aad611bbc2c048171308f1f581a699679b1cfacbc29aadb7e0f53ea5d5510"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "ShallowMoments.lean": {
+        "path": "sources/ShallowMoments.lean",
+        "sha256": "f845ac2353d43f2c6e53cb3eb95b1b3799d8386ccf5e60f2f490057f83366fb0"
+      },
+      "ShallowPhysical.lean": {
+        "path": "sources/ShallowPhysical.lean",
+        "sha256": "d668c31b17da9ca2c8e8cd69598173498b26237c7cada03c994f18304a517b1e"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "HitFourier.lean": {
+        "path": "sources/HitFourier.lean",
+        "sha256": "b53c6cf43718a6a4b0b242bdbd5644096bb03ca9f3fd1cc3ea51c4256eedfa52"
+      },
+      "PhysicalHitModes.lean": {
+        "path": "sources/PhysicalHitModes.lean",
+        "sha256": "55a2d2c73748815d3ee617c34b0f558b1ce3a0ce9caa87c33ea887d3d0ca0dd7"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "FoldModes.lean": {
+        "path": "sources/FoldModes.lean",
+        "sha256": "ee6959e993e2d48a6809e0fd12b2b9b4b25ef98f89cf9ce3dcc16e7ccedc2908"
+      },
+      "ArcModeIntegral.lean": {
+        "path": "sources/ArcModeIntegral.lean",
+        "sha256": "f28ab6a6be2f8e1a2eac74b928a02fcbd2c9b69718b24390f9f1909a84bee0b3"
+      },
+      "AllGapAssembly.lean": {
+        "path": "sources/AllGapAssembly.lean",
+        "sha256": "d81c283d604470fbd52d3be31ab06a7a5d16510d5f8eea8309e3b100b8c373af"
+      },
+      "FirstConjecture.lean": {
+        "path": "sources/FirstConjecture.lean",
+        "sha256": "739b7837145ab9673d683302fb81e1072a5a4a2b6ee21dd7d88bc8be5733fc48"
+      },
+      "ParityOrder.lean": {
+        "path": "sources/ParityOrder.lean",
+        "sha256": "9f69f2c9a6cd445716d58cf05d1e38b3c59eb0600e8c567d6f18da1c339aac69"
+      },
+      "ParityOrderReview.lean": {
+        "path": "sources/ParityOrderReview.lean",
+        "sha256": "ead6cbac2082ff36ee5ed33131eb36c61f1efc5126af0e8176951586eb6b2ef1"
+      }
+    }
+  },
+  "spectrum-physical-budget": {
+    "module": "PhysicalBudgetReview",
+    "receipt": "receipts/spectrum-physical-budget.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "TruncatedClock.lean": {
+        "path": "sources/TruncatedClock.lean",
+        "sha256": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b"
+      },
+      "AbelBands.lean": {
+        "path": "sources/AbelBands.lean",
+        "sha256": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24"
+      },
+      "ActualBands.lean": {
+        "path": "sources/ActualBands.lean",
+        "sha256": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "SpectrumProfile.lean": {
+        "path": "sources/SpectrumProfile.lean",
+        "sha256": "945d66c7b9d2ea15e83de83dbea91042ca37352ef220a6136cb98f55e58e4ca5"
+      },
+      "SpectrumReference.lean": {
+        "path": "sources/SpectrumReference.lean",
+        "sha256": "c15eb3d153131311b6b69cd05bbdc16509cae64e153eb704f921ad70b7fe6e2f"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "PhysicalHighClock.lean": {
+        "path": "sources/PhysicalHighClock.lean",
+        "sha256": "a7f19a3367c5a05fee630b5b184160ea594f8e83aeb394018cafa7b94c03e567"
+      },
+      "UniformHighClock.lean": {
+        "path": "sources/UniformHighClock.lean",
+        "sha256": "fbc5013d36104c3a94e80c906164eb73e6c9ad17a22b8314642f17e4b52ab2ec"
+      },
+      "PhysicalClock.lean": {
+        "path": "sources/PhysicalClock.lean",
+        "sha256": "1e91406cb232a0c8f1cf3b93115d24778870b994b0576a9e8087a78272283a22"
+      },
+      "LongTail.lean": {
+        "path": "sources/LongTail.lean",
+        "sha256": "1dd9102bd2a43994803bb142d3d356b27ee0b0076db2e0b5731b13921f2c63f7"
+      },
+      "TailProfile.lean": {
+        "path": "sources/TailProfile.lean",
+        "sha256": "86d75108a1575f7252c9e2b946743df918ca0a1550a5b1fb019f77f287017b00"
+      },
+      "TailIntegral.lean": {
+        "path": "sources/TailIntegral.lean",
+        "sha256": "fdc22546e0b8895576ad6dc7d5d0239fc6b8d834e78b84b583b078d436de8ea4"
+      },
+      "PhysicalClockIntegral.lean": {
+        "path": "sources/PhysicalClockIntegral.lean",
+        "sha256": "9245a57523c123541b1a6d52643329a919b820b03cc048eda949ab74b715751e"
+      },
+      "PhysicalHeatRecurrence.lean": {
+        "path": "sources/PhysicalHeatRecurrence.lean",
+        "sha256": "cbea428c821d9fa569de6d4c11a1eb5208c137a4b5eb5eb60938cbe49b1af998"
+      },
+      "PhysicalHeatBudget.lean": {
+        "path": "sources/PhysicalHeatBudget.lean",
+        "sha256": "7062afbb3a9912d45beb1c097250d443f2a0cc608e5e1f8d8867ed1d04d1b567"
+      },
+      "PhysicalHeatMass.lean": {
+        "path": "sources/PhysicalHeatMass.lean",
+        "sha256": "7f8713648000de72ece2d5844c0429b6f68549020163ebc9d00a0a82371a9171"
+      },
+      "PhysicalRationalBudget.lean": {
+        "path": "sources/PhysicalRationalBudget.lean",
+        "sha256": "61c48acaa2ae682087a0ed78cf33956e84fd943a132293650add9e87f166a2fb"
+      },
+      "PhysicalBudgetReview.lean": {
+        "path": "sources/PhysicalBudgetReview.lean",
+        "sha256": "a2cddd23f6010903be48aba6e5dfae7919bbcd587552341d09db89ba9024f71e"
+      }
+    }
+  },
+  "spectrum-physical-clock": {
+    "module": "PhysicalClockReview",
+    "receipt": "receipts/spectrum-physical-clock.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "TruncatedClock.lean": {
+        "path": "sources/TruncatedClock.lean",
+        "sha256": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b"
+      },
+      "AbelBands.lean": {
+        "path": "sources/AbelBands.lean",
+        "sha256": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24"
+      },
+      "ActualBands.lean": {
+        "path": "sources/ActualBands.lean",
+        "sha256": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "SpectrumProfile.lean": {
+        "path": "sources/SpectrumProfile.lean",
+        "sha256": "945d66c7b9d2ea15e83de83dbea91042ca37352ef220a6136cb98f55e58e4ca5"
+      },
+      "SpectrumReference.lean": {
+        "path": "sources/SpectrumReference.lean",
+        "sha256": "c15eb3d153131311b6b69cd05bbdc16509cae64e153eb704f921ad70b7fe6e2f"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "PhysicalHighClock.lean": {
+        "path": "sources/PhysicalHighClock.lean",
+        "sha256": "a7f19a3367c5a05fee630b5b184160ea594f8e83aeb394018cafa7b94c03e567"
+      },
+      "UniformHighClock.lean": {
+        "path": "sources/UniformHighClock.lean",
+        "sha256": "fbc5013d36104c3a94e80c906164eb73e6c9ad17a22b8314642f17e4b52ab2ec"
+      },
+      "PhysicalClock.lean": {
+        "path": "sources/PhysicalClock.lean",
+        "sha256": "1e91406cb232a0c8f1cf3b93115d24778870b994b0576a9e8087a78272283a22"
+      },
+      "LongTail.lean": {
+        "path": "sources/LongTail.lean",
+        "sha256": "1dd9102bd2a43994803bb142d3d356b27ee0b0076db2e0b5731b13921f2c63f7"
+      },
+      "TailProfile.lean": {
+        "path": "sources/TailProfile.lean",
+        "sha256": "86d75108a1575f7252c9e2b946743df918ca0a1550a5b1fb019f77f287017b00"
+      },
+      "TailIntegral.lean": {
+        "path": "sources/TailIntegral.lean",
+        "sha256": "fdc22546e0b8895576ad6dc7d5d0239fc6b8d834e78b84b583b078d436de8ea4"
+      },
+      "PhysicalClockIntegral.lean": {
+        "path": "sources/PhysicalClockIntegral.lean",
+        "sha256": "9245a57523c123541b1a6d52643329a919b820b03cc048eda949ab74b715751e"
+      },
+      "PhysicalClockReview.lean": {
+        "path": "sources/PhysicalClockReview.lean",
+        "sha256": "fa698d8083d783f9f7308de34f42317fbf54fc9969bf7e08444e356e5ea5cae2"
+      }
+    }
+  },
+  "spectrum-physical-compact": {
+    "module": "PhysicalCompactReview",
+    "receipt": "receipts/spectrum-physical-compact.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "TruncatedClock.lean": {
+        "path": "sources/TruncatedClock.lean",
+        "sha256": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b"
+      },
+      "AbelBands.lean": {
+        "path": "sources/AbelBands.lean",
+        "sha256": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24"
+      },
+      "ActualBands.lean": {
+        "path": "sources/ActualBands.lean",
+        "sha256": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "SpectrumProfile.lean": {
+        "path": "sources/SpectrumProfile.lean",
+        "sha256": "945d66c7b9d2ea15e83de83dbea91042ca37352ef220a6136cb98f55e58e4ca5"
+      },
+      "SpectrumReference.lean": {
+        "path": "sources/SpectrumReference.lean",
+        "sha256": "c15eb3d153131311b6b69cd05bbdc16509cae64e153eb704f921ad70b7fe6e2f"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "PhysicalHighClock.lean": {
+        "path": "sources/PhysicalHighClock.lean",
+        "sha256": "a7f19a3367c5a05fee630b5b184160ea594f8e83aeb394018cafa7b94c03e567"
+      },
+      "UniformHighClock.lean": {
+        "path": "sources/UniformHighClock.lean",
+        "sha256": "fbc5013d36104c3a94e80c906164eb73e6c9ad17a22b8314642f17e4b52ab2ec"
+      },
+      "PhysicalClock.lean": {
+        "path": "sources/PhysicalClock.lean",
+        "sha256": "1e91406cb232a0c8f1cf3b93115d24778870b994b0576a9e8087a78272283a22"
+      },
+      "LongTail.lean": {
+        "path": "sources/LongTail.lean",
+        "sha256": "1dd9102bd2a43994803bb142d3d356b27ee0b0076db2e0b5731b13921f2c63f7"
+      },
+      "TailProfile.lean": {
+        "path": "sources/TailProfile.lean",
+        "sha256": "86d75108a1575f7252c9e2b946743df918ca0a1550a5b1fb019f77f287017b00"
+      },
+      "TailIntegral.lean": {
+        "path": "sources/TailIntegral.lean",
+        "sha256": "fdc22546e0b8895576ad6dc7d5d0239fc6b8d834e78b84b583b078d436de8ea4"
+      },
+      "PhysicalClockIntegral.lean": {
+        "path": "sources/PhysicalClockIntegral.lean",
+        "sha256": "9245a57523c123541b1a6d52643329a919b820b03cc048eda949ab74b715751e"
+      },
+      "PhysicalHeatRecurrence.lean": {
+        "path": "sources/PhysicalHeatRecurrence.lean",
+        "sha256": "cbea428c821d9fa569de6d4c11a1eb5208c137a4b5eb5eb60938cbe49b1af998"
+      },
+      "PhysicalHeatBudget.lean": {
+        "path": "sources/PhysicalHeatBudget.lean",
+        "sha256": "7062afbb3a9912d45beb1c097250d443f2a0cc608e5e1f8d8867ed1d04d1b567"
+      },
+      "PhysicalHeatMass.lean": {
+        "path": "sources/PhysicalHeatMass.lean",
+        "sha256": "7f8713648000de72ece2d5844c0429b6f68549020163ebc9d00a0a82371a9171"
+      },
+      "PhysicalRationalBudget.lean": {
+        "path": "sources/PhysicalRationalBudget.lean",
+        "sha256": "61c48acaa2ae682087a0ed78cf33956e84fd943a132293650add9e87f166a2fb"
+      },
+      "PhysicalCompactHeat.lean": {
+        "path": "sources/PhysicalCompactHeat.lean",
+        "sha256": "8f2299abda7bf829dac549adcf6fc57bc4e862aa9fcd7e61c7aa13ab543abcea"
+      },
+      "PhysicalCompactReview.lean": {
+        "path": "sources/PhysicalCompactReview.lean",
+        "sha256": "489bb2e9bc98dfc4396ac74f5a9c2a7fab263d39173809fd1209dd7e274f4e89"
+      }
+    }
+  },
+  "spectrum-physical-global": {
+    "module": "PhysicalGlobalReview",
+    "receipt": "receipts/spectrum-physical-global.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "TruncatedClock.lean": {
+        "path": "sources/TruncatedClock.lean",
+        "sha256": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b"
+      },
+      "AbelBands.lean": {
+        "path": "sources/AbelBands.lean",
+        "sha256": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24"
+      },
+      "ActualBands.lean": {
+        "path": "sources/ActualBands.lean",
+        "sha256": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "SpectrumProfile.lean": {
+        "path": "sources/SpectrumProfile.lean",
+        "sha256": "945d66c7b9d2ea15e83de83dbea91042ca37352ef220a6136cb98f55e58e4ca5"
+      },
+      "SpectrumReference.lean": {
+        "path": "sources/SpectrumReference.lean",
+        "sha256": "c15eb3d153131311b6b69cd05bbdc16509cae64e153eb704f921ad70b7fe6e2f"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "PhysicalHighClock.lean": {
+        "path": "sources/PhysicalHighClock.lean",
+        "sha256": "a7f19a3367c5a05fee630b5b184160ea594f8e83aeb394018cafa7b94c03e567"
+      },
+      "UniformHighClock.lean": {
+        "path": "sources/UniformHighClock.lean",
+        "sha256": "fbc5013d36104c3a94e80c906164eb73e6c9ad17a22b8314642f17e4b52ab2ec"
+      },
+      "PhysicalClock.lean": {
+        "path": "sources/PhysicalClock.lean",
+        "sha256": "1e91406cb232a0c8f1cf3b93115d24778870b994b0576a9e8087a78272283a22"
+      },
+      "LongTail.lean": {
+        "path": "sources/LongTail.lean",
+        "sha256": "1dd9102bd2a43994803bb142d3d356b27ee0b0076db2e0b5731b13921f2c63f7"
+      },
+      "TailProfile.lean": {
+        "path": "sources/TailProfile.lean",
+        "sha256": "86d75108a1575f7252c9e2b946743df918ca0a1550a5b1fb019f77f287017b00"
+      },
+      "TailIntegral.lean": {
+        "path": "sources/TailIntegral.lean",
+        "sha256": "fdc22546e0b8895576ad6dc7d5d0239fc6b8d834e78b84b583b078d436de8ea4"
+      },
+      "PhysicalClockIntegral.lean": {
+        "path": "sources/PhysicalClockIntegral.lean",
+        "sha256": "9245a57523c123541b1a6d52643329a919b820b03cc048eda949ab74b715751e"
+      },
+      "PhysicalHeatRecurrence.lean": {
+        "path": "sources/PhysicalHeatRecurrence.lean",
+        "sha256": "cbea428c821d9fa569de6d4c11a1eb5208c137a4b5eb5eb60938cbe49b1af998"
+      },
+      "PhysicalHeatBudget.lean": {
+        "path": "sources/PhysicalHeatBudget.lean",
+        "sha256": "7062afbb3a9912d45beb1c097250d443f2a0cc608e5e1f8d8867ed1d04d1b567"
+      },
+      "PhysicalHeatMass.lean": {
+        "path": "sources/PhysicalHeatMass.lean",
+        "sha256": "7f8713648000de72ece2d5844c0429b6f68549020163ebc9d00a0a82371a9171"
+      },
+      "PhysicalRationalBudget.lean": {
+        "path": "sources/PhysicalRationalBudget.lean",
+        "sha256": "61c48acaa2ae682087a0ed78cf33956e84fd943a132293650add9e87f166a2fb"
+      },
+      "PhysicalGlobalHeat.lean": {
+        "path": "sources/PhysicalGlobalHeat.lean",
+        "sha256": "ddcea8d8aaea763be184304f48ef0ec35d6d886f47850d30d25f8f1166d227ca"
+      },
+      "PhysicalGlobalReview.lean": {
+        "path": "sources/PhysicalGlobalReview.lean",
+        "sha256": "2fd1f10d25fd0e946a6f711b2e67b252aa506b83eed5e06d5d3e6ddb86605687"
+      }
+    }
+  },
+  "spectrum-physical-heat": {
+    "module": "PhysicalHeatReview",
+    "receipt": "receipts/spectrum-physical-heat.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "TruncatedClock.lean": {
+        "path": "sources/TruncatedClock.lean",
+        "sha256": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b"
+      },
+      "AbelBands.lean": {
+        "path": "sources/AbelBands.lean",
+        "sha256": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24"
+      },
+      "ActualBands.lean": {
+        "path": "sources/ActualBands.lean",
+        "sha256": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "SpectrumProfile.lean": {
+        "path": "sources/SpectrumProfile.lean",
+        "sha256": "945d66c7b9d2ea15e83de83dbea91042ca37352ef220a6136cb98f55e58e4ca5"
+      },
+      "SpectrumReference.lean": {
+        "path": "sources/SpectrumReference.lean",
+        "sha256": "c15eb3d153131311b6b69cd05bbdc16509cae64e153eb704f921ad70b7fe6e2f"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "PhysicalHighClock.lean": {
+        "path": "sources/PhysicalHighClock.lean",
+        "sha256": "a7f19a3367c5a05fee630b5b184160ea594f8e83aeb394018cafa7b94c03e567"
+      },
+      "UniformHighClock.lean": {
+        "path": "sources/UniformHighClock.lean",
+        "sha256": "fbc5013d36104c3a94e80c906164eb73e6c9ad17a22b8314642f17e4b52ab2ec"
+      },
+      "PhysicalClock.lean": {
+        "path": "sources/PhysicalClock.lean",
+        "sha256": "1e91406cb232a0c8f1cf3b93115d24778870b994b0576a9e8087a78272283a22"
+      },
+      "PhysicalHeatRecurrence.lean": {
+        "path": "sources/PhysicalHeatRecurrence.lean",
+        "sha256": "cbea428c821d9fa569de6d4c11a1eb5208c137a4b5eb5eb60938cbe49b1af998"
+      },
+      "PhysicalHeatReview.lean": {
+        "path": "sources/PhysicalHeatReview.lean",
+        "sha256": "d6aac2d589b397d3747dbf61c420d1bfb7eb0c06d84452087c0c9fa63efc720f"
+      }
+    }
+  },
+  "spectrum-physical-low": {
+    "module": "PhysicalLowReview",
+    "receipt": "receipts/spectrum-physical-low.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "TruncatedClock.lean": {
+        "path": "sources/TruncatedClock.lean",
+        "sha256": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b"
+      },
+      "AbelBands.lean": {
+        "path": "sources/AbelBands.lean",
+        "sha256": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24"
+      },
+      "ActualBands.lean": {
+        "path": "sources/ActualBands.lean",
+        "sha256": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "SpectrumProfile.lean": {
+        "path": "sources/SpectrumProfile.lean",
+        "sha256": "945d66c7b9d2ea15e83de83dbea91042ca37352ef220a6136cb98f55e58e4ca5"
+      },
+      "SpectrumReference.lean": {
+        "path": "sources/SpectrumReference.lean",
+        "sha256": "c15eb3d153131311b6b69cd05bbdc16509cae64e153eb704f921ad70b7fe6e2f"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "PhysicalHighClock.lean": {
+        "path": "sources/PhysicalHighClock.lean",
+        "sha256": "a7f19a3367c5a05fee630b5b184160ea594f8e83aeb394018cafa7b94c03e567"
+      },
+      "UniformHighClock.lean": {
+        "path": "sources/UniformHighClock.lean",
+        "sha256": "fbc5013d36104c3a94e80c906164eb73e6c9ad17a22b8314642f17e4b52ab2ec"
+      },
+      "PhysicalClock.lean": {
+        "path": "sources/PhysicalClock.lean",
+        "sha256": "1e91406cb232a0c8f1cf3b93115d24778870b994b0576a9e8087a78272283a22"
+      },
+      "LongTail.lean": {
+        "path": "sources/LongTail.lean",
+        "sha256": "1dd9102bd2a43994803bb142d3d356b27ee0b0076db2e0b5731b13921f2c63f7"
+      },
+      "TailProfile.lean": {
+        "path": "sources/TailProfile.lean",
+        "sha256": "86d75108a1575f7252c9e2b946743df918ca0a1550a5b1fb019f77f287017b00"
+      },
+      "TailIntegral.lean": {
+        "path": "sources/TailIntegral.lean",
+        "sha256": "fdc22546e0b8895576ad6dc7d5d0239fc6b8d834e78b84b583b078d436de8ea4"
+      },
+      "PhysicalClockIntegral.lean": {
+        "path": "sources/PhysicalClockIntegral.lean",
+        "sha256": "9245a57523c123541b1a6d52643329a919b820b03cc048eda949ab74b715751e"
+      },
+      "PhysicalHeatRecurrence.lean": {
+        "path": "sources/PhysicalHeatRecurrence.lean",
+        "sha256": "cbea428c821d9fa569de6d4c11a1eb5208c137a4b5eb5eb60938cbe49b1af998"
+      },
+      "PhysicalHeatBudget.lean": {
+        "path": "sources/PhysicalHeatBudget.lean",
+        "sha256": "7062afbb3a9912d45beb1c097250d443f2a0cc608e5e1f8d8867ed1d04d1b567"
+      },
+      "PhysicalHeatMass.lean": {
+        "path": "sources/PhysicalHeatMass.lean",
+        "sha256": "7f8713648000de72ece2d5844c0429b6f68549020163ebc9d00a0a82371a9171"
+      },
+      "PhysicalRationalBudget.lean": {
+        "path": "sources/PhysicalRationalBudget.lean",
+        "sha256": "61c48acaa2ae682087a0ed78cf33956e84fd943a132293650add9e87f166a2fb"
+      },
+      "PhysicalCompactHeat.lean": {
+        "path": "sources/PhysicalCompactHeat.lean",
+        "sha256": "8f2299abda7bf829dac549adcf6fc57bc4e862aa9fcd7e61c7aa13ab543abcea"
+      },
+      "PhysicalIntegerBudget.lean": {
+        "path": "sources/PhysicalIntegerBudget.lean",
+        "sha256": "9c3e145d02516cc6caca635bb9fb1ebde014c189b7493dd60766c40318f14bab"
+      },
+      "PhysicalRankArea.lean": {
+        "path": "sources/PhysicalRankArea.lean",
+        "sha256": "ab5ad5a490f7810197e2215c84cea6ada0ba302d335ab92e30494172d8a2dc68"
+      },
+      "PhysicalLowInterpolation.lean": {
+        "path": "sources/PhysicalLowInterpolation.lean",
+        "sha256": "225796a9cf6d8af4b2bdd110552f58d24c58e7761bee39fdfb50aad94be8748f"
+      },
+      "PhysicalLowProduct.lean": {
+        "path": "sources/PhysicalLowProduct.lean",
+        "sha256": "b1367d24d30d2f3f0d6f8afbeb1625ed1fc605d1f435547018d0283ba52f4475"
+      },
+      "PhysicalLowSource.lean": {
+        "path": "sources/PhysicalLowSource.lean",
+        "sha256": "1e43f9e57ab7e38c3b3dbd98bbc4211d3f6407fe184cbe5328539a86b8a5e6a0"
+      },
+      "PhysicalLowTransfer.lean": {
+        "path": "sources/PhysicalLowTransfer.lean",
+        "sha256": "647f72616ae7660708a2e0b53fd138191f4642cb3e18e36513a7234c9aff4173"
+      },
+      "PhysicalLowRefinement.lean": {
+        "path": "sources/PhysicalLowRefinement.lean",
+        "sha256": "4bdfd603846d16271c14aa17012576878bbce00725da045fa79abc56c5f03f7f"
+      },
+      "PhysicalLowMatched.lean": {
+        "path": "sources/PhysicalLowMatched.lean",
+        "sha256": "b7392155492f8c807fd1792fd859b846e6c3de3d446e85d5f5c96e5a0889d7a1"
+      },
+      "PhysicalLong1132.lean": {
+        "path": "sources/PhysicalLong1132.lean",
+        "sha256": "a11493d986577a68d10eb48a004daa7887298458b18e3d78b48543de9f91f0f9"
+      },
+      "PhysicalLowReview.lean": {
+        "path": "sources/PhysicalLowReview.lean",
+        "sha256": "7790fd73398366893f7de036c423e8d842e353f6d6e112b0078c3df3109d98fa"
+      }
+    }
+  },
+  "spectrum-physical-rank": {
+    "module": "PhysicalRankReview",
+    "receipt": "receipts/spectrum-physical-rank.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "TruncatedClock.lean": {
+        "path": "sources/TruncatedClock.lean",
+        "sha256": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b"
+      },
+      "AbelBands.lean": {
+        "path": "sources/AbelBands.lean",
+        "sha256": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24"
+      },
+      "ActualBands.lean": {
+        "path": "sources/ActualBands.lean",
+        "sha256": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc"
+      },
+      "CountFourier.lean": {
+        "path": "sources/CountFourier.lean",
+        "sha256": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315"
+      },
+      "MarkedFourier.lean": {
+        "path": "sources/MarkedFourier.lean",
+        "sha256": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0"
+      },
+      "PhaseTransport.lean": {
+        "path": "sources/PhaseTransport.lean",
+        "sha256": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e"
+      },
+      "PhysicalFactors.lean": {
+        "path": "sources/PhysicalFactors.lean",
+        "sha256": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3"
+      },
+      "SourceMultiplier.lean": {
+        "path": "sources/SourceMultiplier.lean",
+        "sha256": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339"
+      },
+      "ModeDecay.lean": {
+        "path": "sources/ModeDecay.lean",
+        "sha256": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891"
+      },
+      "PhysicalSpectrum.lean": {
+        "path": "sources/PhysicalSpectrum.lean",
+        "sha256": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c"
+      },
+      "SpectrumProfile.lean": {
+        "path": "sources/SpectrumProfile.lean",
+        "sha256": "945d66c7b9d2ea15e83de83dbea91042ca37352ef220a6136cb98f55e58e4ca5"
+      },
+      "SpectrumReference.lean": {
+        "path": "sources/SpectrumReference.lean",
+        "sha256": "c15eb3d153131311b6b69cd05bbdc16509cae64e153eb704f921ad70b7fe6e2f"
+      },
+      "FrequencyGap.lean": {
+        "path": "sources/FrequencyGap.lean",
+        "sha256": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f"
+      },
+      "PhysicalHighClock.lean": {
+        "path": "sources/PhysicalHighClock.lean",
+        "sha256": "a7f19a3367c5a05fee630b5b184160ea594f8e83aeb394018cafa7b94c03e567"
+      },
+      "UniformHighClock.lean": {
+        "path": "sources/UniformHighClock.lean",
+        "sha256": "fbc5013d36104c3a94e80c906164eb73e6c9ad17a22b8314642f17e4b52ab2ec"
+      },
+      "PhysicalClock.lean": {
+        "path": "sources/PhysicalClock.lean",
+        "sha256": "1e91406cb232a0c8f1cf3b93115d24778870b994b0576a9e8087a78272283a22"
+      },
+      "LongTail.lean": {
+        "path": "sources/LongTail.lean",
+        "sha256": "1dd9102bd2a43994803bb142d3d356b27ee0b0076db2e0b5731b13921f2c63f7"
+      },
+      "TailProfile.lean": {
+        "path": "sources/TailProfile.lean",
+        "sha256": "86d75108a1575f7252c9e2b946743df918ca0a1550a5b1fb019f77f287017b00"
+      },
+      "TailIntegral.lean": {
+        "path": "sources/TailIntegral.lean",
+        "sha256": "fdc22546e0b8895576ad6dc7d5d0239fc6b8d834e78b84b583b078d436de8ea4"
+      },
+      "PhysicalClockIntegral.lean": {
+        "path": "sources/PhysicalClockIntegral.lean",
+        "sha256": "9245a57523c123541b1a6d52643329a919b820b03cc048eda949ab74b715751e"
+      },
+      "PhysicalRankArea.lean": {
+        "path": "sources/PhysicalRankArea.lean",
+        "sha256": "ab5ad5a490f7810197e2215c84cea6ada0ba302d335ab92e30494172d8a2dc68"
+      },
+      "PhysicalRankReview.lean": {
+        "path": "sources/PhysicalRankReview.lean",
+        "sha256": "7a96e09b9056ba2be9741ac86d6b15c154a35bec822c007aa018d2eb2746f7bc"
+      }
+    }
+  },
+  "physical-examples": {
+    "module": "ConcreteReview",
+    "receipt": "receipts/physical-examples.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "ConcreteChecks.lean": {
+        "path": "sources/ConcreteChecks.lean",
+        "sha256": "24eaf28b5ce98c0b1e5432321dc242c5218c9c296b29e77fc1f3930bf7070006"
+      },
+      "ConcreteReview.lean": {
+        "path": "sources/ConcreteReview.lean",
+        "sha256": "d056f7f25eaecdaa99cc3d839d29ac8bf5d2a0b4048debf221370807b0880cda"
+      }
+    }
+  },
+  "physical-kernel": {
+    "module": "PhysicalReview",
+    "receipt": "receipts/physical-kernel.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "PhysicalSharp.lean": {
+        "path": "sources/PhysicalSharp.lean",
+        "sha256": "93b889cbaa6d34f02d93848cc683562809efcd2505617134c5c33f807f27e108"
+      },
+      "PhysicalReview.lean": {
+        "path": "sources/PhysicalReview.lean",
+        "sha256": "939bfcc6f3cb96bd37f07806d837f5329b30a759801aa109b5e5db747e225a53"
+      }
+    }
+  },
+  "physical-parity": {
+    "module": "OddPhysicalReview",
+    "receipt": "receipts/physical-parity.json",
+    "sources": {
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "ThreeTwoParity.lean": {
+        "path": "sources/ThreeTwoParity.lean",
+        "sha256": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698"
+      },
+      "OddPhysical.lean": {
+        "path": "sources/OddPhysical.lean",
+        "sha256": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9"
+      },
+      "PairedOwners.lean": {
+        "path": "sources/PairedOwners.lean",
+        "sha256": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df"
+      },
+      "RaggedOwners.lean": {
+        "path": "sources/RaggedOwners.lean",
+        "sha256": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4"
+      },
+      "PhysicalRows.lean": {
+        "path": "sources/PhysicalRows.lean",
+        "sha256": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5"
+      },
+      "RawBridge.lean": {
+        "path": "sources/RawBridge.lean",
+        "sha256": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22"
+      },
+      "ParityPointwise.lean": {
+        "path": "sources/ParityPointwise.lean",
+        "sha256": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192"
+      },
+      "ParityTerminal.lean": {
+        "path": "sources/ParityTerminal.lean",
+        "sha256": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c"
+      },
+      "OddTerminal.lean": {
+        "path": "sources/OddTerminal.lean",
+        "sha256": "6e079178870e6d2d6d7b926c0588bb70bea4303baa54d58bc5b4c9532183ad52"
+      },
+      "OddPhysicalReview.lean": {
+        "path": "sources/OddPhysicalReview.lean",
+        "sha256": "f124c45bd23e9eeeb39f1dcf6f122fc40fbba49b75648a4058ab693083c25d8c"
+      }
+    }
+  },
+  "scope-global": {
+    "module": "GlobalReview",
+    "receipt": "receipts/scope-global.json",
+    "sources": {
+      "ResidueQuotientLower.lean": {
+        "path": "sources/ResidueQuotientLower.lean",
+        "sha256": "6eb706f672e60e657b98a35d3076d4a9d8cb7f1711ff064b0fd15b10dbe3fdeb"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "IdleGaps.lean": {
+        "path": "sources/IdleGaps.lean",
+        "sha256": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0"
+      },
+      "PairedOwners.lean": {
+        "path": "sources/PairedOwners.lean",
+        "sha256": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df"
+      },
+      "RaggedOwners.lean": {
+        "path": "sources/RaggedOwners.lean",
+        "sha256": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4"
+      },
+      "PhysicalRows.lean": {
+        "path": "sources/PhysicalRows.lean",
+        "sha256": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5"
+      },
+      "RawBridge.lean": {
+        "path": "sources/RawBridge.lean",
+        "sha256": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22"
+      },
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "ThreeTwoParity.lean": {
+        "path": "sources/ThreeTwoParity.lean",
+        "sha256": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698"
+      },
+      "OddPhysical.lean": {
+        "path": "sources/OddPhysical.lean",
+        "sha256": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9"
+      },
+      "ParityPointwise.lean": {
+        "path": "sources/ParityPointwise.lean",
+        "sha256": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192"
+      },
+      "ParityTerminal.lean": {
+        "path": "sources/ParityTerminal.lean",
+        "sha256": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c"
+      },
+      "OddTerminal.lean": {
+        "path": "sources/OddTerminal.lean",
+        "sha256": "6e079178870e6d2d6d7b926c0588bb70bea4303baa54d58bc5b4c9532183ad52"
+      },
+      "TwoFirstGeometry.lean": {
+        "path": "sources/TwoFirstGeometry.lean",
+        "sha256": "879e3631c2f5d3c8b8bf4a61a73fcef7194a53eee77c4315aeccacad4a722294"
+      },
+      "HalfArc.lean": {
+        "path": "sources/HalfArc.lean",
+        "sha256": "6135a94a0977f21f1cdb9f2e49479adc45cefaeaefd13d3767aa485ab9ba3096"
+      },
+      "TwoFirstCounts.lean": {
+        "path": "sources/TwoFirstCounts.lean",
+        "sha256": "b22aa5f91407f17a03f3ea0e22882ca7522c81c916c44d07c82647058c5d727b"
+      },
+      "TwoSources.lean": {
+        "path": "sources/TwoSources.lean",
+        "sha256": "9e01634f36e70dee0e7b9585aeb9bf5a07f323d443f9e7d9f927b49e6d5c8f4f"
+      },
+      "TwoFirstTerminal.lean": {
+        "path": "sources/TwoFirstTerminal.lean",
+        "sha256": "eed74da7d1e2f2e7c98eb27f150989d6a321eff807128e1ca77f388e66782e23"
+      },
+      "TwoFirstEnergy.lean": {
+        "path": "sources/TwoFirstEnergy.lean",
+        "sha256": "cb04211758917fdfde0b039793cce9f7856e86afce2cde1a14136caeac56663c"
+      },
+      "CircleLaw.lean": {
+        "path": "sources/CircleLaw.lean",
+        "sha256": "d3e7f8bff3e59bf72cf6744295edf4360553b12f7bd6501e8366f2c0d38ec1ba"
+      },
+      "TwoFirstFinal.lean": {
+        "path": "sources/TwoFirstFinal.lean",
+        "sha256": "4c126c00c02c4b2bb4152e77e6f0ff98c5d2a3498c9715a69e43b67e7b717d60"
+      },
+      "ConjectureScope.lean": {
+        "path": "sources/ConjectureScope.lean",
+        "sha256": "288746662214bff43c3bd5a3818cc36c724b4f98751b45971c4df32cc790bb53"
+      },
+      "FourScalar.lean": {
+        "path": "sources/FourScalar.lean",
+        "sha256": "1adb7457ed9f07ae342044062420ad7270da2f36a1943022d0c02fe2c9e63729"
+      },
+      "FourPhase.lean": {
+        "path": "sources/FourPhase.lean",
+        "sha256": "235abdd0d3e818fa721d75454975113f0c7d1455135b8b720c837fff71e0e57b"
+      },
+      "FourPolynomial.lean": {
+        "path": "sources/FourPolynomial.lean",
+        "sha256": "6b24e9d5a4ca36096a9208eb9ef370446adf12bdf0f86a7255114c5355568c00"
+      },
+      "FourIdentities.lean": {
+        "path": "sources/FourIdentities.lean",
+        "sha256": "18420057c7d52171377d340be637bf0023b499b6b1632e62cf20c217e0ac64bd"
+      },
+      "FourProbability.lean": {
+        "path": "sources/FourProbability.lean",
+        "sha256": "6a39e1050e778c1e96840d4f5edb136912d6c0bd46e3f1b0cf50eb072356c8da"
+      },
+      "TernaryWidths.lean": {
+        "path": "sources/TernaryWidths.lean",
+        "sha256": "9ba951f523dcb9da9e00150c2eb3024942fa0d0644066a349ab5781f0adff56c"
+      },
+      "TernaryOwners.lean": {
+        "path": "sources/TernaryOwners.lean",
+        "sha256": "dde6d4ff07ae2778b43550986e9fcecef0affd381b9c5b152a281041d00fd5b8"
+      },
+      "SourcePartition.lean": {
+        "path": "sources/SourcePartition.lean",
+        "sha256": "756d12663c82f3e09629550d5edec43b02a520c831121f550440cdf8de87d361"
+      },
+      "GroupedOutcome.lean": {
+        "path": "sources/GroupedOutcome.lean",
+        "sha256": "b148d6732f3fdd51e6b92152c9f8f8cad570ccd7a86b95dd48dc95a00a79cba2"
+      },
+      "G3Blocks.lean": {
+        "path": "sources/G3Blocks.lean",
+        "sha256": "badb2d26b84ec6b43819f8b03316d3a97449b72d861acca90a8e88eb826e7ab1"
+      },
+      "G3Median.lean": {
+        "path": "sources/G3Median.lean",
+        "sha256": "d5a87df43d247c958cb8c4a7e485b82cf95832081cdfe94c2e58e43b61b10356"
+      },
+      "G3Regular.lean": {
+        "path": "sources/G3Regular.lean",
+        "sha256": "4c67f7fe8dd3e1d28cf2dfd671b87a477deeba4e5702127e5ba3f83bd24b9757"
+      },
+      "CanonicalBlocks.lean": {
+        "path": "sources/CanonicalBlocks.lean",
+        "sha256": "4146225cc4eb206fff22b587c8e522ee53565d59de523c2bd98f2f28fe23d378"
+      },
+      "G3Remainders.lean": {
+        "path": "sources/G3Remainders.lean",
+        "sha256": "e811218ad96f44532aa2bf9c88504c66a5f3b4333f134790eaa0abd2a5501592"
+      },
+      "G3ExternalFour.lean": {
+        "path": "sources/G3ExternalFour.lean",
+        "sha256": "25f5dbca88290488261813dc50e631f556d776d0f0b809e6b5224764536dfd31"
+      },
+      "G3Rotation.lean": {
+        "path": "sources/G3Rotation.lean",
+        "sha256": "9df6b7ad635495c1d7e51edad5c717eb0326e49e71d2699848ab8781b96d3bcb"
+      },
+      "AssembleOperators.lean": {
+        "path": "sources/AssembleOperators.lean",
+        "sha256": "608b1eaf887e6f3881a8dcc8cfdae5bbb62244e7b757ba12dd460482e62a6ff6"
+      },
+      "G3Test.lean": {
+        "path": "sources/G3Test.lean",
+        "sha256": "254094acd02c6837f0569f16036ba5b08e924158d78d45c69d2968ab018f6bfa"
+      },
+      "G3Fair.lean": {
+        "path": "sources/G3Fair.lean",
+        "sha256": "e87c1105c13488328bef9c31696f09a2ddc76c3428cb7b337f7af1522c99c0ac"
+      },
+      "FairCost.lean": {
+        "path": "sources/FairCost.lean",
+        "sha256": "14b22ff6ba28ff2e758bd2dd4aadf322ca922ad9c18f630950e41668060d4054"
+      },
+      "G3ResidualExternal.lean": {
+        "path": "sources/G3ResidualExternal.lean",
+        "sha256": "5a9b807f841df7f77a147778b4fed950099b016ab723c5eaa6e197a193a97dda"
+      },
+      "CompleteComparison.lean": {
+        "path": "sources/CompleteComparison.lean",
+        "sha256": "f8d0dc04307bd3e64a51e15b25f2069de2c613054a6189a87ee4c4ccb5b99366"
+      },
+      "FourActual.lean": {
+        "path": "sources/FourActual.lean",
+        "sha256": "ff93e88c7e9477df6a75db138fa85dea0f5b66c6cae6a946703b8e83d7051592"
+      },
+      "TernaryTerminal.lean": {
+        "path": "sources/TernaryTerminal.lean",
+        "sha256": "aef63c4caf70b45e6ab71902a3efd66aa074a198f18c5f91d2142e73c1b42764"
+      },
+      "FourExecution.lean": {
+        "path": "sources/FourExecution.lean",
+        "sha256": "edaa60a3924e6948a7415e0ee132560bf8b1f1c6ff5780a64428c517234a9a6b"
+      },
+      "FourTail.lean": {
+        "path": "sources/FourTail.lean",
+        "sha256": "1b8236868ba77e633fd3530d1cdc8595e0810cd24dfde5c093cf95d25505aa07"
+      },
+      "FourEmbedding.lean": {
+        "path": "sources/FourEmbedding.lean",
+        "sha256": "634075550f38947726db55c51ea78da57a03acd9d77af4f68cc7cf19053316af"
+      },
+      "FourTailBinomial.lean": {
+        "path": "sources/FourTailBinomial.lean",
+        "sha256": "fa7ba9e77042b898db18ff80b241f48f56dc2a8fa526d4727e3b3ecbe87589d1"
+      },
+      "FourGrouped.lean": {
+        "path": "sources/FourGrouped.lean",
+        "sha256": "40ac765800b4e1b97f3ef03cd5813a8505207005cdfc222e6af8681eb7d32db9"
+      },
+      "FourFairReference.lean": {
+        "path": "sources/FourFairReference.lean",
+        "sha256": "03836b23ac355b1a60794dcec9c8cc7fc2e75d485079811bb9909f0a3b51de73"
+      },
+      "G3ResidualMarked.lean": {
+        "path": "sources/G3ResidualMarked.lean",
+        "sha256": "fbb534f08b256ae3215e38228150eb4a725fb5e73c546f6e544ea9bca5910d50"
+      },
+      "GroupedBounds.lean": {
+        "path": "sources/GroupedBounds.lean",
+        "sha256": "d53cc2cd3d9f81d1615745ddb328d83336af0bceeb088260d3a3d0ac59f71b71"
+      },
+      "ThreeFinal.lean": {
+        "path": "sources/ThreeFinal.lean",
+        "sha256": "ef581ac13a51510e2d6699adb0fa0f8ff38fd12ffbde7c2567b005d5b5b57b22"
+      },
+      "AssemblyWeight.lean": {
+        "path": "sources/AssemblyWeight.lean",
+        "sha256": "ed4f9d7a6af6018c24687cbe2b7d71e9b1802256a32cb60d1ee381b8e60348d9"
+      },
+      "GroupMass.lean": {
+        "path": "sources/GroupMass.lean",
+        "sha256": "7d72c7a419ac0bf0900959e55fd02ec9db5f0242a94a353ceda75d44591d50cb"
+      },
+      "PhysicalOne.lean": {
+        "path": "sources/PhysicalOne.lean",
+        "sha256": "6ac6c0150c402364cd742214b698e02d72f58be04d3549f16e9c320f8f6c1d9c"
+      },
+      "ThreeStrict.lean": {
+        "path": "sources/ThreeStrict.lean",
+        "sha256": "e70154c776357e487a2a2d42592f5dc78827cd816762f1ee063f197fd2fe8cdf"
+      },
+      "GlobalReduction.lean": {
+        "path": "sources/GlobalReduction.lean",
+        "sha256": "132aec39bb0d8c887fb638862360538e7d6ce85c4370d0f6c09a3bef214ff058"
+      },
+      "GlobalReview.lean": {
+        "path": "sources/GlobalReview.lean",
+        "sha256": "ae0a2c437514ec36738762dfdd825ecd4616e58d5e0113d8ed9e2f76555c1d1d"
+      }
+    }
+  },
+  "scope-kernel": {
+    "module": "ScopeReview",
+    "receipt": "receipts/scope-kernel.json",
+    "sources": {
+      "FiniteVariation.lean": {
+        "path": "sources/FiniteVariation.lean",
+        "sha256": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8"
+      },
+      "BernsteinLaw.lean": {
+        "path": "sources/BernsteinLaw.lean",
+        "sha256": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0"
+      },
+      "IntegerRule.lean": {
+        "path": "sources/IntegerRule.lean",
+        "sha256": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c"
+      },
+      "PhysicalSubset.lean": {
+        "path": "sources/PhysicalSubset.lean",
+        "sha256": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb"
+      },
+      "PhysicalCriterion.lean": {
+        "path": "sources/PhysicalCriterion.lean",
+        "sha256": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083"
+      },
+      "ShortArrays.lean": {
+        "path": "sources/ShortArrays.lean",
+        "sha256": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29"
+      },
+      "IdleGaps.lean": {
+        "path": "sources/IdleGaps.lean",
+        "sha256": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0"
+      },
+      "SharpReward.lean": {
+        "path": "sources/SharpReward.lean",
+        "sha256": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13"
+      },
+      "ThreeTwoParity.lean": {
+        "path": "sources/ThreeTwoParity.lean",
+        "sha256": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698"
+      },
+      "OddPhysical.lean": {
+        "path": "sources/OddPhysical.lean",
+        "sha256": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9"
+      },
+      "PairedOwners.lean": {
+        "path": "sources/PairedOwners.lean",
+        "sha256": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df"
+      },
+      "RaggedOwners.lean": {
+        "path": "sources/RaggedOwners.lean",
+        "sha256": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4"
+      },
+      "PhysicalRows.lean": {
+        "path": "sources/PhysicalRows.lean",
+        "sha256": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5"
+      },
+      "RawBridge.lean": {
+        "path": "sources/RawBridge.lean",
+        "sha256": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22"
+      },
+      "ParityPointwise.lean": {
+        "path": "sources/ParityPointwise.lean",
+        "sha256": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192"
+      },
+      "ParityTerminal.lean": {
+        "path": "sources/ParityTerminal.lean",
+        "sha256": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c"
+      },
+      "OddTerminal.lean": {
+        "path": "sources/OddTerminal.lean",
+        "sha256": "6e079178870e6d2d6d7b926c0588bb70bea4303baa54d58bc5b4c9532183ad52"
+      },
+      "TwoFirstGeometry.lean": {
+        "path": "sources/TwoFirstGeometry.lean",
+        "sha256": "879e3631c2f5d3c8b8bf4a61a73fcef7194a53eee77c4315aeccacad4a722294"
+      },
+      "HalfArc.lean": {
+        "path": "sources/HalfArc.lean",
+        "sha256": "6135a94a0977f21f1cdb9f2e49479adc45cefaeaefd13d3767aa485ab9ba3096"
+      },
+      "TwoFirstCounts.lean": {
+        "path": "sources/TwoFirstCounts.lean",
+        "sha256": "b22aa5f91407f17a03f3ea0e22882ca7522c81c916c44d07c82647058c5d727b"
+      },
+      "TwoSources.lean": {
+        "path": "sources/TwoSources.lean",
+        "sha256": "9e01634f36e70dee0e7b9585aeb9bf5a07f323d443f9e7d9f927b49e6d5c8f4f"
+      },
+      "TwoFirstTerminal.lean": {
+        "path": "sources/TwoFirstTerminal.lean",
+        "sha256": "eed74da7d1e2f2e7c98eb27f150989d6a321eff807128e1ca77f388e66782e23"
+      },
+      "TwoFirstEnergy.lean": {
+        "path": "sources/TwoFirstEnergy.lean",
+        "sha256": "cb04211758917fdfde0b039793cce9f7856e86afce2cde1a14136caeac56663c"
+      },
+      "CircleLaw.lean": {
+        "path": "sources/CircleLaw.lean",
+        "sha256": "d3e7f8bff3e59bf72cf6744295edf4360553b12f7bd6501e8366f2c0d38ec1ba"
+      },
+      "TwoFirstFinal.lean": {
+        "path": "sources/TwoFirstFinal.lean",
+        "sha256": "4c126c00c02c4b2bb4152e77e6f0ff98c5d2a3498c9715a69e43b67e7b717d60"
+      },
+      "ConjectureScope.lean": {
+        "path": "sources/ConjectureScope.lean",
+        "sha256": "288746662214bff43c3bd5a3818cc36c724b4f98751b45971c4df32cc790bb53"
+      },
+      "ScopeReview.lean": {
+        "path": "sources/ScopeReview.lean",
+        "sha256": "d7ad9c7eac654898a9ef49394f15a19553a3be9263b590a12d9bd222a01a057e"
+      }
+    }
+  }
+}

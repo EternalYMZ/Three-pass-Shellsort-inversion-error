@@ -1,0 +1,32 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "module": "ConcreteReview",
+  "base_project": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "roots": [
+    "Shellsort.JK.Certified.six_key_numerators",
+    "Shellsort.JK.Certified.seven_key_numerators",
+    "Shellsort.JK.Certified.strict_both_orders_six_seven"
+  ],
+  "checked_declarations": 12558,
+  "export_bytes": 53808488,
+  "export_sha256": "92e19147a573ca67bd5fa7b4be9f64399a3b7c98a1e4abfa42734db061419bbe",
+  "sources_sha256": {
+    "FiniteVariation.lean": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8",
+    "BernsteinLaw.lean": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0",
+    "IntegerRule.lean": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c",
+    "PhysicalSubset.lean": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb",
+    "PhysicalCriterion.lean": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083",
+    "ConcreteChecks.lean": "24eaf28b5ce98c0b1e5432321dc242c5218c9c296b29e77fc1f3930bf7070006",
+    "ConcreteReview.lean": "d056f7f25eaecdaa99cc3d839d29ac8bf5d2a0b4048debf221370807b0880cda"
+  },
+  "checkers": [
+    "Nanoda",
+    "Lean kernel from empty environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

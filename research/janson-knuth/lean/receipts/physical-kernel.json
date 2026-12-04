@@ -1,0 +1,60 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "module": "PhysicalReview",
+  "base_project": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "roots": [
+    "Shellsort.JK.Certified.others_card",
+    "Shellsort.JK.Certified.subset_no_pivot",
+    "Shellsort.JK.Certified.sum_tagged_powerset",
+    "Shellsort.JK.Certified.cast_count_dist",
+    "Shellsort.JK.Certified.cast_pivotReward",
+    "Shellsort.JK.Certified.actualCost_pivot_sum",
+    "Shellsort.JK.Certified.slotThreshold_powerset",
+    "Shellsort.JK.Certified.uniform_slot_integral",
+    "Shellsort.JK.Certified.slotThreshold_by_rank",
+    "Shellsort.JK.Certified.thresholdCost_bernstein",
+    "Shellsort.JK.Certified.thresholdCost_continuous",
+    "Shellsort.JK.Certified.normalized_actual_integral",
+    "Shellsort.JK.Certified.normalized_actual_uniform_rank",
+    "Shellsort.JK.Certified.coefficient_nonneg",
+    "Shellsort.JK.Certified.coefficient_le_of_pivot",
+    "Shellsort.JK.Certified.actualCost_factorial",
+    "Shellsort.JK.Certified.referenceArc_integer",
+    "Shellsort.JK.Certified.psi_integer",
+    "Shellsort.JK.Certified.actual_le_iff_naturals",
+    "Shellsort.JK.Certified.actual_lt_iff_naturals",
+    "Shellsort.JK.Certified.actual_quadrature_error",
+    "Shellsort.JK.Certified.slotThreshold_sourceArcs",
+    "Shellsort.JK.Certified.thresholdCost_rational",
+    "Shellsort.JK.Certified.four_keys_both_orders",
+    "Shellsort.JK.Certified.pivotReward_sharp",
+    "Shellsort.JK.Certified.physical_coefficient_bounds",
+    "Shellsort.JK.Certified.physical_sharp_quadrature",
+    "Shellsort.JK.Certified.rational_node_sum",
+    "Shellsort.JK.Certified.rational_physical_error",
+    "Shellsort.JK.Certified.strict_of_rational_integer_test"
+  ],
+  "checked_declarations": 46182,
+  "export_bytes": 284272318,
+  "export_sha256": "492b508bedc65b360b5f241240f3bd4186460705cbb71a6da78e1970d2a1cded",
+  "sources_sha256": {
+    "FiniteVariation.lean": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8",
+    "BernsteinLaw.lean": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0",
+    "IntegerRule.lean": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c",
+    "PhysicalSubset.lean": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb",
+    "PhysicalCriterion.lean": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083",
+    "SharpReward.lean": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13",
+    "PhysicalSharp.lean": "93b889cbaa6d34f02d93848cc683562809efcd2505617134c5c33f807f27e108",
+    "PhysicalReview.lean": "939bfcc6f3cb96bd37f07806d837f5329b30a759801aa109b5e5db747e225a53"
+  },
+  "checkers": [
+    "Nanoda",
+    "Lean kernel from empty environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

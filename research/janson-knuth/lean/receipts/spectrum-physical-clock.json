@@ -1,0 +1,55 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "module": "PhysicalClockReview",
+  "base_project": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "roots": [
+    "Shellsort.JK.Spectrum.marked_energy_loss",
+    "Shellsort.JK.Spectrum.rotation_frequency_gap",
+    "Shellsort.JK.Spectrum.actual_physical_clock_abs",
+    "Shellsort.JK.Spectrum.uniformConstant_nonneg",
+    "Shellsort.JK.Spectrum.actual_high_area",
+    "Shellsort.JK.Spectrum.actual_deficit_from_low_area",
+    "Shellsort.JK.Spectrum.actual_strict_from_low_cells"
+  ],
+  "checked_declarations": 46788,
+  "export_bytes": 290494599,
+  "export_sha256": "d0b17d5899c589166215ea6168b5f72b6b32133af70f6c80b6f801ea09f9988c",
+  "sources_sha256": {
+    "FiniteVariation.lean": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8",
+    "BernsteinLaw.lean": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0",
+    "IntegerRule.lean": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c",
+    "PhysicalSubset.lean": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb",
+    "PhysicalCriterion.lean": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083",
+    "TruncatedClock.lean": "b24e40e4ac73d1ab517f18eaaef59300c7986b224318f6dc94dd1128a045652b",
+    "AbelBands.lean": "5b583b922899b7155d85e4c17d57dcf7fdbeed9da1fd654f893150b37bd0ed24",
+    "ActualBands.lean": "2332ecc52333caa5d93dece4ff7de57479d22fa99c62e0b6c57fc543e89ee5fc",
+    "CountFourier.lean": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315",
+    "MarkedFourier.lean": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0",
+    "PhaseTransport.lean": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e",
+    "PhysicalFactors.lean": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3",
+    "SourceMultiplier.lean": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339",
+    "ModeDecay.lean": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891",
+    "PhysicalSpectrum.lean": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c",
+    "SpectrumProfile.lean": "945d66c7b9d2ea15e83de83dbea91042ca37352ef220a6136cb98f55e58e4ca5",
+    "SpectrumReference.lean": "c15eb3d153131311b6b69cd05bbdc16509cae64e153eb704f921ad70b7fe6e2f",
+    "FrequencyGap.lean": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f",
+    "PhysicalHighClock.lean": "a7f19a3367c5a05fee630b5b184160ea594f8e83aeb394018cafa7b94c03e567",
+    "UniformHighClock.lean": "fbc5013d36104c3a94e80c906164eb73e6c9ad17a22b8314642f17e4b52ab2ec",
+    "PhysicalClock.lean": "1e91406cb232a0c8f1cf3b93115d24778870b994b0576a9e8087a78272283a22",
+    "LongTail.lean": "1dd9102bd2a43994803bb142d3d356b27ee0b0076db2e0b5731b13921f2c63f7",
+    "TailProfile.lean": "86d75108a1575f7252c9e2b946743df918ca0a1550a5b1fb019f77f287017b00",
+    "TailIntegral.lean": "fdc22546e0b8895576ad6dc7d5d0239fc6b8d834e78b84b583b078d436de8ea4",
+    "PhysicalClockIntegral.lean": "9245a57523c123541b1a6d52643329a919b820b03cc048eda949ab74b715751e",
+    "PhysicalClockReview.lean": "fa698d8083d783f9f7308de34f42317fbf54fc9969bf7e08444e356e5ea5cae2"
+  },
+  "checkers": [
+    "Nanoda",
+    "Lean kernel from empty environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

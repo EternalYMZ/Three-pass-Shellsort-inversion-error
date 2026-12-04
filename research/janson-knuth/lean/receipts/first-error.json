@@ -1,0 +1,46 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "module": "FirstErrorReview",
+  "base_project": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "roots": [
+    "Shellsort.JK.FirstError.physical_hit_drift",
+    "Shellsort.JK.FirstError.deviation_bound",
+    "Shellsort.JK.FirstError.physical_hit_modes",
+    "Shellsort.JK.FirstError.sqrt_mode_sum_le",
+    "Shellsort.JK.ArcIntegral.integral_of_mode_cap",
+    "Shellsort.JK.FirstError.observed_arc_error",
+    "Shellsort.JK.FirstError.first_conjecture"
+  ],
+  "checked_declarations": 50460,
+  "export_bytes": 319687502,
+  "export_sha256": "981c686b239c4d445ab2d42bcb3a36ae4659fcb5c9963b7fc1e4b24e256fe991",
+  "sources_sha256": {
+    "PhysicalDrift.lean": "8e6d3f10ebb33ca0a2a1d5566ea2c0c33f9352c93e4e973c2dc9cd4eb8776615",
+    "ArcDeviation.lean": "3b6aad611bbc2c048171308f1f581a699679b1cfacbc29aadb7e0f53ea5d5510",
+    "CountFourier.lean": "bc2e6ae6e2882004f88d7a60d6fe054c368d181fdb9f500384780370c5792315",
+    "ModeDecay.lean": "be37db889e78ceacda080f15d5ca98c489d19a15f5edf70125befd8ea9457891",
+    "HitFourier.lean": "b53c6cf43718a6a4b0b242bdbd5644096bb03ca9f3fd1cc3ea51c4256eedfa52",
+    "PhysicalHitModes.lean": "55a2d2c73748815d3ee617c34b0f558b1ce3a0ce9caa87c33ea887d3d0ca0dd7",
+    "MarkedFourier.lean": "c09500a399017be102c7e268eb824fcbf14e6d3fc17b6707c5ba1b928abf55b0",
+    "PhaseTransport.lean": "c1446c90d327a63026285bfb9321de558e8b8cc964285d53946b4f2b9e5d032e",
+    "PhysicalFactors.lean": "8187bb5876049b8b9f30d41a2e5db7832d2201c48d1feb71d047328e15b141a3",
+    "SourceMultiplier.lean": "a6ba8f5d499d67d64ca4e5a55d198f499ff54907ee221c363e7a9a4566ee1339",
+    "PhysicalSpectrum.lean": "8078fffe9e71b8745d33e0e8f86425ca0ae623bad0149e2806f74b82e309726c",
+    "FrequencyGap.lean": "58e9535904c09b500fbfdcfd1d287419ae37468a39548f067f0e1478f975b44f",
+    "FoldModes.lean": "ee6959e993e2d48a6809e0fd12b2b9b4b25ef98f89cf9ce3dcc16e7ccedc2908",
+    "ArcModeIntegral.lean": "f28ab6a6be2f8e1a2eac74b928a02fcbd2c9b69718b24390f9f1909a84bee0b3",
+    "AllGapAssembly.lean": "d81c283d604470fbd52d3be31ab06a7a5d16510d5f8eea8309e3b100b8c373af",
+    "FirstConjecture.lean": "739b7837145ab9673d683302fb81e1072a5a4a2b6ee21dd7d88bc8be5733fc48",
+    "FirstErrorReview.lean": "52bf0cbb299f3d6b5ac8a99fb3ce9a3f3106f1d561489429eb54b2a0d9a92a59"
+  },
+  "checkers": [
+    "Nanoda",
+    "Lean kernel from empty environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

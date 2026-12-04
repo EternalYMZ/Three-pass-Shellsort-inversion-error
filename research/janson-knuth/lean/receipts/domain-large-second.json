@@ -1,0 +1,50 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "module": "LargeSecondReview",
+  "base_project": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "roots": [
+    "Shellsort.JK.cyclicDifferenceMass_step",
+    "Shellsort.JK.cyclicDifferenceMass_antitone",
+    "Shellsort.JK.cyclicDifferenceMass_far",
+    "Shellsort.JK.binomial_near_collision",
+    "Shellsort.JK.labelled_configuration_unanchored",
+    "Shellsort.JK.physical_grid_count",
+    "Shellsort.JK.regular_shortfall",
+    "Shellsort.JK.regular_integer_points_injective",
+    "Shellsort.JK.regular_all_pivots_bound",
+    "Shellsort.JK.widthLoss_lipschitz",
+    "Shellsort.JK.discrete_width_rounding"
+  ],
+  "checked_declarations": 37292,
+  "export_bytes": 202539338,
+  "export_sha256": "df62d0bb30edb882f17de251477696cb794985d26c98be3ca6ad5173b3cae0f2",
+  "sources_sha256": {
+    "CyclicDifferenceMass.lean": "f0783e20da3a811bb0c40bf5ba985f24e09f7cb8d8656eb57be1433ed4063a8d",
+    "GridCollision.lean": "2949d35bc98d4020e855a84625ed3c682b253a814df98bc3f48279d7a6311d85",
+    "CircularLift.lean": "cfa42ec18fd917d4d2611337ba5e1a3c15fbe8881b1306364164581aabb82bbb",
+    "Unanchoring.lean": "a08ba7606317f9a7307dd4f1ae48e2d012f2eea26550ad95cc4f4a02d509c8de",
+    "SpacingArea.lean": "25c47449af1a294c4764df1501fed2da998b3ddcc1611914d7843b4a2905629d",
+    "PivotWidthArea.lean": "9eb82b29982c80c1b4d06464c91f3cf9fe45cbe4637c1a9cb6eaaa3cc2a9d140",
+    "AllPivots.lean": "4c70c7e158e8aabc8fc50979ea5c9c3cbc09d3d799e07150a8073ed7c72fa9d6",
+    "CircleConfiguration.lean": "de07e2adffdf4300d98a11cc3f0194afb6c6c47a4e43820c00402c4247c397ee",
+    "CircleGridBalance.lean": "181c3dfb8176720045ac7bc145e300d2b36a18584461288812b85d1be9a31e92",
+    "CircleArcLabels.lean": "185c5906250a57c8598d045e7a4a7429e3b030c80eb2db633eaff28b295225a3",
+    "RegularArcTrials.lean": "fc9e1a0865d65950cbef0ac1777d2fbf02e42a95c9a4ec29d928ccc83f85a67d",
+    "IdealGridConvex.lean": "d104e4c7d3f4adb65989a4578fbcf6277dd945ceb1c971130498cd7a81c153c4",
+    "IdealAllPivots.lean": "887fc92efc577b59c7adde974667b06966e32c4b69f14bd94455e68bad00a8fd",
+    "IntegerWidth.lean": "c8e1911b6c15ba2a30bb123de9937000247dcf1d9d44bf0afc1d450769258e0b",
+    "PhysicalSlots.lean": "5c81f0f68cb41365447afbaedcd344902ded62996afe2dd0395040da779e1b7b",
+    "WidthTransport.lean": "c06b98255ca91082cd76a59d1d44a97b3d11943e456d062e677e2ed483310c25",
+    "LargeSecondReview.lean": "e30979f4ba406e11211d5509b1d3666acb61dcf600c0a9a92382763b43f835c7"
+  },
+  "checkers": [
+    "Nanoda",
+    "Lean kernel from empty environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

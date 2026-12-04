@@ -1,0 +1,61 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "module": "CostReview",
+  "base_project": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "roots": [
+    "Shellsort.F09.Rate.first_error",
+    "Shellsort.F09.Rate.second_error",
+    "Shellsort.F09.Rate.first_two_window",
+    "Shellsort.F09.Rate.geometric_clock",
+    "Shellsort.F09.Rate.rectangle_clock",
+    "Shellsort.F09.Rate.total_finite_error",
+    "Shellsort.F09.Rate.compact_cost_bound",
+    "Shellsort.F09.Rate.upper_gap_recovery"
+  ],
+  "checked_declarations": 56590,
+  "export_bytes": 400356339,
+  "export_sha256": "e823905e6a2c942bb57b199600b282e2fbdad3d1cbd7739a4cb78ee21d8bcf79",
+  "sources_sha256": {
+    "ShapeClock.lean": "fabb57c121a304a1c91063ef333117dc934293159eefc41983a9b93e510d4de8",
+    "WallisError.lean": "be9f1b91049b6146a669d97af781cbf14c81164cdd03894a48c17e8cd0ce2870",
+    "PreliminaryPasses.lean": "84988c99e3a9d5a4bd3f0bc69688de02531ccac510fd3cec66ff3459b7198af5",
+    "PreliminaryWindow.lean": "14e8473138796c6d28deee304202e50bf6c3446e03b0a8b2764b9dd978e93d89",
+    "SpatialGridRate.lean": "0b9aeb13fdf747fc03367d7e2eda2174969064afbfb264d09b4623a4eaa6ddec",
+    "PhaseRate.lean": "22f097c3d72a9c0b53180ee2b2184d7189cb727f80cd75db5071ff4f0930b187",
+    "BlockRate.lean": "867ee968325cab32d706a7bc0179d179c08076a441c2bb1d502296a4f3d716e9",
+    "PhysicalVarianceRate.lean": "e88fcbc9947c1f9fca1c38c5329bba82235e129a5c27edb523122b9c21e307d9",
+    "CrossFloor.lean": "7f60fa473f1061b52ad4eb90b0424273770c470a71f4aff7c8adc4b64051c335",
+    "ThresholdRate.lean": "8990bc63959108c2474bb91b7ce08438cd97c144dd8d5d06b1a72cbfdbe54cf8",
+    "LastAssembly.lean": "95b28fdf5969d956ac8e91759626d320d17cf7eeee63228c808ba41ad4b2745d",
+    "OwnerRate.lean": "68ecb8a8090f354674db0981c112ead549f039728c582a1138c9988f65fed9dd",
+    "FieldAssembly.lean": "cd1279582b12dd57e954a19e929d69acb1ae917b6e21b234553f3448638ee241",
+    "ArcNormalRate.lean": "a641e521df783cce620cf33920f35dccac8748ebe59859062f9c7bb59fa04d3b",
+    "CoprimeRate.lean": "1f6268724751d8b40308f385814f2a254e788964153db6a037f6557eea55a3a8",
+    "AbsKernel.lean": "563fd09b9464dcd99610bb1d5d9227c591b558302bfc5692cbc6f31e1a8b1958",
+    "IndependentAbs.lean": "d6d09f1b1737dcc98ff7fe502dd4d0344dac30de0309b7bffe184a1f5911c3fc",
+    "NormalAbs.lean": "f3e46a525c8c9243c1fb892fb35f1d0a8dff221343b2de062c1f9adfe7ebb72c",
+    "AbsoluteMoment.lean": "39b4e5aae005bbcf80d8b15eca28a59116edf884e0f00f5c90b0bff97b9b9ae1",
+    "CoprimeActual.lean": "6297d7b3ec681b723dc401ff95be13cb3ff1afc0fd95600b9225db2563b3f9f4",
+    "CrossThresholdRate.lean": "a0d0a39a6869ee7d61a2444622090296df988c0426c08d53e66264d8a20fad63",
+    "CrossCentered.lean": "ab2b4af00550a063a0e640d0ac40803cca0bbfad03f93c0e3bfe73b0cac6c20c",
+    "CrossNormalRate.lean": "ba5ec6e44774ed7bf270ef567b3a6b86c8298c78cb408772df22798f21b3b9ba",
+    "FixedDivisorRate.lean": "d5de982ce36bbbc992abc600f689e9fdfb66f855afbf4c8a76d941f925be36e1",
+    "TotalWindow.lean": "1f61961ce009ec791d24923adb0efb90b2e9f7924443fa8d95f79f50148bb4d7",
+    "ClockTransfer.lean": "1a22bee69c1cd34d1511429d37f9bc8787beff01219fbcd5f984383b0feef7b9",
+    "CriticalWindowRate.lean": "3288ac0ac1e2eb8b89932c1bfe31ca3e88eed166c2d4354be11410aff56d9952",
+    "FinalWindow.lean": "26eaf265249b01fec9896eece53a4c69d1f4f21db137dcbddffa58cd51eeb1fa",
+    "CompactCost.lean": "899dc8b904c9081b53686a3b43ce9ef937a9e763aef222ec7eea7f121801f2a6",
+    "GapRecovery.lean": "68e995c52c7aa0c4a488cc652b52423181f098451a06ec3895027f916605c29a",
+    "CostReview.lean": "e6ac4111fd777a15adb0dc6a0fd5dec489577820ecdde06d1fc66679a82649c9"
+  },
+  "checkers": [
+    "Nanoda",
+    "Lean kernel from empty environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

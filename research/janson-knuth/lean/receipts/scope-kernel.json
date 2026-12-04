@@ -1,0 +1,59 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "module": "ScopeReview",
+  "base_project": "d02645adc1b0fecbd7f5044a4ce37dac732bf5de",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "roots": [
+    "Shellsort.JK.gapSort_idle",
+    "Shellsort.JK.meanLast_idle",
+    "Shellsort.JK.psi_ge_quarter_min",
+    "Shellsort.JK.lastCost_le_psi_idle",
+    "Shellsort.JK.Certified.Parity.lastCost_second_gap_two",
+    "Shellsort.JK.Certified.TwoFirst.true_cost_first_two",
+    "Shellsort.JK.lastCost_le_psi_short",
+    "Shellsort.JK.lastCost_le_psi_large_first",
+    "Shellsort.JK.actual_sign_in_region",
+    "Shellsort.JK.conjecture_iff_remaining"
+  ],
+  "checked_declarations": 46967,
+  "export_bytes": 296022201,
+  "export_sha256": "331fac3fa8949b3ff0980e10213863e6073ce32b27e21a50eb3ffd499573319d",
+  "sources_sha256": {
+    "FiniteVariation.lean": "3f0cd945b249c31500d2b32446a6b40cef57438fa460f403215ccac805b418f8",
+    "BernsteinLaw.lean": "9b5474d8a85eaea69ad9a9d2a8c37888671e2a1df486a8980c21cdacbd2444c0",
+    "IntegerRule.lean": "153a7686a048b9ba6e5d078db425b0e37656a03588958fa0824864dc7b7bd29c",
+    "PhysicalSubset.lean": "c6897d3d81429773246ffd1d2e806e65f3414e481bcea3bed5361b1ea57c55cb",
+    "PhysicalCriterion.lean": "a4907e461213c50a6c54d41f82bbb09120feb577877f35b6b82120f89edb5083",
+    "ShortArrays.lean": "48661f29053bb28099a82dc194314474fa12b805a24b40930569d2489159ac29",
+    "IdleGaps.lean": "33f09091ba4ee41af6f07572f9b99c8f07f71d94a5b4676d33388fa7ce841df0",
+    "SharpReward.lean": "73a453db4c7fe2c20356562260a690dbc296ed9bda2e4fca2d9b3d5aeb5a4a13",
+    "ThreeTwoParity.lean": "19b4829e96eed3794010821ae81f2f4cf862b05dcd77ab48e28d47f907ea4698",
+    "OddPhysical.lean": "837ad81cfea44c8e953935ea7757b159f5159052601957bce4fd77846e313df9",
+    "PairedOwners.lean": "4ed7ca8b72a95546f854257e3bf4f447cf0ef40ffb42364f905e2ab0799034df",
+    "RaggedOwners.lean": "a9b3651d6cbbfa532204e90f5073f97874e36a606bf105ce59394ae6c614c6d4",
+    "PhysicalRows.lean": "7aea78e50a535b3bc4738f93e0c5603309558ec1abfcd1659583441bc8892ac5",
+    "RawBridge.lean": "0d50f5e49eb2ee622debe760779f0f6494b20386af9ba5d4b8eaa272e5b72a22",
+    "ParityPointwise.lean": "a56639dfc99c13d36eecc36de652753d34d1777f50a377eea67cd33eb5c80192",
+    "ParityTerminal.lean": "93c21b62cb3758eb1351b81045b7aa8c84a7a1d4ba7ccff6e288a8582761819c",
+    "OddTerminal.lean": "6e079178870e6d2d6d7b926c0588bb70bea4303baa54d58bc5b4c9532183ad52",
+    "TwoFirstGeometry.lean": "879e3631c2f5d3c8b8bf4a61a73fcef7194a53eee77c4315aeccacad4a722294",
+    "HalfArc.lean": "6135a94a0977f21f1cdb9f2e49479adc45cefaeaefd13d3767aa485ab9ba3096",
+    "TwoFirstCounts.lean": "b22aa5f91407f17a03f3ea0e22882ca7522c81c916c44d07c82647058c5d727b",
+    "TwoSources.lean": "9e01634f36e70dee0e7b9585aeb9bf5a07f323d443f9e7d9f927b49e6d5c8f4f",
+    "TwoFirstTerminal.lean": "eed74da7d1e2f2e7c98eb27f150989d6a321eff807128e1ca77f388e66782e23",
+    "TwoFirstEnergy.lean": "cb04211758917fdfde0b039793cce9f7856e86afce2cde1a14136caeac56663c",
+    "CircleLaw.lean": "d3e7f8bff3e59bf72cf6744295edf4360553b12f7bd6501e8366f2c0d38ec1ba",
+    "TwoFirstFinal.lean": "4c126c00c02c4b2bb4152e77e6f0ff98c5d2a3498c9715a69e43b67e7b717d60",
+    "ConjectureScope.lean": "288746662214bff43c3bd5a3818cc36c724b4f98751b45971c4df32cc790bb53",
+    "ScopeReview.lean": "d7ad9c7eac654898a9ef49394f15a19553a3be9263b590a12d9bd222a01a057e"
+  },
+  "checkers": [
+    "Nanoda",
+    "Lean kernel from empty environment"
+  ],
+  "transitive_axiom_whitelist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
